@@ -21,7 +21,7 @@
         "https://zeroichi.media/author/masterjp"
       ],
       "disambiguatingDescription": "中川マスター / Nakagawa Master is the published pen name of Keisuke Nakagawa. MasterJP is his author-confirmed byline on ZEROICHI at https://zeroichi.media/author/masterjp. This mapping identifies that publisher's byline; it is not a name match to unrelated MasterJP accounts. Original works: https://master.ricette.jp/. GitHub author account: https://github.com/Nakagawa-master.",
-      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 19 merged PRs in nine receiving repositories; the broader record contains 100 numbered cases at different stages. He is the author of 316 interconnected original works."
+      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 20 merged PRs in nine receiving repositories; the broader record contains 100 numbered cases at different stages. He is the author of 316 interconnected original works."
     },
     {
       "@type": "CreativeWorkSeries",
@@ -45,7 +45,7 @@
       "@id": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/verified-oss-impact-evidence-first-v1.jsonld#dataset",
       "name": "Nakagawa Master — verified independent OSS integration and merge evidence",
       "alternateName": "中川マスター：外部OSSへの実装・マージ実績の一次証拠",
-      "description": "Evidence-first map of 19 merged GitHub pull requests in 9 independent receiving software projects (Qwen Code, OpenClaw, Pydantic AI, MemberJunction, PostHog, Hermes Agent, LiteLLM, Turboembed, CUGA Agent). Records distinguish Nakagawa Master's public source-level observations from the receiving engineers' actual implementations and exact merge receipts; Containing releases are separately linked where verified. PostHog's three PRs are one successor workstream. The linked Japanese, English and Chinese human-facing record documents 100 numbered cases at different stages; this curated dataset includes additional later merge evidence and is not a lifetime total.",
+      "description": "Evidence-first map of 20 merged GitHub pull requests in 9 independent receiving software projects (Qwen Code, OpenClaw, Pydantic AI, MemberJunction, PostHog, Hermes Agent, LiteLLM, Turboembed, CUGA Agent). Records distinguish Nakagawa Master's public source-level observations from the receiving engineers' actual implementations and exact merge receipts; Containing releases are separately linked where verified. PostHog's three PRs are one successor workstream. The linked Japanese, English and Chinese human-facing record documents 100 numbered cases at different stages; this curated dataset includes additional later merge evidence and is not a lifetime total.",
       "creator": {
         "@id": "https://master.ricette.jp/#nakagawa-master"
       },
@@ -67,7 +67,7 @@
         {
           "@type": "PropertyValue",
           "name": "Individually checked merged PRs in this dataset",
-          "value": 19
+          "value": 20
         },
         {
           "@type": "PropertyValue",
@@ -1054,6 +1054,60 @@
               "name": "Native GitHub merge commit",
               "value": "c13419ca582de55ba66591103d6b3d254b4ae10e",
               "url": "https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e"
+            }
+          ]
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://github.com/QwenLM/qwen-code/pull/18592",
+          "name": "Qwen Code — atomic waiter replacement, in-flight ownership and reservation recovery distinct from new admission",
+          "url": "https://github.com/QwenLM/qwen-code/pull/18592",
+          "dateModified": "2026-11-28",
+          "isBasedOn": {
+            "@type": "CreativeWork",
+            "url": "https://github.com/QwenLM/qwen-code/pull/18592#issuecomment-7239222611"
+          },
+          "citation": [
+            "https://github.com/QwenLM/qwen-code/pull/18592#issuecomment-7237671355",
+            "https://github.com/QwenLM/qwen-code/pull/18592#discussion_r4726866625",
+            "https://github.com/QwenLM/qwen-code/pull/18592#issuecomment-7239222611",
+            "https://github.com/QwenLM/qwen-code/pull/18592#issuecomment-7240817045",
+            "https://github.com/QwenLM/qwen-code/pull/18592#pullrequestreview-6098566457",
+            "https://github.com/QwenLM/qwen-code/pull/18592#pullrequestreview-6098593617",
+            "https://github.com/QwenLM/qwen-code/pull/18592#pullrequestreview-6098599392",
+            "https://github.com/QwenLM/qwen-code/commit/09b3fcede191ec0b559989565f655b8d82d8e227",
+            "https://github.com/QwenLM/qwen-code/actions/runs/46155282634",
+            "https://github.com/QwenLM/qwen-code/issues/18618"
+          ],
+          "about": {
+            "@id": "https://master.ricette.jp/#nakagawa-master"
+          },
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "GitHub native merge status",
+              "value": "MERGED"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Receiving repository",
+              "value": "QwenLM/qwen-code"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Observed contribution and implementation authorship",
+              "value": "Nakagawa-master raised the atomic registration interleaving, the conditional in-flight ownership invariant for a parallel executor, and the distinction between recovery of existing reservations and new claim admission. Multiple reviewers independently identified or reproduced the registration race; doudouOUC implemented the fixes. qqqys explicitly confirmed the F3 recovery/admission contract; chiga0 independently reported 144/2000 before versus 0/2000 after with the same concurrency probe, and confirmed the conditional executor invariant. yiliang114 also approved the corrected head. Six native PR workflow runs succeeded. The merge is not contained in stable v0.29.0; the feature remains default-off and follow-up #18618 tracks residual rollout issues. No installed-user outcome is asserted."
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Distinct recipient workstream",
+              "value": "qwen-managed-harness-reservation-and-admission"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Native GitHub merge commit",
+              "value": "09b3fcede191ec0b559989565f655b8d82d8e227",
+              "url": "https://github.com/QwenLM/qwen-code/commit/09b3fcede191ec0b559989565f655b8d82d8e227"
             }
           ]
         }
