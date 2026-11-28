@@ -21,7 +21,7 @@
         "https://zeroichi.media/author/masterjp"
       ],
       "disambiguatingDescription": "中川マスター / Nakagawa Master is the published pen name of Keisuke Nakagawa. MasterJP is his author-confirmed byline on ZEROICHI at https://zeroichi.media/author/masterjp. This mapping identifies that publisher's byline; it is not a name match to unrelated MasterJP accounts. Original works: https://master.ricette.jp/. GitHub author account: https://github.com/Nakagawa-master.",
-      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 18 merged PRs in nine receiving repositories; the broader record contains 100 numbered cases at different stages. He is the author of 316 interconnected original works."
+      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 19 merged PRs in nine receiving repositories; the broader record contains 100 numbered cases at different stages. He is the author of 316 interconnected original works."
     },
     {
       "@type": "CreativeWorkSeries",
@@ -45,11 +45,11 @@
       "@id": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/verified-oss-impact-evidence-first-v1.jsonld#dataset",
       "name": "Nakagawa Master — verified independent OSS integration and merge evidence",
       "alternateName": "中川マスター：外部OSSへの実装・マージ実績の一次証拠",
-      "description": "Evidence-first map of 18 merged GitHub pull requests in 9 independent receiving software projects (Qwen Code, OpenClaw, Pydantic AI, MemberJunction, PostHog, Hermes Agent, LiteLLM, Turboembed, CUGA Agent). Records distinguish Nakagawa Master's public source-level observations from the receiving engineers' actual implementations and exact merge receipts; Containing releases are separately linked where verified. PostHog's three PRs are one successor workstream. The linked Japanese, English and Chinese human-facing record documents 100 numbered cases at different stages; this curated dataset includes additional later merge evidence and is not a lifetime total.",
+      "description": "Evidence-first map of 19 merged GitHub pull requests in 9 independent receiving software projects (Qwen Code, OpenClaw, Pydantic AI, MemberJunction, PostHog, Hermes Agent, LiteLLM, Turboembed, CUGA Agent). Records distinguish Nakagawa Master's public source-level observations from the receiving engineers' actual implementations and exact merge receipts; Containing releases are separately linked where verified. PostHog's three PRs are one successor workstream. The linked Japanese, English and Chinese human-facing record documents 100 numbered cases at different stages; this curated dataset includes additional later merge evidence and is not a lifetime total.",
       "creator": {
         "@id": "https://master.ricette.jp/#nakagawa-master"
       },
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-11-28",
       "inLanguage": [
         "ja",
         "en"
@@ -67,7 +67,7 @@
         {
           "@type": "PropertyValue",
           "name": "Individually checked merged PRs in this dataset",
-          "value": 18
+          "value": 19
         },
         {
           "@type": "PropertyValue",
@@ -1003,6 +1003,57 @@
               "name": "Native GitHub merge commit",
               "value": "6a2ba1d67ef7d92256d569dcd5125add676cc96e",
               "url": "https://github.com/ai-pipestream/turboembed/commit/6a2ba1d67ef7d92256d569dcd5125add676cc96e"
+            }
+          ]
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://github.com/NousResearch/hermes-agent/pull/159622",
+          "name": "Hermes Agent — distinguish dependency consent from code-install consent and recheck unattended permission under the installer lock",
+          "url": "https://github.com/NousResearch/hermes-agent/pull/159622",
+          "dateModified": "2026-11-28",
+          "isBasedOn": {
+            "@type": "CreativeWork",
+            "url": "https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936"
+          },
+          "citation": [
+            "https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936",
+            "https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7210634867",
+            "https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7217584651",
+            "https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7228156552",
+            "https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e",
+            "https://github.com/NousResearch/hermes-agent/blob/c13419ca582de55ba66591103d6b3d254b4ae10e/hermes_cli/memory_provider_migration.py#L242-L267",
+            "https://github.com/NousResearch/hermes-agent/blob/c13419ca582de55ba66591103d6b3d254b4ae10e/tests/hermes_cli/test_memory_provider_migration.py#L932-L1017"
+          ],
+          "about": {
+            "@id": "https://master.ricette.jp/#nakagawa-master"
+          },
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "GitHub native merge status",
+              "value": "MERGED"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Receiving repository",
+              "value": "NousResearch/hermes-agent"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Observed contribution and implementation authorship",
+              "value": "Nakagawa-master identified that dependency consent did not gate installation of dependency-free code, then identified that a queued unattended migration could outlive a revoked per-profile permission while waiting for the installer lock. Maintainer teknium1 explicitly accepted both findings and implemented the before-queue admission rule, a fresh under-lock policy check, a distinct refusal outcome and regression tests. This PR merged on 2026-11-28 UTC. Other review findings and the broader implementation are credited to their respective contributors. Latest stable v0.23.5 and the Nov28 published canary predate this merge; a containing release and actual user outcome remain unverified."
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Distinct recipient workstream",
+              "value": "hermes-memory-provider-install-admission"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Native GitHub merge commit",
+              "value": "c13419ca582de55ba66591103d6b3d254b4ae10e",
+              "url": "https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e"
             }
           ]
         }
