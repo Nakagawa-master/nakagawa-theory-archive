@@ -86,6 +86,20 @@ const n=el("a",label);n.href=s;n.target="_blank";n.rel="noopener noreferrer";ret
 function line(host,label,value){if(!value)return;const p=el("p");if(label)p.append(el("strong",label));p.append(document.createTextNode(String(value)));host.append(p);}
 function card(t){const n=el("article",undefined,"card");n.append(el("h3",t));return n;}
 function empty(id,txt){$(id).append(el("p",txt,"empty"));}
+// A known revision is evidence about this exact Parent, not about title similarity.
+function parentRevision(item,routes){
+ const matches=routes.filter(r=>r.ncl_id===item.ncl_id&&r.canonical_url===item.canonical_parent_url&&r.parent_revision?.canonical_text_required_for_current_claims===true);
+ if(!matches.length)return null;
+ const a=matches[0].parent_revision;
+ if(!a.derivative_parent_diff_id||!a.observed_canonical_diff_id||!a.observed_on||matches.some(r=>JSON.stringify(r.parent_revision)!==JSON.stringify(a)))return {conflict:true};
+ return a;
+}
+function revisionNotice(r,lang){
+ if(!r)return "";
+ if(r.conflict)return lang==="en"?"Conflicting revision records: check the canonical original before relying on the context.":lang==="zh"?"修订记录冲突：请先核对原典。":"改訂記録が一致しません。派生資料を使う前に原典を確認してください。";
+ const ids=r.derivative_parent_diff_id+" → "+r.observed_canonical_diff_id+" ("+r.observed_on+")";
+ return lang==="en"?"Historical derivative basis; read the canonical original for current claims: "+ids:lang==="zh"?"派生资料基于旧版；当前主张请核对原典："+ids:"派生資料は旧版に基づきます。現行の主張は原典を確認してください："+ids;
+}
 async function source(){
 if(db)return db;
 // A failed *optional* secondary index must never hide 41 finished answers or any published canonical Parent.
@@ -110,20 +124,6 @@ const byContext=new Map();
 for(const item of contextRows){
   if(!/^OD\d{3}$/.test(String(item.od_id||""))||!item.canonical_parent_url?.startsWith("https://master.ricette.jp/"))continue;
   if(!byContext.has(item.od_id))byContext.set(item.od_id,item);
-}
-// A known revision is evidence about this exact Parent, not about title similarity.
-function parentRevision(item,routes){
- const matches=routes.filter(r=>r.ncl_id===item.ncl_id&&r.canonical_url===item.canonical_parent_url&&r.parent_revision?.canonical_text_required_for_current_claims===true);
- if(!matches.length)return null;
- const a=matches[0].parent_revision;
- if(!a.derivative_parent_diff_id||!a.observed_canonical_diff_id||!a.observed_on||matches.some(r=>JSON.stringify(r.parent_revision)!==JSON.stringify(a)))return {conflict:true};
- return a;
-}
-function revisionNotice(r,lang){
- if(!r)return "";
- if(r.conflict)return lang==="en"?"Conflicting revision records: check the canonical original before relying on the context.":lang==="zh"?"修订记录冲突：请先核对原典。":"改訂記録が一致しません。派生資料を使う前に原典を確認してください。";
- const ids=r.derivative_parent_diff_id+" → "+r.observed_canonical_diff_id+" ("+r.observed_on+")";
- return lang==="en"?"Historical derivative basis; read the canonical original for current claims: "+ids:lang==="zh"?"派生资料基于旧版；当前主张请核对原典："+ids:"派生資料は旧版に基づきます。現行の主張は原典を確認してください："+ids;
 }
 const revisionRoutes=secondary[1].status==="fulfilled"&&Array.isArray(secondary[1].value.entries)?secondary[1].value.entries:[];
 const originals=published.entries.map((item,i)=>{
