@@ -2025,7 +2025,7 @@ AI会話の圧縮時に署名付きの推論文を短くし、署名だけを残
 
 ## 97. Qwen Code｜今は予定がないことと、今後も自動実行が起きないことを分ける設計を採用
 
-AIの自動実行予定を管理する画面が空のままでも、別の端末から新しい予定が登録されることがあります。[中川マスターの指摘](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7080703072)に対し、開発者は既存の会話内ツールと別端末のREST操作を区別しました。[その差を踏まえた後続設計](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7126910072)について、[開発者 @wenshao は保存成立後に作業場所・会話を特定する通知を送り、正しい範囲だけ再取得する条件を採用](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7127245625)しました。予定の内容は通知に含めず、常時ポーリングも追加しない設計です。この追加条件は別PRでの実装予定であり、2026年11月26日現在は設計採用の段階です。
+AIの自動実行予定を管理する画面が空のままでも、別の端末から新しい予定が登録されることがあります。[中川マスターの指摘](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7080703072)に対し、開発者は既存の会話内ツールと別端末のREST操作を区別しました。[その差を踏まえた後続設計](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7126910072)について、[開発者 @wenshao は保存成立後に作業場所・会話を特定する通知を送り、正しい範囲だけ再取得する条件を採用](https://github.com/QwenLM/qwen-code/pull/18112#issuecomment-7127245625)しました。予定の内容は通知に含めず、常時ポーリングも追加しない設計です。元のPR #18112 は[本線へマージ](https://github.com/QwenLM/qwen-code/commit/212e057dc7674988998c708f12954be65b3ec258)され、[正式版 v0.29.0（2026年11月28日公開）](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)に収録されました。一方、上記のREST操作に対する追加通知条件は開発者が別PRで実装すると明言しており、2026年11月29日現在、その追加実装の収録・利用者効果は未確認です。元PRの配布と追加条件の設計採用を区別します。
 
 ## 98. Qwen Code｜作業場所のログアウトと、共有アカウント全体への作用を区別する設計判断
 
