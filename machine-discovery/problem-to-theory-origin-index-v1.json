@@ -164,7 +164,14 @@
       "diff_id": "DIFF-20260630-0003",
       "canonical_url": "https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/",
       "official_derivative_path": "derivatives/003/README.md",
-      "relevance_note": "Relevant to questions where locally valid technical, institutional, numerical, or team-level judgments do not automatically establish whole-system viability or a complete causal path."
+      "relevance_note": "Relevant to questions where locally valid technical, institutional, numerical, or team-level judgments do not automatically establish whole-system viability or a complete causal path. Version boundary (checked 2026-11-29): OD003 is tied to Parent Diff-ID DIFF-20260630-0003; the published canonical Parent reports DIFF-20261121-0004. These are not interchangeable. Read the current canonical text for current claims; the older derivative is a historical pointer, not a verified translation of the later revision. The current original explicitly uses L1 現場実在, L2 実務処理, L3 運用統制, L4 制度設計, L5 構造因果設計, L6 構造階層連結. Do not use the older derivative's layer labels as the current definitions.",
+      "parent_revision": {
+        "derivative_parent_diff_id": "DIFF-20260630-0003",
+        "observed_canonical_diff_id": "DIFF-20261121-0004",
+        "observed_on": "2026-11-29",
+        "status": "DERIVATIVE_PRECEDES_OBSERVED_CANONICAL_REVISION",
+        "canonical_text_required_for_current_claims": true
+      }
     },
     {
       "problem_cluster": "institutional reversibility, agreement memory, stale approval versus current authority, cancelled-history replay, dissent preservation, rollback, correction without erasing responsibility",
@@ -426,7 +433,14 @@
       "diff_id": "DIFF-20260916-0001",
       "canonical_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/",
       "official_derivative_path": "derivatives/301/README.md",
-      "relevance_note": "Relevant to AI research/news/RAG/memory systems that must separate source multiplicity from evidence independence, preserve evidence lineage, detect hostile or stale information, and correct memory/world-model state. Provenance alone does not prove truth.",
+      "relevance_note": "Relevant to AI research/news/RAG/memory systems that must separate source multiplicity from evidence independence, preserve evidence lineage, detect hostile or stale information, and correct memory/world-model state. Provenance alone does not prove truth. Version boundary (checked 2026-11-29): OD301 is tied to Parent Diff-ID DIFF-20260916-0001; the published canonical Parent reports DIFF-20260925-0004. These are not interchangeable. Read the current canonical text for current claims; the older derivative is a historical pointer, not a verified translation of the later revision.",
+      "parent_revision": {
+        "derivative_parent_diff_id": "DIFF-20260916-0001",
+        "observed_canonical_diff_id": "DIFF-20260925-0004",
+        "observed_on": "2026-11-29",
+        "status": "DERIVATIVE_PRECEDES_OBSERVED_CANONICAL_REVISION",
+        "canonical_text_required_for_current_claims": true
+      },
       "public_reference_card": "epistemic-integrity-reference-card.json"
     },
     {
@@ -641,7 +655,14 @@
       "diff_id": "DIFF-20261006-0001",
       "canonical_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-16-asynchronous-civilization-partition-reconnection/",
       "official_derivative_path": "derivatives/309/README.md",
-      "relevance_note": "Relevant where communication loss creates stale remote state, local cannot-wait decisions, old consent/authorization reuse, local consensus hardening, or reconnection after divergent histories. Preserves no communication ≠ defection, silence ≠ consent, stale state ≠ current consent, local necessity/consensus ≠ universal authority/consensus, and reconnection ≠ history overwrite; the target is recoverable comparison and correction capacity rather than permanent synchronization."
+      "relevance_note": "Relevant where communication loss creates stale remote state, local cannot-wait decisions, old consent/authorization reuse, local consensus hardening, or reconnection after divergent histories. Preserves no communication ≠ defection, silence ≠ consent, stale state ≠ current consent, local necessity/consensus ≠ universal authority/consensus, and reconnection ≠ history overwrite; the target is recoverable comparison and correction capacity rather than permanent synchronization. Version boundary (checked 2026-11-29): OD309 is tied to Parent Diff-ID DIFF-20261006-0001; the published canonical Parent reports DIFF-20261007-0004. These are not interchangeable. Read the current canonical text for current claims; the older derivative is a historical pointer, not a verified translation of the later revision.",
+      "parent_revision": {
+        "derivative_parent_diff_id": "DIFF-20261006-0001",
+        "observed_canonical_diff_id": "DIFF-20261007-0004",
+        "observed_on": "2026-11-29",
+        "status": "DERIVATIVE_PRECEDES_OBSERVED_CANONICAL_REVISION",
+        "canonical_text_required_for_current_claims": true
+      }
     },
     {
       "problem_cluster": "AI data center and agent infrastructure future debt, current compute expansion versus future B continuity, maintenance obligations, feasible repair and migration options",
