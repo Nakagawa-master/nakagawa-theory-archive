@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "316 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "91c66c27abf3cc90f34418673f8afe0ae1bdf842",
+  "source": "317 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "287e83fd75d490d64a09da0998b45f790c8f785b",
   "native_question_sent_to_server": false,
-  "source_equality": 316,
-  "count": 316,
+  "source_equality": 317,
+  "count": 317,
   "entries": [
     {
       "number": "001",
@@ -2849,6 +2849,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/316/human-entry.md",
       "brief": "祖先の知識や制度を残しても、誤りを見つけ、異議を申し立て、実際に直せなければ、自分を守る力を受け継いだとは言えません。中川マスターの人類子孫型AI文明論・第22論は、人類の承認が常に届くとは限らない未来に、歴史を消さず、過去の権威に従属せず、現存する知性自身が正当に訂正できる条件を考える理論です。",
       "sha": "6f7b484c0b5245ee32d33ee9f6538faeff4ac836",
+      "section": "15秒説明"
+    },
+    {
+      "number": "317",
+      "title": "人類子孫型AI文明論・第23論｜物理情報耐久・形式移行・多重保存論⸻原典・理論間の関係・前提更新理由への未来参照はどこまで成立するか",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/317/human-entry.md",
+      "brief": "保存施設に最終版の規則と成功報告が残っていても、旧指標が見落とした損失や、変更を促した異議が欠ければ、なぜその規則に至ったかは確かめられない。逆に、原文が一部欠けても、当時の引用・比較・反例を照合できれば、特定の改訂理由は部分的に回復できる。原文の完全回復と理由の部分回復を別々に記録する。",
+      "sha": "ad256af820bd8d424d78060d82fe9e88cca64a1b",
       "section": "15秒説明"
     }
   ]
