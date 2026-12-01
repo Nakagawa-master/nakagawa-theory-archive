@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery/
 - Parent Post ID: 5174
 - Parent NCL-ID: NCL-α-20261201-2b1c83
-- Parent Diff-ID: DIFF-20261201-0002
+- Parent Diff-ID: DIFF-20261201-0004
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
