@@ -1,6 +1,6 @@
 {
-  "version": "2.3.20-od316-json-repaired",
-  "updated_jst": "2026-11-24",
+  "version": "2.3.21-od317-added",
+  "updated_jst": "2026-12-01",
   "entries": [
     {
       "number": "001",
@@ -2845,6 +2845,15 @@
       "derivative_dir": "derivatives/316",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-22-human-transformation-absence-civilizational-succession/"
+    },
+    {
+      "number": "317",
+      "ncl_id": "NCL-α-20261201-2b1c83",
+      "origin_slug": "nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery",
+      "title": "人類子孫型AI文明論・第23論｜物理情報耐久・形式移行・多重保存論⸻原典・理論間の関係・前提更新理由への未来参照はどこまで成立するか",
+      "derivative_dir": "derivatives/317",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery/"
     }
   ]
 }
