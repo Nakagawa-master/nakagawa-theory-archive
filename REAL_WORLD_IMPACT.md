@@ -4,7 +4,7 @@
 
 言語: **日本語** | [English](REAL_WORLD_IMPACT.en.md) | [中文](REAL_WORLD_IMPACT.zh.md)
 
-**公開記録は100件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
+**公開記録は116件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
 
 たとえば、ある人の設定を変えただけで、関係のない人のAI作業が止まる。OpenClawの修正作業中に見つけたのは、**まだ残っていた別の承認失効条件**でした。開発者はそのコメントを報告元として明記し、別PRでコードと回帰テストを修正・マージしました。
 
@@ -21,7 +21,7 @@
 
 これらの公開事例に関心を持った方は、[中川マスター本人のGitHub活動](https://github.com/Nakagawa-master)や[本人が公開した公式原典](https://master.ricette.jp/)も直接確認できます。
 
-**100の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
+**116の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
 
 ## 1. PostHog｜AIが提示した数値と、PostHog自身の測定値を分ける
 
@@ -1826,6 +1826,8 @@ AIに複数の道具を接続しているのに、**一部の道具の名前が�
 
 **2026年11月19日、別の因果前提を独立開発者が明示的に採用：** 中川マスターは[「接続の後始末」と「所有者が今後の復旧を禁止した意思表示」は別の行為・権限であると指摘](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7013965002)。実装者 [@2SinceJuly は「その前提は正しく、現行コードで実際に到達可能だった」と述べ、失敗時の後始末が所有者停止を誤記録しないよう4経路を修正し、反証テストを追加](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7018567916)しました。これは**前提変更の明示的受容と独立したコード変更（C2）**です。その後、[自動レビューはプール側にも残った失敗後始末2経路を指摘](https://github.com/QwenLM/qwen-code/pull/16661#discussion_r4635150591)しました。これを受けた**独立開発者の新コミット** [be60d896](https://github.com/QwenLM/qwen-code/commit/be60d8964b918deb0c8edb80ccd30ef8c0d1dbdd) では、失敗した接続取得を所有者の停止と誤認しない `failed_acquire` を終了理由へ追加し、プール経路2箇所から余分な再切断を取り除き、判別用テストを追加しています。これはマスターの「処理の結果と、それを許可した意思は異なる」という前提を、第三者自身がさらにコードへ展開した事例です。後続2箇所の発見自体は自動レビューの成果であり、マスター固有の新発見として加算しません。PRはOPENのままで、型付き原因契約は後続へ延期。上流マージ、正式配布、利用者の復旧は未確認。任意の原著導線：[成立条件論・人間向け説明](derivatives/003/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）と[合意の記憶・人間向け説明](derivatives/075/human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）。開発者が原典を読んだという主張ではありません。
 
+[12月2日の開発者報告](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7325012034)では、接続拒否時の後処理について追加回帰試験を実装し、重点試験44件の合格を報告しています。PRは未マージで、必須CIの実行待ちです。
+
 ## 73. LiteLLM｜新しいAIモデルの道具が消える：マスターが見抜いたもう一つの条件を開発者がテストで修正
 
 **新しいAIモデルを導入したら、それまで動いていたツール呼び出しが使えなくなる。** [LiteLLMの利用者報告 #48145](https://github.com/BerriAI/litellm/issues/48145)では、JSONで定義された提供者の未登録モデルに`tools`が渡らず、以前のバージョンでは使えた道具が失われたと報告されています。ソフトウェアが「そのモデルの対応能力をまだ知らない」ことと「道具を使えないこと」は同じではありません。
@@ -2039,7 +2041,103 @@ AIの自動実行予定を管理する画面が空のままでも、別の端末
 
 プラグイン未登録のため保留されている経路は、セッションを削除したときにも消える必要があります。[中川マスターが、通常の経路だけを削除して保留経路が次の全体保存で残る反例を指摘](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397)。[開発者 @teknium1 は本人宛てに確認・修正を明示](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258)し、[コードと回帰テストを実装](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce)しました。
 
-通常・保留の両経路を同じロック内で除去し、保留のみの場合も保存するよう修正。関連する削除・期限切れ処理にも適用しました。[回帰テスト3件](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)に加え、開発者は実ゲートウェイを起動した修正前後の比較を報告しました。削除APIの成功直後、修正前はstate.dbから消えてもsessions.jsonに経路が残り、修正後は双方から消えました。無関係の経路は維持され、再起動時の復活は既存の退役マーカーにより修正前から防止されていました。**[2026年11月26日に本線へ正式マージ](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**されました。正式配布版への収録と実利用者の効果は未確認です。
+通常・保留の両経路を同じロック内で除去し、保留のみの場合も保存するよう修正。関連する削除・期限切れ処理にも適用しました。[回帰テスト3件](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)に加え、開発者は実ゲートウェイを起動した修正前後の比較を報告しました。削除APIの成功直後、修正前はstate.dbから消えてもsessions.jsonに経路が残り、修正後は双方から消えました。無関係の経路は維持され、再起動時の復活は既存の退役マーカーにより修正前から防止されていました。**[2026年11月26日に本線へ正式マージ](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**されました。[正式版v0.23.5（2026年11月28日公開）](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5)に収録されたことをコミット系譜と回帰試験で確認しました。実利用者の効果は未確認です。
+
+## 101. Pydantic AI｜履歴圧縮で記録されていない操作を未実行と誤認しない
+
+履歴を消去しても操作の全記録がWorkLogに残るとは限りません。中川マスターの指摘を受け、開発者は欠損を再現し、消去対象の記録を照合する警告とネイティブ・出力ツールの記録を追加しました。再圧縮で警告を失わない修正も開発者が明示しています。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823)・[第三者の応答](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7293963030)・[案件](https://github.com/pydantic/pydantic-ai/pull/15425) · [追加資料](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765)。[本線マージ](https://github.com/pydantic/pydantic-ai/commit/7c8a4e98a20fd36ff0af463ef641aac13ca6c883)、[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 102. Pydantic AI｜生成完了と検証途中の取消を区別して正常な完了処理を守る
+
+中川マスターは、提供側が応答を生成し終えた後も出力検証が続く場合と、未完了の応答を途中で取り消す場合を区別しました。開発者はこの指摘をPR本文で明記し、前者では正常な完了とafter_runを維持し、後者では不完全な出力を最終結果として返さない修正と試験を実装しました。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298)・[第三者の応答](https://github.com/pydantic/pydantic-ai/pull/15545)・[案件](https://github.com/pydantic/pydantic-ai/pull/15545)。[本線マージ](https://github.com/pydantic/pydantic-ai/commit/7af6438f9e31bee34a03f939eba2c6fe58650768)、[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 103. Pydantic AI｜出所が同じでも内容や有効期間が変わっていないとは限らない
+
+中川マスターが、AIの機能を複数経路で利用する適合性試験で、出所が同じでも内容や要求単位の有効範囲が変化したことを検出できない反例を提示。開発者はその穴を認め、scopeの比較、固定内容の比較、要求単位の回帰試験を追加しました。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/pull/14376#pullrequestreview-6081868331)・[第三者の応答](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607)・[案件](https://github.com/pydantic/pydantic-ai/pull/14376)。[本線マージ](https://github.com/pydantic/pydantic-ai/commit/6db87f6baa0fa6ebc05e45871061639a42b98003)、[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 104. Qwen Code｜未使用の割当と稼働中の実行権限を区別する復旧設計
+
+中川マスターは、停止中の実行主体への割当が拒否された場合、未使用の当該割当だけを解除し、稼働中の書込権限や不明な結果を巻き込まない条件を提示。開発者は核心条件に同意して実装を発展させました。安定版v0.29.2とはコミット系譜が分岐しているため、確認した配布先はプレビュー版です。
+
+[元の指摘](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691)・[第三者の応答](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086)・[案件](https://github.com/QwenLM/qwen-code/pull/18839)。[本線マージ](https://github.com/QwenLM/qwen-code/commit/1315ce3a6564ee1af9832369b87291bd56b000e2)、[v0.29.2-preview.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 105. Qwen Code｜AIの記憶処理位置がJSONとして読めても正しいとは限らない
+
+中川マスターは負数・文字列・小数の位置指定が記憶の抽出範囲を誤らせる条件を指摘。開発者が非負の安全な整数の検査と回帰試験を追加し、独立レビュアーはマスターの七条件の検査を明記して確認しました。別の検証者による解析エラーの指摘と区別します。
+
+[元の指摘](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708)・[第三者の応答](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900)・[案件](https://github.com/QwenLM/qwen-code/pull/18230)。[本線マージ](https://github.com/QwenLM/qwen-code/commit/94b1d9dc0d42dabab71adc6f94a23eab80d95889)、[v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 106. Hermes Agent｜依存関係の準備許可をプラグインの導入許可に拡大しない
+
+中川マスターが、Python依存関係の準備と外部プラグインコードの導入・有効化を分ける条件を指摘。開発者は既存の移行対象と新規導入を区別し、非対話環境の導入可否を制限する修正と試験を実装しました。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936)・[第三者の応答](https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7210634867)・[案件](https://github.com/NousResearch/hermes-agent/pull/159622)。[本線マージ](https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e)、[v0.23.6](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6)への収録をコミット系譜で確認。実利用者の効果は未確認。
+
+## 107. Hermes Agent｜作業カードの起源を推測で埋めず正しく記録する設計
+
+利用者は666件のカードのうち543件の起源が追えないと報告。中川マスターがソース上の三つの訂正と五つの受入条件を提示し、報告者はすべてを採用してissue本文に帰属を明記しました。確かな起源だけを記録し、不明なものは不明のまま保持する設計です。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775)・[第三者の応答](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171)・[案件](https://github.com/NousResearch/hermes-agent/issues/161940)。第三者の設計判断・後続対応の段階です。この指摘に対する修正の実装・マージは未確認です。
+
+## 108. Hermes Agent｜子AIの識別子と実行権限を分ける設計
+
+中川マスターは子エージェントの識別子、結果通知、実際の稼働期間を別に扱う条件と四つの試験を提示。プラグイン開発者は識別子は相関用であって権限ではないと同意し、実行単位で権限を管理し有効な範囲がなければ拒否する設計と試験の追加意思を明示しました。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7251901003)・[第三者の応答](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7252210561)・[案件](https://github.com/NousResearch/hermes-agent/issues/161377)。第三者の設計判断・後続対応の段階です。この指摘に対する修正の実装・マージは未確認です。
+
+## 109. Hermes Agent｜提供側の障害を利用者の承認拒否と取り違えない
+
+中川マスターは、障害の構造化された情報より古い拒否文言を優先すると、別の障害を承認待ちと誤分類する条件を指摘。開発者が優先順位を修正し、別の利用者も自身のKanban履歴で分類器を検証しました。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7237412028)・[第三者の応答](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7247608388)・[案件](https://github.com/NousResearch/hermes-agent/pull/161030) · [追加資料](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7249578859)。開発者側の修正・検証段階。PRは未マージです。
+
+## 110. Hermes Agent｜ワークフローを停止しても既に完了した処理の証拠を残す
+
+中川マスターは、後続処理を停止することと既に成立した処理の結果を保存することを区別するよう提案。開発者は三項目のループ試験で先行結果と完了済みセッションを保持し、後続項目を開始せず、完了証拠が不明なら中断とする実装を報告しました。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/pull/161313#pullrequestreview-6102402300)・[第三者の応答](https://github.com/NousResearch/hermes-agent/pull/161313#issuecomment-7283962658)・[案件](https://github.com/NousResearch/hermes-agent/pull/161313)。開発者側の修正・検証段階。PRは未マージです。
+
+## 111. Hermes Agent｜圧縮を無効にした設定をすべての保存経路で守る
+
+中川マスターは、後処理の圧縮を止めても直接保存が新形式を生成する反例を指摘。開発者は保存・捕捉結果の確定・退役の三経路すべてで実設定を使い、無効時TEXT、有効時BLOBを確認する試験を追加したと明示しました。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/pull/161416#pullrequestreview-6102944911)・[第三者の応答](https://github.com/NousResearch/hermes-agent/pull/161416#issuecomment-7308228941)・[案件](https://github.com/NousResearch/hermes-agent/pull/161416)。開発者側の修正・検証段階。PRは未マージです。
+
+## 112. Pydantic AI｜異なる形式で同じ認証情報を保存する際に両方を失わない設計
+
+中川マスターは暗号化形式と平文形式を別プロセスから同時保存すると互いの新規ファイルを消し得る逆例を提示。開発者は競合を認め、保存と旧ファイル削除を同一のアカウント単位の直列化範囲に置く後続課題#15181を作成しました。元PRのマージはこの競合修正とは別です。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7249414292)・[第三者の応答](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7258466541)・[案件](https://github.com/pydantic/pydantic-ai/issues/15181) · [追加資料](https://github.com/pydantic/pydantic-ai/pull/15143)。第三者の設計判断・後続対応の段階です。この指摘に対する修正の実装・マージは未確認です。
+
+## 113. Gemini CLI｜復元失敗と作業場所が未変更であることを混同しない
+
+中川マスターは復元途中で処理が失敗しても一部のファイルが既に変わり得る条件を指摘。開発者は部分復元の警告と回帰試験を別の後続対応として扱う意思を明示しました。
+
+[元の指摘](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7218783614)・[第三者の応答](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7219106835)・[案件](https://github.com/google-gemini/gemini-cli/pull/30496)。第三者の設計判断・後続対応の段階です。この指摘に対する修正の実装・マージは未確認です。
+
+## 114. Qwen Code｜記憶抽出の保持保証を実際に保持された範囲に限定する
+
+中川マスターが16件の保持上限を越えると古い位置情報が脱落し得る具体例を提示。開発者は計算を確認し、保証が有効なのは位置情報が残っている間であり、脱落時は従来の末尾範囲に戻るとPR本文を修正しました。
+
+[元の指摘](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7283373335)・[第三者の応答](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7306731861)・[案件](https://github.com/QwenLM/qwen-code/pull/15924)。開発者が文書を訂正。PRは未マージです。
+
+## 115. Hermes Agent｜指定されたAI接続先の認証情報を無関係な環境変数で上書きしない
+
+中川マスターが明示された接続先固有の認証情報より一般環境変数を優先する逆例を指摘。開発者は自分の旧実装の問題を再現し、修正を採用したと明示しました。別のレビュアーが示した残る接続条件は別途対応が必要です。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/pull/137200#pullrequestreview-5491831766)・[第三者の応答](https://github.com/NousResearch/hermes-agent/pull/137200#issuecomment-6129333417)・[案件](https://github.com/NousResearch/hermes-agent/pull/137200)。開発者側の修正・検証段階。PRは未マージです。
+
+## 116. LlamaIndex｜不正な入力を検証する前に検索索引を作成・削除しない
+
+中川マスターは最初の埋め込みベクトルの次元が不正でも索引の作成・削除が先に起き得る逆例を示しました。開発者が再現し、検証を非同期索引初期化より前へ移動、八つのパラメーター化条件を追加しました。後続要素まで検証する別条件は未解決です。
+
+[元の指摘](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146)・[第三者の応答](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570)・[案件](https://github.com/run-llama/llama_index/pull/23458)。開発者側の修正・検証段階。PRは未マージです。
 
 ## 公開された成果と、原典へ戻る道筋
 

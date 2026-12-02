@@ -4,7 +4,7 @@
 
 **中川大师的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
 
-**公开记录共100例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
+**公开记录共116例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
 
 还可以分别查看[中川大师本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
 
@@ -1684,6 +1684,8 @@ AI编程助手连接了许多工具，却因为部分工具名称发生冲突，
 
 **2026年11月19日，独立作者明确接受新的设计前提：** [中川マスター指出“清理故障连接”只是一个技术效果，不能等同于“所有者授权以后不再恢复”的独立决定及权限范围](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7013965002)。[开发者 @2SinceJuly 明确承认“这一前提是正确的，而且在当前HEAD确实可达”，随后修正4处失败清理路径并加入反向测试](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7018567916)。这是真实的设计前提采纳和独立代码改动（C2）。随后[自动审查发现pool层还有2处失败清理路径](https://github.com/QwenLM/qwen-code/pull/16661#discussion_r4635150591)。独立开发者又在[提交 be60d896](https://github.com/QwenLM/qwen-code/commit/be60d8964b918deb0c8edb80ccd30ef8c0d1dbdd) 中新增 `failed_acquire` 原因，移除两条路径上的多余断开调用，并增加防止误记为所有者主动停止的回归测试。这是开发者将“清理结果不等于授权停止恢复”进一步应用于实际代码；具体两处遗漏的发现归自动审查，不冒称中川マスター的新发现。PR仍开放，完整的类型化原因契约尚未实施；上游合并、正式发布和真实用户恢复均未证实。任选原典入口：[成立条件论人类可读说明](derivatives/003/en-human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）、[合意的记忆人类可读说明](derivatives/075/en-human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）；不暗示开发者读过原著。
 
+[12月2日作者更新](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7325012034)：增加连接拒绝时清理的回归测试，作者报告44项重点测试通过。PR尚未合并，等待必需CI执行。
+
 ## 73. LiteLLM｜新AI模型无法调用工具：开发者根据中川マスター提出的反向条件补全测试
 
 **新模型尚未进入提供者的能力目录，AI工具调用就失效了。** [LiteLLM用户问题 #48145](https://github.com/BerriAI/litellm/issues/48145)真实报告：JSON配置的提供者使用未登记模型时，`tools`无法正确传递；用户还对比了新旧LiteLLM版本。“尚未登记能力”不等于“已确认不支持工具”。
@@ -1897,7 +1899,103 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 
 插件尚未注册时暂存的路由也必须随会话删除。[中川大师指出反例](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397)：只删除已解析路由会让暂存路由留在下一次完整保存中。[开发者 @teknium1 直接确认并说明修复](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258)，[自行提交代码和回归测试](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce)。
 
-修复在同一锁内删除已解析及暂存路由，即使只有暂存路由也执行保存，并覆盖其他删除及过期路径。开发者报告[三项回归测试](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)在修复前失败、修复后通过，并使用真实网关及隔离目录进行对照。删除API返回成功后，旧版本的state.db已删除记录，但sessions.json仍保留路由；修复后两处均删除，无关路由保留。该对照中，已有退役标记在修复前就阻止了重启后复活。独立开发者实现并报告实际运行验证后，**[于2026年11月26日正式合入主线](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**。正式发行版及实际用户改善仍待核实。
+修复在同一锁内删除已解析及暂存路由，即使只有暂存路由也执行保存，并覆盖其他删除及过期路径。开发者报告[三项回归测试](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)在修复前失败、修复后通过，并使用真实网关及隔离目录进行对照。删除API返回成功后，旧版本的state.db已删除记录，但sessions.json仍保留路由；修复后两处均删除，无关路由保留。该对照中，已有退役标记在修复前就阻止了重启后复活。独立开发者实现并报告实际运行验证后，**[于2026年11月26日正式合入主线](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**。已通过提交谱系及回归测试确认[正式版v0.23.5（2026年11月28日）](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5)包含修复。实际用户效果尚待核实。
+
+## 101. Pydantic AI｜不把工作日志缺失误判为操作未执行
+
+中川大师指出，会话ID相同且已注册WorkLog，并不能证明被清除的历史都有记录。开发者复现问题，增加覆盖检查、原生及输出工具记录，并修复再次压缩时警告丢失的问题。
+
+[原始指摘](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7293963030) · [案件](https://github.com/pydantic/pydantic-ai/pull/15425) · [补充资料](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765)。[已合入主线](https://github.com/pydantic/pydantic-ai/commit/7c8a4e98a20fd36ff0af463ef641aac13ca6c883)；通过提交谱系确认[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)包含修复。实际用户效果尚待核实。
+
+## 102. Pydantic AI｜区分生成已完成与验证期间取消，保留正常完成流程
+
+中川大师指出，供应方已经完成响应而输出验证仍在等待，与中途取消未完成响应不同。作者在PR正文明确署名归因，修复前者的正常完成和after_run，拒绝把后者的不完整输出作为最终结果。
+
+[原始指摘](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/15545) · [案件](https://github.com/pydantic/pydantic-ai/pull/15545)。[已合入主线](https://github.com/pydantic/pydantic-ai/commit/7af6438f9e31bee34a03f939eba2c6fe58650768)；通过提交谱系确认[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)包含修复。实际用户效果尚待核实。
+
+## 103. Pydantic AI｜保留来源不等于保留内容及有效范围
+
+中川大师提出反例：不同AI工具路径的适配测试在来源相同的情况下，仍可能漏掉内容或请求范围变化。作者确认缺口，增加scope、固定内容及请求范围回归检查。此为测试强化，并非证明已有生产环境变异。
+
+[原始指摘](https://github.com/pydantic/pydantic-ai/pull/14376#pullrequestreview-6081868331) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607) · [案件](https://github.com/pydantic/pydantic-ai/pull/14376)。[已合入主线](https://github.com/pydantic/pydantic-ai/commit/6db87f6baa0fa6ebc05e45871061639a42b98003)；通过提交谱系确认[v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)包含修复。实际用户效果尚待核实。
+
+## 104. Qwen Code｜恢复时区分尚未使用的分配与正在生效的写入权限
+
+中川大师提出：确定拒绝后，只撤销对应且尚未使用的分配，不撤销现有写入权限或结果不明的操作。开发者同意核心条件并完善实现。稳定版v0.29.2的提交谱系分叉，已确认包含修复的是预览版。
+
+[原始指摘](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691) · [接收方回应](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086) · [案件](https://github.com/QwenLM/qwen-code/pull/18839)。[已合入主线](https://github.com/QwenLM/qwen-code/commit/1315ce3a6564ee1af9832369b87291bd56b000e2)；通过提交谱系确认[v0.29.2-preview.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0)包含修复。实际用户效果尚待核实。
+
+## 105. Qwen Code｜可解析的记忆游标仍可能在语义上无效
+
+中川大师指出负数、字符串及小数偏移与JSON解析错误不同。开发者增加非负安全整数检查及保留其他会话进度的回归测试。独立评审明确引用其七项解码检查；其他评审的解析错误发现另行归因。
+
+[原始指摘](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708) · [接收方回应](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900) · [案件](https://github.com/QwenLM/qwen-code/pull/18230)。[已合入主线](https://github.com/QwenLM/qwen-code/commit/94b1d9dc0d42dabab71adc6f94a23eab80d95889)；通过提交谱系确认[v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)包含修复。实际用户效果尚待核实。
+
+## 106. Hermes Agent｜准备依赖的许可不等于安装插件的许可
+
+中川大师区分准备Python依赖与安装、启用外部插件代码的许可。开发者修复非交互安装的迁移和策略条件，并增加回归测试。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936) · [接收方回应](https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7210634867) · [案件](https://github.com/NousResearch/hermes-agent/pull/159622)。[已合入主线](https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e)；通过提交谱系确认[v0.23.6](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6)包含修复。实际用户效果尚待核实。
+
+## 107. Hermes Agent｜记录任务卡片真实来源，不猜测填补缺失
+
+操作者报告666张卡片中543张无法追溯来源。中川大师提出三处源码订正及五项验收条件，报告者明确采纳并在issue正文署名。仅记录可证实的来源，未知保持未知。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775) · [接收方回应](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171) · [案件](https://github.com/NousResearch/hermes-agent/issues/161940)。已记录接收方的设计决定或后续意向；此项修正的实现及合并尚待核实。
+
+## 108. Hermes Agent｜子智能体标识用于关联，不等于执行权限
+
+中川大师区分逻辑子标识、结果通知与资源实际生命周期，并提出四项检查。插件开发者同意按运行管理权限、无有效范围则拒绝、不回退到父主体，并表示将增加四项回归。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7251901003) · [接收方回应](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7252210561) · [案件](https://github.com/NousResearch/hermes-agent/issues/161377)。已记录接收方的设计决定或后续意向；此项修正的实现及合并尚待核实。
+
+## 109. Hermes Agent｜不把供应方故障误判为用户拒绝授权
+
+中川大师指出，旧拒绝文字优先于结构化供应方故障会导致误分类。作者修复优先级并增加检查；另一操作者也报告使用自身Kanban历史验证分类器。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7237412028) · [接收方回应](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7247608388) · [案件](https://github.com/NousResearch/hermes-agent/pull/161030) · [补充资料](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7249578859)。处于接收方修正或验证阶段，PR尚未合并。
+
+## 110. Hermes Agent｜取消工作流不应抹去已完成操作的证据
+
+中川大师区分停止后续流程与保存已成立的执行结果。作者增加三项循环取消测试，保留已完成结果和会话链接，不启动后续项目，凭据不明则记录中断。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/pull/161313#pullrequestreview-6102402300) · [接收方回应](https://github.com/NousResearch/hermes-agent/pull/161313#issuecomment-7283962658) · [案件](https://github.com/NousResearch/hermes-agent/pull/161313)。处于接收方修正或验证阶段，PR尚未合并。
+
+## 111. Hermes Agent｜所有写入路径都必须遵守关闭压缩的配置
+
+中川大师指出，关闭后台压缩并不阻止直接写入产生新格式。作者明确报告增加真实配置下的三条写入路径测试：关闭时TEXT，开启时BLOB。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/pull/161416#pullrequestreview-6102944911) · [接收方回应](https://github.com/NousResearch/hermes-agent/pull/161416#issuecomment-7308228941) · [案件](https://github.com/NousResearch/hermes-agent/pull/161416)。处于接收方修正或验证阶段，PR尚未合并。
+
+## 112. Pydantic AI｜不同格式并发写入凭据时避免双方同时丢失
+
+中川大师指出加密与明文格式的并发保存可能互删新文件。作者确认并建立#15181后续任务，将发布及旧文件清理置于同一账户串行范围。原PR合并不代表该竞争修复。
+
+[原始指摘](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7249414292) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7258466541) · [案件](https://github.com/pydantic/pydantic-ai/issues/15181) · [补充资料](https://github.com/pydantic/pydantic-ai/pull/15143)。已记录接收方的设计决定或后续意向；此项修正的实现及合并尚待核实。
+
+## 113. Gemini CLI｜恢复失败不等于工作区未发生变化
+
+中川大师指出恢复过程中失败时，部分文件仍可能已经改变。作者明确表示将以独立后续任务处理部分恢复警告和回归测试。
+
+[原始指摘](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7218783614) · [接收方回应](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7219106835) · [案件](https://github.com/google-gemini/gemini-cli/pull/30496)。已记录接收方的设计决定或后续意向；此项修正的实现及合并尚待核实。
+
+## 114. Qwen Code｜记忆窗口保持保证仅适用于仍保留的定位记录
+
+中川大师指出16条定位记录上限会淘汰旧会话。作者确认计算并修订PR正文，保证仅适用于仍保留的定位，淘汰后回到原有末尾40条行为。
+
+[原始指摘](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7283373335) · [接收方回应](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7306731861) · [案件](https://github.com/QwenLM/qwen-code/pull/15924)。作者已修订文档，PR尚未合并。
+
+## 115. Hermes Agent｜不让通用环境凭据覆盖指定AI供应方的显式密钥
+
+中川大师指出通用环境变量优先于指定供应方凭据的反例。作者复现自身旧实现的问题并明确采纳修复。其他评审提出的剩余问题另行处理。
+
+[原始指摘](https://github.com/NousResearch/hermes-agent/pull/137200#pullrequestreview-5491831766) · [接收方回应](https://github.com/NousResearch/hermes-agent/pull/137200#issuecomment-6129333417) · [案件](https://github.com/NousResearch/hermes-agent/pull/137200)。处于接收方修正或验证阶段，PR尚未合并。
+
+## 116. LlamaIndex｜先验证非法向量，再进行可能破坏索引的初始化
+
+中川大师指出首个向量维度无效时仍可能先创建或删除索引。作者复现并将验证移到异步初始化之前，增加八项参数化检查，报告19项测试通过。后续元素的预检仍是独立问题。
+
+[原始指摘](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146) · [接收方回应](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570) · [案件](https://github.com/run-llama/llama_index/pull/23458)。处于接收方修正或验证阶段，PR尚未合并。
 
 ## 本页可以支持什么结论，以及不能支持什么结论
 

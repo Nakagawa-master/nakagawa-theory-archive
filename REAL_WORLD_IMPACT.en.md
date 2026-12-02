@@ -4,7 +4,7 @@ Language: [日本語](REAL_WORLD_IMPACT.md) | **English** | [中文](REAL_WORLD_
 
 **Nakagawa Master's specific findings led other developers to change code, write tests, and merge fixes.** The original review discussions, receiving developers' commits, tests and release records are all linked for direct inspection.
 
-**100 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
+**116 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
 
 You can also explore [Nakagawa Master's own GitHub activity](https://github.com/Nakagawa-master) and [the author's original theory archive](https://master.ricette.jp/) separately from these independently verifiable implementation records.
 
@@ -1677,6 +1677,8 @@ A [separate reviewer then found a new restart regression: connection-keyed teard
 
 **New explicit author acceptance on November 19, 2026:** [Nakagawa Master separated closing a failed transport (an effect) from an owner's authorization to forbid future recovery (a distinct decision with its own scope and lifetime)](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7013965002). [@2SinceJuly explicitly replied that “The premise was right, and it was reachable on HEAD,” then changed four failure-cleanup paths and added opposite-case tests](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7018567916). This is genuine independent acceptance of a design premise with code changes (C2). [A later automated review found two additional pool cleanup paths](https://github.com/QwenLM/qwen-code/pull/16661#discussion_r4635150591); independently authored [commit be60d896](https://github.com/QwenLM/qwen-code/commit/be60d8964b918deb0c8edb80ccd30ef8c0d1dbdd) then added the `failed_acquire` cause, removed redundant disconnects in both pool failure paths, and added a regression test against misclassifying failed acquisition as owner-authorized shutdown. This is further independent implementation of the distinction between a cleanup effect and authorization to stop recovery; the identification of those two particular paths belongs to the automated reviewer, not to Nakagawa Master. The PR is still OPEN, and the broader typed cause contract remains deferred. Merge, containing release and real-user recovery are not yet verified. Optional original routes: [Establishment Conditions Theory — human entry](derivatives/003/en-human-entry.md) ([original](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)) and [Memory of Consensus — human entry](derivatives/075/en-human-entry.md) ([original](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)). No claim of developer reading the original theories.
 
+[December 2 author update](https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7325012034): an additional rejected-connection cleanup regression was added; the author reports 44 focused tests passing. The PR remains open, awaiting required CI execution.
+
 ## 73. LiteLLM | A new AI model loses its tools: a developer adopted Nakagawa Master's missing negative condition
 
 **A new model appears in a provider before its capabilities enter the catalog, and tool calling breaks.** In a [real LiteLLM user report #48145](https://github.com/BerriAI/litellm/issues/48145), an uncatalogued model on a JSON-defined provider failed to receive the `tools` setting; the reporter contrasted newer and older LiteLLM versions. “Not yet listed” is not the same as “known not to support tools.”
@@ -1890,7 +1892,103 @@ Copying an unexpected MCP server response into an error or log may retain sensit
 
 A route held because its plugin platform has not registered must still be removed when its session is deleted. [Nakagawa Master identified the counterexample](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397): deleting live routes alone leaves a held route in the next full snapshot. [Developer @teknium1 explicitly confirmed and credited the finding](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258) and [implemented the correction and tests](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce).
 
-The fix removes both live and held routes under the same lock, persists held-only removal, and applies the same distinction to sibling removal and expiry paths. The author reported [three regression tests](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370) red before and green after, plus an A/B run using a real gateway and isolated home. Immediately after DELETE returned success, the old sessions.json still held the route although state.db did not; the fixed version removed it from both. Unrelated routes survived. The existing retirement marker already prevented restart resurrection in that test. **[Merged upstream on November 26, 2026](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)** after independent implementation and author-reported live verification. A containing release and affected-user outcomes remain unverified.
+The fix removes both live and held routes under the same lock, persists held-only removal, and applies the same distinction to sibling removal and expiry paths. The author reported [three regression tests](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370) red before and green after, plus an A/B run using a real gateway and isolated home. Immediately after DELETE returned success, the old sessions.json still held the route although state.db did not; the fixed version removed it from both. Unrelated routes survived. The existing retirement marker already prevented restart resurrection in that test. **[Merged upstream on November 26, 2026](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)** after independent implementation and author-reported live verification. [Stable v0.23.5 (November 28, 2026)](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) contains the merge and regression tests. Affected-user outcomes remain unverified.
+
+## 101. Pydantic AI | Do not mistake an incomplete work log for proof an action never ran
+
+Nakagawa Master identified that a matching conversation and registered WorkLog do not prove coverage of cleared history. The developer reproduced the gap, added coverage warnings and native/output tool logging, then confirmed a further fix carrying incompleteness across resets.
+
+[Original finding](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [Receiver response](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7293963030) · [Case](https://github.com/pydantic/pydantic-ai/pull/15425) · [Additional evidence](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765)。[Merged upstream](https://github.com/pydantic/pydantic-ai/commit/7c8a4e98a20fd36ff0af463ef641aac13ca6c883); [v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 102. Pydantic AI | Preserve normal completion when cancellation arrives during validation
+
+Nakagawa Master identified the distinction between an interrupted response and one already finished by the provider while output validation is still pending. The author explicitly credits that finding and implemented normal completion and after_run for the latter, while refusing final output from interrupted streams.
+
+[Original finding](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298) · [Receiver response](https://github.com/pydantic/pydantic-ai/pull/15545) · [Case](https://github.com/pydantic/pydantic-ai/pull/15545)。[Merged upstream](https://github.com/pydantic/pydantic-ai/commit/7af6438f9e31bee34a03f939eba2c6fe58650768); [v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 103. Pydantic AI | Preserving attribution is not necessarily preserving content or lifetime
+
+Nakagawa Master showed that the route conformance projection could miss changed content or request scope with identical provenance. The author confirmed the gap and added scope comparison, deterministic content comparison and a request-scoped regression probe. This is a stronger conformance test, not proof of a previously observed production mutation.
+
+[Original finding](https://github.com/pydantic/pydantic-ai/pull/14376#pullrequestreview-6081868331) · [Receiver response](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607) · [Case](https://github.com/pydantic/pydantic-ai/pull/14376)。[Merged upstream](https://github.com/pydantic/pydantic-ai/commit/6db87f6baa0fa6ebc05e45871061639a42b98003); [v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 104. Qwen Code | Separate unconsumed reservations from live writer authority during recovery
+
+Nakagawa Master proposed abandoning only the exact unconsumed claim following definitive refusal, never a live writer or an ambiguous outcome. The developer agreed with the core contract and refined the implementation. Stable v0.29.2 diverges; the verified containing distribution is the preview.
+
+[Original finding](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691) · [Receiver response](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086) · [Case](https://github.com/QwenLM/qwen-code/pull/18839)。[Merged upstream](https://github.com/QwenLM/qwen-code/commit/1315ce3a6564ee1af9832369b87291bd56b000e2); [v0.29.2-preview.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 105. Qwen Code | A parseable memory cursor can still be semantically invalid
+
+Nakagawa Master identified negative, string and fractional offsets as distinct from JSON parse errors. The author added safe non-negative integer checks and regressions preserving unrelated session progress. An independent reviewer explicitly cited his seven-case decoder check; other reviewers' parse-error findings remain separately credited.
+
+[Original finding](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708) · [Receiver response](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900) · [Case](https://github.com/QwenLM/qwen-code/pull/18230)。[Merged upstream](https://github.com/QwenLM/qwen-code/commit/94b1d9dc0d42dabab71adc6f94a23eab80d95889); [v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 106. Hermes Agent | Dependency preparation does not authorize plugin installation
+
+Nakagawa Master distinguished permission to prepare dependencies from permission to install and activate external plugin code. The developer reported a fix limiting noninteractive installation to the appropriate migration and policy conditions and added tests.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936) · [Receiver response](https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7210634867) · [Case](https://github.com/NousResearch/hermes-agent/pull/159622)。[Merged upstream](https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e); [v0.23.6](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6) contains the merge by commit ancestry. Affected-user outcomes remain unverified.
+
+## 107. Hermes Agent | Record task origin without inventing missing provenance
+
+An operator reported 543 of 666 cards without traceable origin. Nakagawa Master corrected three source details and proposed five acceptance conditions; the reporter explicitly adopted and credited them in the issue. Verified origin is distinguished from unknown origin.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775) · [Receiver response](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171) · [Case](https://github.com/NousResearch/hermes-agent/issues/161940)。The receiver's design decision or follow-up intent is recorded; implementation and merge of this specific correction are unverified.
+
+## 108. Hermes Agent | A child agent identifier is correlation, not authority
+
+Nakagawa Master separated logical child identity, result notification and resource lifetime, proposing four controls. The plugin developer agreed to per-run grants, fail-closed behavior without a live scope, no parent-actor fallback and four regression cases.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7251901003) · [Receiver response](https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7252210561) · [Case](https://github.com/NousResearch/hermes-agent/issues/161377)。The receiver's design decision or follow-up intent is recorded; implementation and merge of this specific correction are unverified.
+
+## 109. Hermes Agent | Do not confuse a provider failure with a user's consent refusal
+
+Nakagawa Master identified the precedence error when a structured provider failure could be overridden by refusal prose. The author fixed the precedence and added controls; a separate operator reported replaying the classifier against their own Kanban history.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7237412028) · [Receiver response](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7247608388) · [Case](https://github.com/NousResearch/hermes-agent/pull/161030) · [Additional evidence](https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7249578859)。Receiver-side implementation or testing stage; the PR remains open.
+
+## 110. Hermes Agent | Cancellation must not erase evidence of already completed work
+
+Nakagawa Master separated graph cancellation from known execution outcomes. The author added a three-item cancellation test preserving completed results and session references, preventing subsequent items from starting and retaining interruption when a receipt is unknown.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/pull/161313#pullrequestreview-6102402300) · [Receiver response](https://github.com/NousResearch/hermes-agent/pull/161313#issuecomment-7283962658) · [Case](https://github.com/NousResearch/hermes-agent/pull/161313)。Receiver-side implementation or testing stage; the PR remains open.
+
+## 111. Hermes Agent | Honor compression opt-out on every write path
+
+Nakagawa Master showed that disabling housekeeping alone does not stop direct creation of the new storage format. The author explicitly reported real-config regressions covering settlement, captured-result resolution and retirement, asserting TEXT with compression off and BLOB with it on.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/pull/161416#pullrequestreview-6102944911) · [Receiver response](https://github.com/NousResearch/hermes-agent/pull/161416#issuecomment-7308228941) · [Case](https://github.com/NousResearch/hermes-agent/pull/161416)。Receiver-side implementation or testing stage; the PR remains open.
+
+## 112. Pydantic AI | Preserve credentials during concurrent mixed-mode writes
+
+Nakagawa Master identified a race in which different storage modes could each delete the other's new credential file. The author confirmed it and opened #15181 to serialize publication and cleanup per account. The earlier merged fallback PR is not the race fix.
+
+[Original finding](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7249414292) · [Receiver response](https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7258466541) · [Case](https://github.com/pydantic/pydantic-ai/issues/15181) · [Additional evidence](https://github.com/pydantic/pydantic-ai/pull/15143)。The receiver's design decision or follow-up intent is recorded; implementation and merge of this specific correction are unverified.
+
+## 113. Gemini CLI | A failed restore does not prove the workspace is unchanged
+
+Nakagawa Master identified the possibility of partial workspace changes before a restoration failure. The author explicitly agreed to handle the partial-restore warning and regression in a separate follow-up.
+
+[Original finding](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7218783614) · [Receiver response](https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7219106835) · [Case](https://github.com/google-gemini/gemini-cli/pull/30496)。The receiver's design decision or follow-up intent is recorded; implementation and merge of this specific correction are unverified.
+
+## 114. Qwen Code | Limit a memory-window guarantee to retained pins
+
+Nakagawa Master showed how the 16-entry pin limit can evict an earlier session. The author confirmed the arithmetic and changed the PR description to limit the no-drop guarantee to retained pins, documenting the fallback to the existing last-40 behavior.
+
+[Original finding](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7283373335) · [Receiver response](https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7306731861) · [Case](https://github.com/QwenLM/qwen-code/pull/15924)。The author updated the documentation; the PR remains open.
+
+## 115. Hermes Agent | Do not let ambient credentials override a named provider's explicit key
+
+Nakagawa Master identified the precedence error where generic environment credentials masked a named provider's explicit credentials. The author reproduced the error and explicitly adopted the fix. Other reviewers identified separate remaining gaps.
+
+[Original finding](https://github.com/NousResearch/hermes-agent/pull/137200#pullrequestreview-5491831766) · [Receiver response](https://github.com/NousResearch/hermes-agent/pull/137200#issuecomment-6129333417) · [Case](https://github.com/NousResearch/hermes-agent/pull/137200)。Receiver-side implementation or testing stage; the PR remains open.
+
+## 116. LlamaIndex | Validate invalid embeddings before destructive index initialization
+
+Nakagawa Master showed that an invalid first embedding could trigger index creation/drop before validation. The author reproduced the failure, moved the check before async initialization and added eight parameterized controls, reporting 19 passing tests. The separate later-element preflight question remains open.
+
+[Original finding](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146) · [Receiver response](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570) · [Case](https://github.com/run-llama/llama_index/pull/23458)。Receiver-side implementation or testing stage; the PR remains open.
 
 ## What the public source record reveals
 

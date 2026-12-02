@@ -5631,8 +5631,8 @@
         "ownership": "A separate reviewer/bot, not Nakagawa Master, showed a deliberate operator Disconnect could still be reversed through a non-abort reconnect/replay path; pooled transport/coalescing issues remain separately reported."
       },
       "source_snapshot": {
-        "checked_on": "2026-11-21",
-        "head": "43abcc327fbcd6e47920c71b685be50656eb74df",
+        "checked_on": "2026-12-02",
+        "head": "7242a059",
         "status": "OPEN",
         "merged": false,
         "containing_release": "NOT_VERIFIED",
@@ -5692,6 +5692,11 @@
         "later_distinct_source": "https://github.com/QwenLM/qwen-code/pull/16661#discussion_r4635150591",
         "later_distinct_implementation": "Two additional pool cleanup paths later repaired after a different bot reviewer finding; not independently authored by Master.",
         "origin_fit_boundary": "One precise applied structural premise compatible with the published establishment-conditions original. Developer did not attest autonomous reading of the complete original theory corpus."
+      },
+      "additional_2026_12_02": {
+        "author_reply": "https://github.com/QwenLM/qwen-code/pull/16661#issuecomment-7325012034",
+        "summary": "Author reports rejected unpooled connection cleanup regression, 44 focused tests; required CI still awaiting maintainer execution.",
+        "not_claimed": "merge or installed recovery"
       }
     },
     {
@@ -6377,24 +6382,530 @@
         "tests_url": "https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370",
         "summary": "Live and held routes are removed under lock; both state.db and sessions.json verified by author immediately after deletion, with unrelated routes retained. Existing retirement marker already prevented restart resurrection."
       },
-      "current_stage": "merge_or_integration",
+      "current_stage": "release_deployment_or_verified_use",
       "status": {
-        "checked_utc_date": "2026-11-26",
+        "checked_utc_date": "2026-12-02",
         "pr": "https://github.com/NousResearch/hermes-agent/pull/160253",
         "upstream": "MERGED",
         "author_reported_live_test": "https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258",
         "merge_commit": "5d3c913320579d76f8cc27b626968d904ad5d2b0",
         "merged_at_utc": "2026-11-26T08:08:26Z",
-        "latest_stable_checked": "v0.23.4",
-        "containing_release": "NOT_VERIFIED"
+        "latest_stable_checked": "v0.23.5",
+        "containing_release": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+        "release_ancestry": {
+          "ahead_by": 578,
+          "behind_by": 0
+        }
       },
       "human_numbered_case": 100,
       "not_claimed": [
-        "containing release",
         "installed-user behavior",
         "independent model original selection",
         "whole-theory endorsement"
       ]
+    },
+    {
+      "case_id": "pydantic-15425-worklog-coverage-warning",
+      "topic": "Do not mistake an incomplete work log for proof an action never ran",
+      "external_repository": "pydantic/pydantic-ai",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7293963030",
+        "actor": "dsfaccini (Claude Code on behalf of David)",
+        "relationship": "Nakagawa Master identified that a matching conversation and registered WorkLog do not prove coverage of cleared history. The developer reproduced the gap, added coverage warnings and native/output tool logging, then confirmed a further fix carrying incompleteness across resets."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/pydantic/pydantic-ai/pull/15425",
+        "upstream": "MERGED",
+        "merge_commit": "7c8a4e98a20fd36ff0af463ef641aac13ca6c883",
+        "containing_release": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
+        "release_type": "stable",
+        "additional_evidence": "https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765"
+      },
+      "human_numbered_case": 101,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/pydantic/pydantic-ai/commit/7c8a4e98a20fd36ff0af463ef641aac13ca6c883",
+        "summary": "Nakagawa Master identified that a matching conversation and registered WorkLog do not prove coverage of cleared history. The developer reproduced the gap, added coverage warnings and native/output tool logging, then confirmed a further fix carrying incompleteness across resets."
+      }
+    },
+    {
+      "case_id": "pydantic-15545-completed-before-validation-cancel",
+      "topic": "Preserve normal completion when cancellation arrives during validation",
+      "external_repository": "pydantic/pydantic-ai",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/pydantic/pydantic-ai/pull/15545",
+        "actor": "DouweM",
+        "relationship": "Nakagawa Master identified the distinction between an interrupted response and one already finished by the provider while output validation is still pending. The author explicitly credits that finding and implemented normal completion and after_run for the latter, while refusing final output from interrupted streams."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/pydantic/pydantic-ai/pull/15545",
+        "upstream": "MERGED",
+        "merge_commit": "7af6438f9e31bee34a03f939eba2c6fe58650768",
+        "containing_release": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
+        "release_type": "stable"
+      },
+      "human_numbered_case": 102,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/pydantic/pydantic-ai/commit/7af6438f9e31bee34a03f939eba2c6fe58650768",
+        "summary": "Nakagawa Master identified the distinction between an interrupted response and one already finished by the provider while output validation is still pending. The author explicitly credits that finding and implemented normal completion and after_run for the latter, while refusing final output from interrupted streams."
+      }
+    },
+    {
+      "case_id": "pydantic-14376-capability-content-scope",
+      "topic": "Preserving attribution is not necessarily preserving content or lifetime",
+      "external_repository": "pydantic/pydantic-ai",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/pydantic/pydantic-ai/pull/14376#pullrequestreview-6081868331",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607",
+        "actor": "DouweM",
+        "relationship": "Nakagawa Master showed that the route conformance projection could miss changed content or request scope with identical provenance. The author confirmed the gap and added scope comparison, deterministic content comparison and a request-scoped regression probe. This is a stronger conformance test, not proof of a previously observed production mutation."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/pydantic/pydantic-ai/pull/14376",
+        "upstream": "MERGED",
+        "merge_commit": "6db87f6baa0fa6ebc05e45871061639a42b98003",
+        "containing_release": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
+        "release_type": "stable"
+      },
+      "human_numbered_case": 103,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/pydantic/pydantic-ai/commit/6db87f6baa0fa6ebc05e45871061639a42b98003",
+        "summary": "Nakagawa Master showed that the route conformance projection could miss changed content or request scope with identical provenance. The author confirmed the gap and added scope comparison, deterministic content comparison and a request-scoped regression probe. This is a stronger conformance test, not proof of a previously observed production mutation."
+      }
+    },
+    {
+      "case_id": "qwen-18514-18839-exact-unconsumed-claim",
+      "topic": "Separate unconsumed reservations from live writer authority during recovery",
+      "external_repository": "QwenLM/qwen-code",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086",
+        "actor": "doudouOUC",
+        "relationship": "Nakagawa Master proposed abandoning only the exact unconsumed claim following definitive refusal, never a live writer or an ambiguous outcome. The developer agreed with the core contract and refined the implementation. Stable v0.29.2 diverges; the verified containing distribution is the preview."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/QwenLM/qwen-code/pull/18839",
+        "upstream": "MERGED",
+        "merge_commit": "1315ce3a6564ee1af9832369b87291bd56b000e2",
+        "containing_release": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0",
+        "release_type": "preview"
+      },
+      "human_numbered_case": 104,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/QwenLM/qwen-code/commit/1315ce3a6564ee1af9832369b87291bd56b000e2",
+        "summary": "Nakagawa Master proposed abandoning only the exact unconsumed claim following definitive refusal, never a live writer or an ambiguous outcome. The developer agreed with the core contract and refined the implementation. Stable v0.29.2 diverges; the verified containing distribution is the preview."
+      }
+    },
+    {
+      "case_id": "qwen-18230-memory-cursor-semantic-validation",
+      "topic": "A parseable memory cursor can still be semantically invalid",
+      "external_repository": "QwenLM/qwen-code",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900",
+        "actor": "yiliang114 (reviewer); callmeYe (author)",
+        "relationship": "Nakagawa Master identified negative, string and fractional offsets as distinct from JSON parse errors. The author added safe non-negative integer checks and regressions preserving unrelated session progress. An independent reviewer explicitly cited his seven-case decoder check; other reviewers' parse-error findings remain separately credited."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/QwenLM/qwen-code/pull/18230",
+        "upstream": "MERGED",
+        "merge_commit": "94b1d9dc0d42dabab71adc6f94a23eab80d95889",
+        "containing_release": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+        "release_type": "stable"
+      },
+      "human_numbered_case": 105,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/QwenLM/qwen-code/commit/94b1d9dc0d42dabab71adc6f94a23eab80d95889",
+        "summary": "Nakagawa Master identified negative, string and fractional offsets as distinct from JSON parse errors. The author added safe non-negative integer checks and regressions preserving unrelated session progress. An independent reviewer explicitly cited his seven-case decoder check; other reviewers' parse-error findings remain separately credited."
+      }
+    },
+    {
+      "case_id": "hermes-159622-migration-permission-revocation",
+      "topic": "Dependency preparation does not authorize plugin installation",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/159622#pullrequestreview-6048308936",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/159622#issuecomment-7210634867",
+        "actor": "teknium1",
+        "relationship": "Nakagawa Master distinguished permission to prepare dependencies from permission to install and activate external plugin code. The developer reported a fix limiting noninteractive installation to the appropriate migration and policy conditions and added tests."
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/pull/159622",
+        "upstream": "MERGED",
+        "merge_commit": "c13419ca582de55ba66591103d6b3d254b4ae10e",
+        "containing_release": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+        "release_type": "stable"
+      },
+      "human_numbered_case": 106,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/NousResearch/hermes-agent/commit/c13419ca582de55ba66591103d6b3d254b4ae10e",
+        "summary": "Nakagawa Master distinguished permission to prepare dependencies from permission to install and activate external plugin code. The developer reported a fix limiting noninteractive installation to the appropriate migration and policy conditions and added tests."
+      }
+    },
+    {
+      "case_id": "hermes-161940-kanban-origin-provenance",
+      "topic": "Record task origin without inventing missing provenance",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171",
+        "actor": "xman892",
+        "relationship": "An operator reported 543 of 666 cards without traceable origin. Nakagawa Master corrected three source details and proposed five acceptance conditions; the reporter explicitly adopted and credited them in the issue. Verified origin is distinguished from unknown origin."
+      },
+      "current_stage": "explicit_third_party_response_or_restatement",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/issues/161940",
+        "upstream": "DESIGN_OR_FOLLOWUP_ONLY"
+      },
+      "human_numbered_case": 107,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ]
+    },
+    {
+      "case_id": "hermes-161377-child-correlation-not-authority",
+      "topic": "A child agent identifier is correlation, not authority",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7251901003",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/issues/161377#issuecomment-7252210561",
+        "actor": "Larry-Osakwe",
+        "relationship": "Nakagawa Master separated logical child identity, result notification and resource lifetime, proposing four controls. The plugin developer agreed to per-run grants, fail-closed behavior without a live scope, no parent-actor fallback and four regression cases."
+      },
+      "current_stage": "explicit_third_party_response_or_restatement",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/issues/161377",
+        "upstream": "DESIGN_OR_FOLLOWUP_ONLY"
+      },
+      "human_numbered_case": 108,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ]
+    },
+    {
+      "case_id": "hermes-161030-provider-failure-vs-consent",
+      "topic": "Do not confuse a provider failure with a user's consent refusal",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7237412028",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7247608388",
+        "actor": "tydynrain369",
+        "relationship": "Nakagawa Master identified the precedence error when a structured provider failure could be overridden by refusal prose. The author fixed the precedence and added controls; a separate operator reported replaying the classifier against their own Kanban history."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/pull/161030",
+        "upstream": "OPEN_NOT_MERGED",
+        "head": "415dc22add9d619d434ad1abe3a5f87bc92b252e",
+        "additional_evidence": "https://github.com/NousResearch/hermes-agent/pull/161030#issuecomment-7249578859"
+      },
+      "human_numbered_case": 109,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161030",
+        "summary": "Nakagawa Master identified the precedence error when a structured provider failure could be overridden by refusal prose. The author fixed the precedence and added controls; a separate operator reported replaying the classifier against their own Kanban history."
+      }
+    },
+    {
+      "case_id": "hermes-161313-cancel-known-completion",
+      "topic": "Cancellation must not erase evidence of already completed work",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161313#pullrequestreview-6102402300",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161313#issuecomment-7283962658",
+        "actor": "DEADSEC-SECURITY",
+        "relationship": "Nakagawa Master separated graph cancellation from known execution outcomes. The author added a three-item cancellation test preserving completed results and session references, preventing subsequent items from starting and retaining interruption when a receipt is unknown."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/pull/161313",
+        "upstream": "OPEN_NOT_MERGED",
+        "head": "b719aed1eeac43de3d83f51c8c5ea16828ac8cea"
+      },
+      "human_numbered_case": 110,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161313",
+        "summary": "Nakagawa Master separated graph cancellation from known execution outcomes. The author added a three-item cancellation test preserving completed results and session references, preventing subsequent items from starting and retaining interruption when a receipt is unknown."
+      }
+    },
+    {
+      "case_id": "hermes-161416-compression-optout-write-policy",
+      "topic": "Honor compression opt-out on every write path",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161416#pullrequestreview-6102944911",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161416#issuecomment-7308228941",
+        "actor": "duruonanni",
+        "relationship": "Nakagawa Master showed that disabling housekeeping alone does not stop direct creation of the new storage format. The author explicitly reported real-config regressions covering settlement, captured-result resolution and retirement, asserting TEXT with compression off and BLOB with it on."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/pull/161416",
+        "upstream": "OPEN_NOT_MERGED",
+        "head": "3e29fd6b60a52e73bcf15122c9c1d53b378718cb"
+      },
+      "human_numbered_case": 111,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/161416",
+        "summary": "Nakagawa Master showed that disabling housekeeping alone does not stop direct creation of the new storage format. The author explicitly reported real-config regressions covering settlement, captured-result resolution and retirement, asserting TEXT with compression off and BLOB with it on."
+      }
+    },
+    {
+      "case_id": "pydantic-15181-mixed-credential-write-race",
+      "topic": "Preserve credentials during concurrent mixed-mode writes",
+      "external_repository": "pydantic/pydantic-ai",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7249414292",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/pydantic/pydantic-ai/pull/15143#issuecomment-7258466541",
+        "actor": "mpfaffenberger",
+        "relationship": "Nakagawa Master identified a race in which different storage modes could each delete the other's new credential file. The author confirmed it and opened #15181 to serialize publication and cleanup per account. The earlier merged fallback PR is not the race fix."
+      },
+      "current_stage": "explicit_third_party_response_or_restatement",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/pydantic/pydantic-ai/issues/15181",
+        "upstream": "DESIGN_OR_FOLLOWUP_ONLY",
+        "additional_evidence": "https://github.com/pydantic/pydantic-ai/pull/15143"
+      },
+      "human_numbered_case": 112,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ]
+    },
+    {
+      "case_id": "gemini-30496-partial-restore-disclosure",
+      "topic": "A failed restore does not prove the workspace is unchanged",
+      "external_repository": "google-gemini/gemini-cli",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7218783614",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/google-gemini/gemini-cli/pull/30496#issuecomment-7219106835",
+        "actor": "codewithfourtix",
+        "relationship": "Nakagawa Master identified the possibility of partial workspace changes before a restoration failure. The author explicitly agreed to handle the partial-restore warning and regression in a separate follow-up."
+      },
+      "current_stage": "explicit_third_party_response_or_restatement",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/google-gemini/gemini-cli/pull/30496",
+        "upstream": "DESIGN_OR_FOLLOWUP_ONLY"
+      },
+      "human_numbered_case": 113,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ]
+    },
+    {
+      "case_id": "qwen-15924-retained-memory-window-guarantee",
+      "topic": "Limit a memory-window guarantee to retained pins",
+      "external_repository": "QwenLM/qwen-code",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7283373335",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/QwenLM/qwen-code/pull/15924#issuecomment-7306731861",
+        "actor": "Eric-GoodBoy-Tech",
+        "relationship": "Nakagawa Master showed how the 16-entry pin limit can evict an earlier session. The author confirmed the arithmetic and changed the PR description to limit the no-drop guarantee to retained pins, documenting the fallback to the existing last-40 behavior."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/QwenLM/qwen-code/pull/15924",
+        "upstream": "OPEN_DOCUMENTATION_UPDATED",
+        "head": "f3dae8bdf60e671cbd54ab1d822d665f735bb50e"
+      },
+      "human_numbered_case": 114,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ]
+    },
+    {
+      "case_id": "hermes-137200-named-provider-credential-precedence",
+      "topic": "Do not let ambient credentials override a named provider's explicit key",
+      "external_repository": "NousResearch/hermes-agent",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/137200#pullrequestreview-5491831766",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/137200#issuecomment-6129333417",
+        "actor": "apasilacyans",
+        "relationship": "Nakagawa Master identified the precedence error where generic environment credentials masked a named provider's explicit credentials. The author reproduced the error and explicitly adopted the fix. Other reviewers identified separate remaining gaps."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/NousResearch/hermes-agent/pull/137200",
+        "upstream": "OPEN_NOT_MERGED",
+        "head": "8069af41035c8cb3df86302a02fa5a2571a71fc9"
+      },
+      "human_numbered_case": 115,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/NousResearch/hermes-agent/pull/137200",
+        "summary": "Nakagawa Master identified the precedence error where generic environment credentials masked a named provider's explicit credentials. The author reproduced the error and explicitly adopted the fix. Other reviewers identified separate remaining gaps."
+      }
+    },
+    {
+      "case_id": "llamaindex-23458-validate-before-redis-initialization",
+      "topic": "Validate invalid embeddings before destructive index initialization",
+      "external_repository": "run-llama/llama_index",
+      "origin_action": {
+        "type": "source_specific_review_or_comment",
+        "url": "https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "url": "https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570",
+        "actor": "linjiaye929",
+        "relationship": "Nakagawa Master showed that an invalid first embedding could trigger index creation/drop before validation. The author reproduced the failure, moved the check before async initialization and added eight parameterized controls, reporting 19 passing tests. The separate later-element preflight question remains open."
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-02",
+        "source": "https://github.com/run-llama/llama_index/pull/23458",
+        "upstream": "OPEN_NOT_MERGED",
+        "head": "ff6136d202e1aee8d62ab3c27acac5d99f7850a8"
+      },
+      "human_numbered_case": 116,
+      "not_claimed": [
+        "affected installed-user outcome",
+        "independent AI selection of canonical originals",
+        "endorsement of the whole theory corpus"
+      ],
+      "implementation": {
+        "url": "https://github.com/run-llama/llama_index/pull/23458",
+        "summary": "Nakagawa Master showed that an invalid first embedding could trigger index creation/drop before validation. The author reproduced the failure, moved the check before async initialization and added eight parameterized controls, reporting 19 passing tests. The separate later-element preflight question remains open."
+      }
     }
   ],
   "update_policy": "Only advance a case to a stronger evidence stage when a fresh public source directly supports that stage. Do not infer release from merge, implementation from intent, or endorsement of an entire theory from a bounded case.",
