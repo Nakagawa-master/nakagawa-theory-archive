@@ -4,7 +4,7 @@ Language: [日本語](REAL_WORLD_IMPACT.md) | **English** | [中文](REAL_WORLD_
 
 **Nakagawa Master's specific findings led other developers to change code, write tests, and merge fixes.** The original review discussions, receiving developers' commits, tests and release records are all linked for direct inspection.
 
-**100 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
+**107 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
 
 You can also explore [Nakagawa Master's own GitHub activity](https://github.com/Nakagawa-master) and [the author's original theory archive](https://master.ricette.jp/) separately from these independently verifiable implementation records.
 
@@ -1890,7 +1890,49 @@ Copying an unexpected MCP server response into an error or log may retain sensit
 
 A route held because its plugin platform has not registered must still be removed when its session is deleted. [Nakagawa Master identified the counterexample](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397): deleting live routes alone leaves a held route in the next full snapshot. [Developer @teknium1 explicitly confirmed and credited the finding](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258) and [implemented the correction and tests](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce).
 
-The fix removes both live and held routes under the same lock, persists held-only removal, and applies the same distinction to sibling removal and expiry paths. The author reported [three regression tests](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370) red before and green after, plus an A/B run using a real gateway and isolated home. Immediately after DELETE returned success, the old sessions.json still held the route although state.db did not; the fixed version removed it from both. Unrelated routes survived. The existing retirement marker already prevented restart resurrection in that test. **[Merged upstream on November 26, 2026](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)** after independent implementation and author-reported live verification. A containing release and affected-user outcomes remain unverified.
+The fix removes both live and held routes under the same lock, persists held-only removal, and applies the same distinction to sibling removal and expiry paths. The author reported [three regression tests](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370) red before and green after, plus an A/B run using a real gateway and isolated home. Immediately after DELETE returned success, the old sessions.json still held the route although state.db did not; the fixed version removed it from both. Unrelated routes survived. The existing retirement marker already prevented restart resurrection in that test. **[Merged upstream on November 26, 2026](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)** after independent implementation and author-reported live verification. The fix is included in the [stable v0.23.5 release published on November 28, 2026](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5). Affected-user outcomes remain unverified.
+
+## 101. Pydantic AI | Keep completed results when cancellation comes during validation
+
+Nakagawa Master identified a case the original cancellation report did not cover: the provider had finished, but final validation was still running. DouweM credited the observation in the pull request and changed the code and tests to preserve a valid result in that case. The change is included in the [stable release](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0). Downstream use has not been verified.
+
+[Original observation](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298) · [Recipient response](https://github.com/pydantic/pydantic-ai/pull/15545) · [Implementation and merge](https://github.com/pydantic/pydantic-ai/pull/15545).
+
+## 102. Pydantic AI | Keep warnings about missing work records across repeated resets
+
+Nakagawa Master showed that the existence of a work log did not prove it covered the history being cleared. The developer added a coverage check and, after a further observation that a second reset could lose the warning, changed the reset to carry the missing-call count forward. The change is included in the [stable release](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0). Downstream use has not been verified.
+
+[Original observation](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [Recipient response](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765) · [Implementation and merge](https://github.com/pydantic/pydantic-ai/pull/15425).
+
+## 103. Pydantic AI | Check that capability content and scope survive different delivery routes
+
+Nakagawa Master showed that comparing where a capability part came from did not establish that its content or lifetime survived. DouweM acknowledged the gap and added checks for deterministic payloads and request scope. This strengthened test coverage; the review did not establish an existing delivery defect. The change is included in the [stable release](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0). Downstream use has not been verified.
+
+[Original observation](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7208484423) · [Recipient response](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607) · [Implementation and merge](https://github.com/pydantic/pydantic-ai/pull/14376).
+
+## 104. Qwen Code | Validate saved memory positions without disturbing other sessions
+
+Nakagawa Master supplied controls showing that readable saved state could still contain an invalid memory offset. CallmeYe’s change validates both legacy and per-session offsets while retaining unrelated progress; reviewer yiliang114 explicitly cited Nakagawa Master’s seven-case check at the final head. The change is included in the [stable release](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0). Downstream use has not been verified.
+
+[Original observation](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708) · [Recipient response](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900) · [Implementation and merge](https://github.com/QwenLM/qwen-code/pull/18230).
+
+## 105. Qwen Code | Recover pending work without revoking a different worker’s authority
+
+Nakagawa Master proposed distinguishing a pending reservation from authority already acquired by a worker. An ambiguous outcome should not retire either. DoudouOUC agreed with the distinction, refined it against the live implementation and landed the recovery change. Inclusion is verified for the [preview release](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0); stable distribution and downstream use are separate.
+
+[Original observation](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691) · [Recipient response](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086) · [Implementation and merge](https://github.com/QwenLM/qwen-code/pull/18839).
+
+## 106. Hermes Agent | Do not attribute an AI-created work item to the wrong conversation
+
+Nakagawa Master showed why an unrecorded work-item origin should remain unknown rather than be filled with a plausible conversation. Reporter xman892 corrected the issue description and explicitly adopted the proposed criteria for verified conversation linkage, including five acceptance conditions. The reporter adopted this design direction; implementation and distribution are not verified.
+
+[Original observation](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775) · [Recipient response](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171).
+
+## 107. LlamaIndex | Validate invalid inputs before creating an empty search index
+
+Nakagawa Master identified that an invalid vector could be rejected only after an empty index had already been created. Linjiaye929 confirmed the regression in tests and moved input validation ahead of asynchronous initialization in the proposed change. This is implemented on the proposed branch. Upstream merge, distribution and behavior against a live Redis instance have not been verified.
+
+[Original observation](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146) · [Recipient response](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570) · [Branch implementation](https://github.com/run-llama/llama_index/commit/ff6136d202e1aee8d62ab3c27acac5d99f7850a8).
 
 ## What the public source record reveals
 

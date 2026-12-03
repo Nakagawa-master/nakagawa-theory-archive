@@ -4,7 +4,7 @@
 
 **中川大师的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
 
-**公开记录共100例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
+**公开记录共107例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
 
 还可以分别查看[中川大师本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
 
@@ -1897,7 +1897,49 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 
 插件尚未注册时暂存的路由也必须随会话删除。[中川大师指出反例](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397)：只删除已解析路由会让暂存路由留在下一次完整保存中。[开发者 @teknium1 直接确认并说明修复](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258)，[自行提交代码和回归测试](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce)。
 
-修复在同一锁内删除已解析及暂存路由，即使只有暂存路由也执行保存，并覆盖其他删除及过期路径。开发者报告[三项回归测试](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)在修复前失败、修复后通过，并使用真实网关及隔离目录进行对照。删除API返回成功后，旧版本的state.db已删除记录，但sessions.json仍保留路由；修复后两处均删除，无关路由保留。该对照中，已有退役标记在修复前就阻止了重启后复活。独立开发者实现并报告实际运行验证后，**[于2026年11月26日正式合入主线](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**。正式发行版及实际用户改善仍待核实。
+修复在同一锁内删除已解析及暂存路由，即使只有暂存路由也执行保存，并覆盖其他删除及过期路径。开发者报告[三项回归测试](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)在修复前失败、修复后通过，并使用真实网关及隔离目录进行对照。删除API返回成功后，旧版本的state.db已删除记录，但sessions.json仍保留路由；修复后两处均删除，无关路由保留。该对照中，已有退役标记在修复前就阻止了重启后复活。独立开发者实现并报告实际运行验证后，**[于2026年11月26日正式合入主线](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**。该修复已收录于[2026年11月28日发布的正式稳定版 v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5)。实际用户改善仍待核实。
+
+## 101. Pydantic AI｜取消发生在校验期间时，不丢失已完成的结果
+
+中川マスター指出，服务方已经完成响应、仅剩校验的情况，应与响应中途被打断分开处理。DouweM 在 PR 中注明了这一贡献，并修改代码和测试，保留该情况下的正常结果。 已通过 Git 确认收入[正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)；尚未核实下游用户的实际使用。
+
+[原始意见](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/15545) · [实现与合并](https://github.com/pydantic/pydantic-ai/pull/15545)。
+
+## 102. Pydantic AI｜反复压缩时保留工作记录缺失警告
+
+中川マスター指出，有工作日志不代表待清理的历史都已收录。开发者加入了覆盖检查；在进一步指出第二次重置会丢失警告后，又修改了处理逻辑，使缺失计数能够延续。 已通过 Git 确认收入[正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)；尚未核实下游用户的实际使用。
+
+[原始意见](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765) · [实现与合并](https://github.com/pydantic/pydantic-ai/pull/15425)。
+
+## 103. Pydantic AI｜检查不同传递路径是否保留内容和作用范围
+
+中川マスター指出，仅比较内容的出处，无法确认传递的正文以及仅对本次请求有效的范围是否保留。DouweM 确认了检查缺口，加入对确定性正文和请求范围的比对。这改进了测试覆盖，并不表示发现了实际传递故障。 已通过 Git 确认收入[正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)；尚未核实下游用户的实际使用。
+
+[原始意见](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7208484423) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607) · [实现与合并](https://github.com/pydantic/pydantic-ai/pull/14376)。
+
+## 104. Qwen Code｜验证记忆读取位置，不干扰其他会话
+
+中川マスター用对照案例说明，保存状态即使可以读取，其中的记忆读取位置也未必有效。callmeYe 的实现检查旧格式和逐会话的偏移，同时保留其他会话的进度；yiliang114 在最终审查中明确引用了中川マスター的七项检查。 已通过 Git 确认收入[正式版](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)；尚未核实下游用户的实际使用。
+
+[原始意见](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708) · [接收方回应](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900) · [实现与合并](https://github.com/QwenLM/qwen-code/pull/18230)。
+
+## 105. Qwen Code｜释放尚未接单的预留时，不撤销其他执行者的权限
+
+中川マスター建议区分尚未接单的预留与执行者已经取得的权限；交接结果不明时，不应贸然释放。doudouOUC 认可这一划分，在现有代码的基础上细化并合并了恢复逻辑。 已确认收入[预览版](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0)；这与正式发行和用户实际使用是不同阶段。
+
+[原始意见](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691) · [接收方回应](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086) · [实现与合并](https://github.com/QwenLM/qwen-code/pull/18839)。
+
+## 106. Hermes Agent｜不要把 AI 创建的任务卡关联到未经核实的会话
+
+中川マスター指出，若任务卡的来源没有记录，应保留未知，而不是补上看起来合理的会话。报告者 xman892 修订了问题描述，明确采纳仅关联已核实会话的方案及五项验收条件。 已确认报告者采纳了设计方向；尚未核实实现或发布。
+
+[原始意见](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775) · [接收方回应](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171)。
+
+## 107. LlamaIndex｜拒绝无效数据前不创建空搜索索引
+
+中川マスター指出，维度不符的向量可能在被拒绝前就已触发空索引创建。linjiaye929 通过测试确认问题，在对应 PR 中将输入验证移到异步初始化前，并加入回归测试。 已反映到提案分支；尚未核实上游合并、发布或实际 Redis 环境中的行为。
+
+[原始意见](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146) · [接收方回应](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570) · [PR 中的实现](https://github.com/run-llama/llama_index/commit/ff6136d202e1aee8d62ab3c27acac5d99f7850a8)。
 
 ## 本页可以支持什么结论，以及不能支持什么结论
 

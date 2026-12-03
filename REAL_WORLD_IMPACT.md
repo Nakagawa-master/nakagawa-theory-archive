@@ -4,7 +4,7 @@
 
 言語: **日本語** | [English](REAL_WORLD_IMPACT.en.md) | [中文](REAL_WORLD_IMPACT.zh.md)
 
-**公開記録は100件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
+**公開記録は107件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
 
 たとえば、ある人の設定を変えただけで、関係のない人のAI作業が止まる。OpenClawの修正作業中に見つけたのは、**まだ残っていた別の承認失効条件**でした。開発者はそのコメントを報告元として明記し、別PRでコードと回帰テストを修正・マージしました。
 
@@ -12,7 +12,7 @@
 - **[OpenClaw](https://github.com/openclaw/openclaw/pull/160856)** — 数十万スターのAIエージェント。**[公式リリース文書に `@Nakagawa-master` の名前を掲載](https://github.com/openclaw/openclaw/blob/main/docs/releases/2026.9.7.md)**（掲載対象は[別件の #160136](https://github.com/openclaw/openclaw/pull/160136)）。さらに別の[#160856](https://github.com/openclaw/openclaw/pull/160856)では、指摘を報告元と明記した独立開発者が**回帰テスト49件成功・正式マージ**。[事例51を読む](#51-openclawaiの権限変更で他人の処理まで止まる問題をレビューし公式リリースノートに名前が掲載)。
 - **[MemberJunction](https://github.com/MemberJunction/MJ/issues/4475)** — 同じIDでも他人のデータを上書きしてよいとは限らない。この違いを受け手がコードとテストに反映し、[正式版 v6.1.2 を公開](https://github.com/MemberJunction/MJ/releases/tag/v6.1.2)しました。[事例3を読む](#3-memberjunction同じidと上書きしてよい所有権を分ける)。
 - **[PostHog](https://github.com/PostHog/posthog/pull/92252)** — AIが出した数字と、製品が実際に測った数字を区別する提案。開発側が作り直した3件の後続PRは**マージされ、開発環境と米欧の本番環境へのデプロイが記録**されています。利用者への機能開放は別途確認が必要です。[事例1を読む](#1-posthogaiが提示した数値とposthog自身の測定値を分ける)。
-- **[Qwen Code｜読み取りだけのコマンドを拒否する一方、保護ファイルへの書き込みを見逃す権限判定](https://github.com/QwenLM/qwen-code/pull/15681)** — 当初の `2>&1` 誤拒否とは別に、実際の `>&protected.txt` の書込先を解析器が `&protected.txt` と誤認すると、特定ファイルへの書込禁止が一致しない点が[レビューで指摘されました](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6412304134)。[元の報告者が実際の権限判定で修正前 `allow`／修正後 `deny` を検証](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6413173175)し、自ら修正・回帰テストを実装した[#15681 が2026年11月1日にマージ](https://github.com/QwenLM/qwen-code/pull/15681)。**[11月2日公開のQwen Code正式版 v0.26.6のリリースノートには #15681 と独立実装者 @Suaroman が明記](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)**され、タグはマージコミットの子孫です。
+- [Qwen Code｜保護ファイルへの書き込みを見逃す権限判定の修正](https://github.com/QwenLM/qwen-code/pull/15681)：中川マスターは、読み取り操作が誤って拒否されるという当初の報告を検討する中で、逆に、保護ファイルへの書き込みが見逃される別の問題を[指摘し、両方を区別する検証条件を示しました](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6412304134)。元の報告者 Suaroman が[権限判定の試験で確かめ](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6413173175)、修正と回帰テストを実装。11月1日に[マージ](https://github.com/QwenLM/qwen-code/pull/15681)され、11月2日公開の[正式版 v0.26.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)に収録されました。
 - **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/13923)** — AIが「操作を止めた」と言っても、今回の呼び出しが実際に停止したとは限らない。提示された反例を開発者が確認して修正し、[2026年10月12日に本線マージ](https://github.com/QwenLM/qwen-code/pull/13923)されました。[事例47を読む](#47-qwen-code誰かが停止したという記録は今回の呼び出しが停止した証拠ではない)。
 - **[The Daily AI Pulse｜外部AI技術メディアに英仏2言語で掲載](https://github.com/GadDev/daily-ai-pulse/pull/253)** — **別件のQwen Codeレビュー証拠の問題**を外部の編集者が記事として編集・採用し、[英語](https://daily-ai-pulse-db253.web.app/stories/2026-10-26-qwen-review-integrity/)と[フランス語](https://daily-ai-pulse-db253.web.app/fr/stories/2026-10-26-qwen-review-integrity/)の2言語で**本番公開**。レビューで示した検証提案も記事に出典付きで掲載されています。[掲載・配信の詳細](#外部ai技術メディアへの掲載oss修正prとは別の第三者編集実績)。
 - **[PydanticAI](https://github.com/pydantic/pydantic-ai/pull/9982)** — AIの会話履歴で「重複を防いだ」と見えても余計な書込みが残る条件を指摘。開発者が再現してテストと実装を変更し、[2026年10月16日にマージ](https://github.com/pydantic/pydantic-ai/pull/9982)されました。[事例41を読む](#41-pydanticai同じidempotency-keyの再送が未参照メッセージを増やさない)。
@@ -21,7 +21,7 @@
 
 これらの公開事例に関心を持った方は、[中川マスター本人のGitHub活動](https://github.com/Nakagawa-master)や[本人が公開した公式原典](https://master.ricette.jp/)も直接確認できます。
 
-**100の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
+**107の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
 
 ## 1. PostHog｜AIが提示した数値と、PostHog自身の測定値を分ける
 
@@ -2039,7 +2039,49 @@ AIの自動実行予定を管理する画面が空のままでも、別の端末
 
 プラグイン未登録のため保留されている経路は、セッションを削除したときにも消える必要があります。[中川マスターが、通常の経路だけを削除して保留経路が次の全体保存で残る反例を指摘](https://github.com/NousResearch/hermes-agent/pull/160253#pullrequestreview-6067448397)。[開発者 @teknium1 は本人宛てに確認・修正を明示](https://github.com/NousResearch/hermes-agent/pull/160253#issuecomment-7181260258)し、[コードと回帰テストを実装](https://github.com/NousResearch/hermes-agent/commit/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce)しました。
 
-通常・保留の両経路を同じロック内で除去し、保留のみの場合も保存するよう修正。関連する削除・期限切れ処理にも適用しました。[回帰テスト3件](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)に加え、開発者は実ゲートウェイを起動した修正前後の比較を報告しました。削除APIの成功直後、修正前はstate.dbから消えてもsessions.jsonに経路が残り、修正後は双方から消えました。無関係の経路は維持され、再起動時の復活は既存の退役マーカーにより修正前から防止されていました。**[2026年11月26日に本線へ正式マージ](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**されました。正式配布版への収録と実利用者の効果は未確認です。
+通常・保留の両経路を同じロック内で除去し、保留のみの場合も保存するよう修正。関連する削除・期限切れ処理にも適用しました。[回帰テスト3件](https://github.com/NousResearch/hermes-agent/blob/dd3af5cae0d2ae84fa1aac13c3ee46a92c7a9fce/tests/gateway/test_held_route_late_platform.py#L315-L370)に加え、開発者は実ゲートウェイを起動した修正前後の比較を報告しました。削除APIの成功直後、修正前はstate.dbから消えてもsessions.jsonに経路が残り、修正後は双方から消えました。無関係の経路は維持され、再起動時の復活は既存の退役マーカーにより修正前から防止されていました。**[2026年11月26日に本線へ正式マージ](https://github.com/NousResearch/hermes-agent/commit/5d3c913320579d76f8cc27b626968d904ad5d2b0)**されました。この修正は[2026年11月28日公開の正式安定版 v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) に収録されています。実利用者の効果は未確認です。
+
+## 101. Pydantic AI｜応答が完了した後の取り消しで、正常な結果を失わない
+
+中川マスターは、AIからの応答がすでに届き、最後の検証だけが続いている場合を、応答そのものが途中で止まった場合と分けるよう提案しました。DouweMはこの指摘をPR本文に明記し、検証中の正常な結果を保持する修正とテストを実装しました。 [正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/issues/15145#issuecomment-7250715298)・[開発側の応答・判断](https://github.com/pydantic/pydantic-ai/pull/15545)・[実装・マージ](https://github.com/pydantic/pydantic-ai/pull/15545)。
+
+## 102. Pydantic AI｜作業履歴の欠落を、次の要約でも知らせる
+
+中川マスターは、作業ログが存在しても、削除される履歴のすべてが記録されているとは限らないと指摘しました。開発者は欠落を判定する処理を追加し、次の履歴整理で警告が消えるという追加指摘も受け、欠落数を引き継ぐよう修正しました。 [正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823)・[開発側の応答・判断](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765)・[実装・マージ](https://github.com/pydantic/pydantic-ai/pull/15425)。
+
+## 103. Pydantic AI｜AIへの指示が経路を変えても、内容と有効期間を保つ
+
+中川マスターは、指示の出所が一致しても、伝わった内容や、今回限りの指示が何回有効になるかは確認できないと指摘しました。DouweMは検査不足を認め、決め打ちの検査で本文と要求単位の有効範囲も比較するようテストを変更しました。これは検査範囲の改善であり、実行時の不具合を発見したという記録ではありません。 [正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
+
+[元の指摘](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7208484423)・[開発側の応答・判断](https://github.com/pydantic/pydantic-ai/pull/14376#issuecomment-7223410607)・[実装・マージ](https://github.com/pydantic/pydantic-ai/pull/14376)。
+
+## 104. Qwen Code｜保存した記憶の読取位置を確かめ、別の作業に影響させない
+
+中川マスターは、保存データが読み込めても読取位置として使える値とは限らないことを、正常・異常を分けた対照例で示しました。callmeYeの修正では旧形式と会話別の読取位置を検証し、別の会話の進捗を保持します。レビュアーのyiliang114が最終版で中川マスターの7条件の確認を明記しました。 [正式版](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
+
+[元の指摘](https://github.com/QwenLM/qwen-code/pull/18230#issuecomment-7193122708)・[開発側の応答・判断](https://github.com/QwenLM/qwen-code/pull/18230#pullrequestreview-6083217900)・[実装・マージ](https://github.com/QwenLM/qwen-code/pull/18230)。
+
+## 105. Qwen Code｜作業の順番待ちを手放しても、別の実行担当者の権限は取り消さない
+
+中川マスターは、作業を引き受ける前の予約と、実際に引き受けた担当者の権限を分け、受け渡しが不明な場合は既存の担当を勝手に解除しないよう提案しました。doudouOUCはこの区別に同意し、条件を詰めた修正を実装しました。 [プレビュー版](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0)への収録を確認しました。正式版への収録や実利用とは区別しています。
+
+[元の指摘](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7303340691)・[開発側の応答・判断](https://github.com/QwenLM/qwen-code/issues/18514#issuecomment-7304747086)・[実装・マージ](https://github.com/QwenLM/qwen-code/pull/18839)。
+
+## 106. Hermes Agent｜AIが作った作業カードを、根拠なしに別の会話へ結び付けない
+
+中川マスターは、作業カードの作成元が未記録なら、もっともらしい会話に補って紐付けるより、不明のままにすべきだと提案しました。問題を報告したxman892は元の説明を訂正し、確認できる会話だけに紐付ける案と、提示された五つの受け入れ条件を明記しました。 報告者による設計方針の採用まで確認できています。実装・配布は未確認です。
+
+[元の指摘](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7284029775)・[開発側の応答・判断](https://github.com/NousResearch/hermes-agent/issues/161940#issuecomment-7329282171)。
+
+## 107. LlamaIndex｜受け付けられないデータで、空の検索索引を作らない
+
+中川マスターは、空の追加だけでなく、寸法が合わないベクトルの追加でも、入力を拒む前に空の検索索引を作ってしまう点を指摘しました。linjiaye929は対照試験で再現し、入力検証を初期化より先に移したコードと試験をPRに反映しました。 提案ブランチへの反映段階です。上流へのマージ・配布や、実際のRedis環境での動作は未確認です。
+
+[元の指摘](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146)・[開発側の応答・判断](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570)・[PR内の実装](https://github.com/run-llama/llama_index/commit/ff6136d202e1aee8d62ab3c27acac5d99f7850a8)。
 
 ## 公開された成果と、原典へ戻る道筋
 
