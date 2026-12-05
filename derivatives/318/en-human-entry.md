@@ -8,7 +8,7 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-24-kernel-rederivation-civilizational-discontinuity/
 - Parent Post ID: 5185
 - Parent NCL-ID: NCL-α-20261205-6f8904
-- Parent Diff-ID: DIFF-20261205-0001
+- Parent Diff-ID: DIFF-20261205-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID
