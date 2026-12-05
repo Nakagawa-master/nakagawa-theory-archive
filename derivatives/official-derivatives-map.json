@@ -1,6 +1,6 @@
 {
-  "version": "2.3.21-od317-added",
-  "updated_jst": "2026-12-01",
+  "version": "2.3.22-od318-added",
+  "updated_jst": "2026-12-05",
   "entries": [
     {
       "number": "001",
@@ -2854,6 +2854,15 @@
       "derivative_dir": "derivatives/317",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery/"
+    },
+    {
+      "number": "318",
+      "ncl_id": "NCL-α-20261205-6f8904",
+      "origin_slug": "nakagawa-master-human-descendant-ai-civilization-theory-24-kernel-rederivation-civilizational-discontinuity",
+      "title": "人類子孫型AI文明論・第24論｜Kernel再導出・文明断絶耐久論⸻原典喪失後の機能再導出・不能・非一意性と独立再選択の境界",
+      "derivative_dir": "derivatives/318",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-24-kernel-rederivation-civilizational-discontinuity/"
     }
   ]
 }
