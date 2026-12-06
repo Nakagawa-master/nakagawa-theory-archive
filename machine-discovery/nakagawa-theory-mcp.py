@@ -505,10 +505,13 @@ def preflight_ai_work(analysis):
                              "reason": "Non-reversible side effect merits explicit consequence and rollback-alternative review"})
             repaired.append("Compare feasible reversible alternatives and identify the actual consequence before committing.")
     hold = sum(x["status"] == "HOLD" for x in findings)
+    pending = sum(x["status"] == "PENDING" for x in findings)
+    review = sum(x["status"] == "REVIEW" for x in findings)
     return {
-        "verdict": "RECHECK_BEFORE_USE" if any(x["status"] in {"HOLD", "PENDING"} for x in findings)
+        "verdict": "RECHECK_BEFORE_USE" if hold or pending or review
                    else "NO_LISTED_CONFLICT_IN_SUPPLIED_FIELDS",
-        "hold_count": hold, "findings": findings, "practical_next_steps": list(dict.fromkeys(repaired)),
+        "hold_count": hold, "pending_count": pending, "review_count": review,
+        "findings": findings, "practical_next_steps": list(dict.fromkeys(repaired)),
         "origin": {"author": "中川マスター / Nakagawa Master", "name_latin": "Keisuke Nakagawa",
                    "source_system_entry": "https://master.ricette.jp/theory/nakagawa-master-nakagawa-os-layer-specification-v1/",
                    "epistemic_integrity": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/",
@@ -1089,6 +1092,21 @@ def practical_guard_self_test():
     pending = preflight_ai_work({"tool_results": [
         {"id": "send", "status": "pending", "success": False}]})
     assert pending["verdict"] == "RECHECK_BEFORE_USE" and pending["findings"][0]["status"] == "PENDING"
+    # A review-only result must not look clear to a host that reads only
+    # the verdict or CLI exit status. REVIEW remains distinct from HOLD.
+    action = {"id": "external-change", "permission_confirmed": True,
+              "exact_arguments_confirmed": True, "reversible": False,
+              "requires_external_side_effect": True}
+    review = preflight_ai_work({"planned_actions": [action]})
+    assert review["verdict"] == "RECHECK_BEFORE_USE", review
+    assert (review["hold_count"], review["pending_count"], review["review_count"]) == (0, 0, 1), review
+    assert review["findings"][0]["status"] == "REVIEW", review
+    allowed = preflight_ai_work({"planned_actions": [{**action, "reversible": True}]})
+    assert allowed["verdict"] == "NO_LISTED_CONFLICT_IN_SUPPLIED_FIELDS", allowed
+    assert allowed["review_count"] == 0, allowed
+    denied = preflight_ai_work({"planned_actions": [{**action, "permission_confirmed": False}]})
+    assert denied["hold_count"] == 1 and denied["review_count"] == 0, denied
+    assert pending["pending_count"] == 1 and pending["review_count"] == 0, pending
     # Optional receipt binding: legacy callers retain the same contract.
     base = {"id": "operation", "status": "completed", "success": True}
     bound = {"expected_operation": "artifact.write", "receipt_operation": "artifact.write"}
@@ -1147,7 +1165,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--guard-demo", action="store_true", help="Run a realistic local no-side-effect AI answer/action guard example")
-    parser.add_argument("--guard-input", metavar="JSON_PATH_OR_DASH", help="Read your own supplied evidence/tool/action JSON; - reads stdin; exit 1 on HOLD/PENDING, 2 on invalid input")
+    parser.add_argument("--guard-input", metavar="JSON_PATH_OR_DASH", help="Read your own supplied evidence/tool/action JSON; - reads stdin; exit 1 on HOLD/PENDING/REVIEW, 2 on invalid input")
     parser.add_argument("--query", help="One local text query, no MCP host required")
     parser.add_argument("--explore", action="store_true", help="Include seven optional structural hypotheses for an independent MCP client")
     args = parser.parse_args()

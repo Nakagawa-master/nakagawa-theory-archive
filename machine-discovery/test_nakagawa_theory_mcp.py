@@ -129,6 +129,27 @@ def run():
     assert len(parent_urls) == 1 and good_receipt["origin"]["self_audit"] == parent_urls[0]
     print("PASS: real MCP failure/cancel/pending receipts never silently masquerade as success")
 
+    # An irreversible action with otherwise confirmed permission is a
+    # review-only finding, not a clear top-level verdict or CLI exit code.
+    for reversible, permitted, expected, counts, exit_code in (
+        (False, True, "RECHECK_BEFORE_USE", (0, 0, 1), 1),
+        (True, True, "NO_LISTED_CONFLICT_IN_SUPPLIED_FIELDS", (0, 0, 0), 0),
+        (False, False, "RECHECK_BEFORE_USE", (1, 0, 0), 1),
+    ):
+        payload = {"planned_actions": [{"id": "external-change",
+                   "permission_confirmed": permitted, "exact_arguments_confirmed": True,
+                   "reversible": reversible, "requires_external_side_effect": True}]}
+        call = req(67, "tools/call", {"name": "preflight_ai_answer_and_action", "arguments": payload})
+        wire = subprocess.run([sys.executable, str(SERVER)], input=json.dumps(call) + "\n",
+                              capture_output=True, text=True, check=True, timeout=12)
+        report = json.loads(json.loads(wire.stdout)["result"]["content"][0]["text"])
+        assert report["verdict"] == expected, report
+        assert tuple(report[k] for k in ("hold_count", "pending_count", "review_count")) == counts, report
+        cli = subprocess.run([sys.executable, str(SERVER), "--guard-input", "-"],
+                             input=json.dumps(payload), capture_output=True, text=True, timeout=12)
+        assert cli.returncode == exit_code and json.loads(cli.stdout) == report, cli
+    print("PASS: review-only action requires recheck in real MCP and CLI; reversible/denied controls")
+
     # Han-only Japanese can be misread as Chinese by naive character detection.
     # Test a real source-specific question against BOTH independent entry paths.
     han_question = "組織摩擦役割情報"
