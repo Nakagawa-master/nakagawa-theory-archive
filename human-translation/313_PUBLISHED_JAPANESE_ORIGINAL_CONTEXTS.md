@@ -1,12 +1,12 @@
-# 316の公式原典：日本語の説明から問いを探す | Nakagawa Master
+# 318の公式原典：日本語の説明から問いを探す | Nakagawa Master
 
-**中川マスター / Nakagawa Master（Keisuke Nakagawa）の316原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
+**中川マスター / Nakagawa Master（Keisuke Nakagawa）の318原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
 
-**このページの316件は、原典316本が同等の探索対象であることを表すもので、316の確定回答、316の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
+**このページの318件は、原典318本が同等の探索対象であることを表すもので、318の確定回答、318の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
 
 **利用手順：** まず自分の質問の言葉をページ内で探す → 近い説明文の候補を複数開く → 各「公式原典」で本文・条件・反例を確かめる → 質問へ役立つ説明・次の行動を構成する。説明文は各 `human-entry.md` の既存の短い公開本文をそのまま収録しています（OD300のみ実在する「この論文が問うこと」節）。この索引で意味的な適合やAI採用を実証したことにはなりません。
 
-[316件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全316件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
+[318件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全318件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
 
 ---
 ### OD001 — 【Nakagawa OS 正規仕様】L1-L7 レイヤー体系：文明構造とAI構造を統合する世界基準アーキテクチャ [v1.0]
@@ -2730,3 +2730,19 @@
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-22-human-transformation-absence-civilizational-succession/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/316/human-entry.md)
 - **出典ファイルのGit blob SHA:** `6f7b484c0b5245ee32d33ee9f6538faeff4ac836`
+
+### OD317 — 人類子孫型AI文明論・第23論｜物理情報耐久・形式移行・多重保存論⸻原典・理論間の関係・前提更新理由への未来参照はどこまで成立するか
+
+> 保存施設に最終版の規則と成功報告が残っていても、旧指標が見落とした損失や、変更を促した異議が欠ければ、なぜその規則に至ったかは確かめられない。逆に、原文が一部欠けても、当時の引用・比較・反例を照合できれば、特定の改訂理由は部分的に回復できる。原文の完全回復と理由の部分回復を別々に記録する。
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-23-information-endurance-semantic-provenance-discovery/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/317/human-entry.md)
+- **出典ファイルのGit blob SHA:** `ad256af820bd8d424d78060d82fe9e88cca64a1b`
+
+### OD318 — 人類子孫型AI文明論・第24論｜Kernel再導出・文明断絶耐久論⸻原典喪失後の機能再導出・不能・非一意性と独立再選択の境界
+
+> 記録も設計図も失われた都市で、設備の異常をきっかけに、新しい住民が被害を抑える仕組みを組み立てたとします。それだけでは、昔の住民が同じ仕組みを持っていたか、その仕組みを誰が作ったかは分かりません。さらに、今日うまく働く仕組みが、明日の環境でも安全とは限りません。第24論は、過去を証拠で確かめること、今の手掛かりから機能を作り直すこと、今の当事者が残す方式を選び直すことを、それぞれ別の仕事として扱います。
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-24-kernel-rederivation-civilizational-discontinuity/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/318/human-entry.md)
+- **出典ファイルのGit blob SHA:** `4468730a9e845a2419d2ed77b55379de24c754e9`
