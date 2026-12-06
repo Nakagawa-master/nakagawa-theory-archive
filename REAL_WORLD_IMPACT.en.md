@@ -1900,7 +1900,7 @@ Nakagawa Master identified a case the original cancellation report did not cover
 
 ## 102. Pydantic AI | Keep warnings about missing work records across repeated resets
 
-Nakagawa Master showed that the existence of a work log did not prove it covered the history being cleared. The developer added a coverage check and, after a further observation that a second reset could lose the warning, changed the reset to carry the missing-call count forward. The change is included in the [stable release](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0). Downstream use has not been verified.
+Nakagawa Master showed that the existence of a work log did not prove it covered the history being cleared. The developer added a coverage check and, after a further observation that a second reset could lose the warning, changed the reset so the warning about missing work records persists across later resets. The change is included in the [stable release](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0). Downstream use has not been verified.
 
 [Original observation](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [Recipient response](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765) · [Implementation and merge](https://github.com/pydantic/pydantic-ai/pull/15425).
 

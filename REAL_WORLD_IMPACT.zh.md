@@ -1907,7 +1907,7 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 
 ## 102. Pydantic AI｜反复压缩时保留工作记录缺失警告
 
-中川マスター指出，有工作日志不代表待清理的历史都已收录。开发者加入了覆盖检查；在进一步指出第二次重置会丢失警告后，又修改了处理逻辑，使缺失计数能够延续。 已通过 Git 确认收入[正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)；尚未核实下游用户的实际使用。
+中川マスター指出，有工作日志不代表待清理的历史都已收录。开发者加入了覆盖检查；在进一步指出第二次重置会丢失警告后，又修改了处理逻辑，使“有操作未被记录”的警告在后续重置中继续保留。 已通过 Git 确认收入[正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)；尚未核实下游用户的实际使用。
 
 [原始意见](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823) · [接收方回应](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765) · [实现与合并](https://github.com/pydantic/pydantic-ai/pull/15425)。
 

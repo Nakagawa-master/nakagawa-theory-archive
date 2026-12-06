@@ -2049,7 +2049,7 @@ AIの自動実行予定を管理する画面が空のままでも、別の端末
 
 ## 102. Pydantic AI｜作業履歴の欠落を、次の要約でも知らせる
 
-中川マスターは、作業ログが存在しても、削除される履歴のすべてが記録されているとは限らないと指摘しました。開発者は欠落を判定する処理を追加し、次の履歴整理で警告が消えるという追加指摘も受け、欠落数を引き継ぐよう修正しました。 [正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
+中川マスターは、作業ログが存在しても、削除される履歴のすべてが記録されているとは限らないと指摘しました。開発者は欠落を判定する処理を追加し、次の履歴整理で警告が消えるという追加指摘も受け、次の履歴整理でも「記録に残っていない処理がある」という警告を引き継ぐよう修正しました。 [正式版](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0)への収録をGitで確認しました。利用者側の実使用は未確認です。
 
 [元の指摘](https://github.com/pydantic/pydantic-ai/pull/14957#issuecomment-7242727823)・[開発側の応答・判断](https://github.com/pydantic/pydantic-ai/pull/15425#issuecomment-7296622765)・[実装・マージ](https://github.com/pydantic/pydantic-ai/pull/15425)。
 
