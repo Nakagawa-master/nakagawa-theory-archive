@@ -1875,7 +1875,7 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 
 ## 95. Pydantic AI｜权限检查必须发现同一文本进入不同指令通道
 
-无指令权限的工具输出可能被复制到系统指令，单查一个通道会漏检。[中川大师提出审查意见](https://github.com/pydantic/pydantic-ai/pull/14442#pullrequestreview-6066332669)后，[开发者 @DouweM 通过代其发布的CLAI回复确认问题](https://github.com/pydantic/pydantic-ai/pull/14442#issuecomment-7179532863)，并在[提交 7b861c3](https://github.com/pydantic/pydantic-ai/commit/7b861c3fdd3a21cf0e33c99e587eccc3ac40ec1e)中修正检查器及回归测试：同一标记进入系统指令和工具输出时报告违规，无关系统指令仍通过。截至2026年11月26日PR尚未合并。[认识完整性的人类向解说](derivatives/301/zh-human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/)）。
+无指令权限的工具输出可能被复制到系统指令，单查一个通道会漏检。[中川大师提出审查意见](https://github.com/pydantic/pydantic-ai/pull/14442#pullrequestreview-6066332669)后，[开发者 @DouweM 通过代其发布的CLAI回复确认问题](https://github.com/pydantic/pydantic-ai/pull/14442#issuecomment-7179532863)，并在[提交 7b861c3](https://github.com/pydantic/pydantic-ai/commit/7b861c3fdd3a21cf0e33c99e587eccc3ac40ec1e)中修正检查器及回归测试：同一标记进入系统指令和工具输出时报告违规，无关系统指令仍通过。[PR #14442](https://github.com/pydantic/pydantic-ai/pull/14442) 于2026年12月4日（UTC）合并，[v2.79.0固定版本测试](https://github.com/pydantic/pydantic-ai/blob/v2.79.0/tests/harness/test_capability_voice_wire.py#L291-L308)包含该对照。这是检查器与回归测试的改进，并非已验证的运行时权限控制修复或独立用户效果。[认识完整性的人类向解说](derivatives/301/zh-human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/)）。
 
 ## 96. Gemini CLI｜开发者修正日语搜索结果中省略提示消失的问题
 

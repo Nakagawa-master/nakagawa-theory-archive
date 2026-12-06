@@ -2017,7 +2017,7 @@ AI会話の圧縮時に署名付きの推論文を短くし、署名だけを残
 
 ## 95. Pydantic AI｜AIの権限検査で、同じ文章が別の指示経路にも入った場合を見逃さない
 
-権限のないツール出力が、AIへのシステム指示にも複製される場合、片方だけを検査すると問題を見逃します。[中川マスターのレビュー](https://github.com/pydantic/pydantic-ai/pull/14442#pullrequestreview-6066332669)に対し、[開発者 @DouweM が本人の代理で投稿したCLAIの返信](https://github.com/pydantic/pydantic-ai/pull/14442#issuecomment-7179532863)で指摘を認め、[コミット 7b861c3](https://github.com/pydantic/pydantic-ai/commit/7b861c3fdd3a21cf0e33c99e587eccc3ac40ec1e)に検査コードと回帰試験を追加しました。同じマーカーがシステム指示とツール出力の双方にある場合を違反として検出し、無関係なシステム指示なら正常とする対照試験です。2026年11月26日現在、PRは未マージです。[認識完全性の人間向け解説](derivatives/301/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/)）。
+権限のないツール出力が、AIへのシステム指示にも複製される場合、片方だけを検査すると問題を見逃します。[中川マスターのレビュー](https://github.com/pydantic/pydantic-ai/pull/14442#pullrequestreview-6066332669)に対し、[開発者 @DouweM が本人の代理で投稿したCLAIの返信](https://github.com/pydantic/pydantic-ai/pull/14442#issuecomment-7179532863)で指摘を認め、[コミット 7b861c3](https://github.com/pydantic/pydantic-ai/commit/7b861c3fdd3a21cf0e33c99e587eccc3ac40ec1e)に検査コードと回帰試験を追加しました。同じマーカーがシステム指示とツール出力の双方にある場合を違反として検出し、無関係なシステム指示なら正常とする対照試験です。[PR #14442](https://github.com/pydantic/pydantic-ai/pull/14442) は2026年12月5日（日本時間）にマージされ、[v2.79.0の版固定テスト](https://github.com/pydantic/pydantic-ai/blob/v2.79.0/tests/harness/test_capability_voice_wire.py#L291-L308)にもこの対照が含まれます。検査器と回帰試験の改善であり、実行時の権限制御修正や独立利用者の効果を確認したものではありません。[認識完全性の人間向け解説](derivatives/301/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-08-epistemic-integrity/)）。
 
 ## 96. Gemini CLI｜日本語の検索結果で「表示しきれていない」という通知が消える問題を開発者が修正
 
