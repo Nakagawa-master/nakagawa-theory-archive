@@ -1,6 +1,6 @@
 {
-  "version": "2.3.22-od318-added",
-  "updated_jst": "2026-12-05",
+  "version": "2.3.23-od319-added",
+  "updated_jst": "2026-12-10",
   "entries": [
     {
       "number": "001",
@@ -2863,6 +2863,15 @@
       "derivative_dir": "derivatives/318",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-24-kernel-rederivation-civilizational-discontinuity/"
+    },
+    {
+      "number": "319",
+      "ncl_id": "NCL-α-20261210-6e52d2",
+      "origin_slug": "nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope",
+      "title": "人類子孫型AI文明論・番号外第一論｜異種存在認識・時間尺度非対称性・文明防衛対象境界論 ⸻認識されない存在・認識する文明の限界から、防衛対象の形成と未来の再認識可能性へ",
+      "derivative_dir": "derivatives/319",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope/"
     }
   ]
 }
