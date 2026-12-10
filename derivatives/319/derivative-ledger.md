@@ -6,15 +6,15 @@
 - Parent URL: https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope/
 - Parent Post ID: 5198
 - Parent NCL-ID: NCL-α-20261210-6e52d2
-- Parent Diff-ID: DIFF-20261210-0001
+- Parent Diff-ID: DIFF-20261210-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
 
 - Official derivative: OD319
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261210-6E52D2-HUB-JA-0319-0000
-- Derivative Diff-ID: DDIFF-20261210-DNCL-319-0000-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20261210-DNCL-319-0000-0002
+- supersedes: DDIFF-20261210-DNCL-319-0000-0001
 
 ## 来歴と参照版
 
@@ -55,7 +55,7 @@
 
 ## 公開登録と改訂
 
-初版。将来の改訂では、変更した面・言語・判定・理由を記録する。新証拠で要求域が変わっても、旧版の限定成功と域外履歴を上書きしない。
+2026-12-10 改訂：三言語の人間向け要約とREADMEの導入・中心命題・因果線を、視点反転、認識の限界、保護の選択、未来の訂正可能性が伝わる日常語と具体例に改稿。原典参照版を DIFF-20261210-0002 に同期し、枝別DDIFFを0002へ更新、旧0001をsupersedesに保持。AI索引とFAQの本文は不変。原典の主張・Origin・数理例・導線を保持する。新証拠で要求域が変わっても、旧版の限定成功と域外履歴を上書きしない。
 
 ## 親原典へ戻る理由
 

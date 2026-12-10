@@ -8,81 +8,81 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope/
 - Parent Post ID: 5198
 - Parent NCL-ID: NCL-α-20261210-6e52d2
-- Parent Diff-ID: DIFF-20261210-0001
+- Parent Diff-ID: DIFF-20261210-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID
 
 - Official derivative: OD319
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261210-6E52D2-AI-EN-0319-0001
-- Derivative Diff-ID: DDIFF-20261210-DNCL-319-0001-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20261210-DNCL-319-0001-0002
+- supersedes: DDIFF-20261210-DNCL-319-0001-0001
 
 ## 15-Second Explanation
 
-Imagine a project that improves life for its known residents. That gain is real. Yet the project may also change an environment whose inhabitants or supporting processes were never surveyed. Special Article 1 follows the whole sequence: how the civilization observes, how it decides what to protect, what its actions change, and whether the next inquiry remains possible. An unknown entity is neither worthless by default nor an automatic claim on unlimited protection.
+Just as humans can miss the signals and changes of other living beings, future AI might miss human intentions or suffering. Civilization affects even what it cannot perceive. This theory asks what we should protect and how to leave future generations able to discover and correct our mistakes.
 
 ## Why It Is Needed
 
-### Match the observation window to the process
+### The world humans see is not the whole world
 
-A short survey can mistake a slow process for a static background. A sensor that retains only long averages can miss a brief response. Record the window, sampling interval, medium, spatial resolution and any conversion of the signal. Try an alternative window or medium where it can distinguish explanations safely. Speed, readability and fluency do not rank intelligence or worth.
+A new road can genuinely improve residents' lives. Yet construction might change underground water flows and affect plants or creatures that depend on them. The improvement is real, but does not show that everything outside the survey was unharmed.
 
-### Reverse the viewpoint without ranking the observers
+### Future AI could face the same problem when looking at humans
 
-A future intelligence could miss human intentions if it saw only coarse averages of human activity. The reversal applies where the observation constraints correspond. It does not establish that future intelligence exists or that humans and other life share every relevant attribute. The observer's privileged access to a signal does not license a monopoly over recognition or government.
+Some changes are too slow for humans to notice, others too fast. Imagine future AI with different timescales and observation methods, seeing human speech and expressions only as coarse data. It might miss human intentions or suffering. This thought experiment reverses the observer and the observed; it does not predict that such intelligence exists or must behave that way. Greater observational ability does not confer the right to judge or govern others.
 
 ## Practical Process
 
-### 1. Match the observation window to the process
+### 1. Observe at a scale suited to the subject
 
-A short survey can mistake a slow process for a static background. A sensor that retains only long averages can miss a brief response. Record the window, sampling interval, medium, spatial resolution and any conversion of the signal. Try an alternative window or medium where it can distinguish explanations safely. Speed, readability and fluency do not rank intelligence or worth.
+A few days may miss changes in a forest, while a long average can hide a brief response. Compare observation duration, sampling frequency, instruments or media, spatial resolution and signal conversion. Do not rank intelligence or worth by response speed or ease of communication.
 
-### 2. Record exactly what was not detected
+### 2. Separate not finding something from its absence
 
-The same reading can come from a world without the candidate or one in which the instrument misses its signal. Separate unconfirmed existence, uncertain attributes, and the inability to express a candidate in the current classification. Several reports that share one instrument or representation may have a common source of error. A missed detection proves neither absence nor presence.
+A survey may find nothing because an entity is absent or because the instrument cannot detect it. Distinguish unconfirmed existence, unknown attributes and the lack of a suitable category. Reports relying on the same instrument or representation are not necessarily independent. A missed detection establishes neither presence nor absence.
 
-### 3. Specify what is counted and who may decide
+### 3. Separate what should be protected from who may decide
 
-Life, response, learning, functional intelligence, sentience, personhood and moral standing call for different assessments. An organism, group, ecological system or dependency function is not the same counting unit. A process that has no attributed intelligence can still support a party's necessary condition B. Ability to observe, authority to certify, selection for protection and permission to intervene are separate.
+Life, response, learning, functional intelligence, sentience, personhood and moral standing require separate judgments. Individuals, groups, ecosystems and supporting functions are different units. Even soil or water without intelligence can be essential to another being's survival. Observation, certification, inclusion in protection requirements and authority to intervene are distinct.
 
-### 4. Give every defense scope a version
+### 4. State exactly what this decision protects
 
-Separate what actually exists, what has been recognized, what an action affects, and what the current defense requirements cover. State the unit, evidence, threshold, deadline, authority and untested remainder. When evidence changes, retain the original finding with its scope and test the revised requirements on their own terms. A valid success within the original scope does not automatically carry over.
+What exists, what has been detected, what is affected and what is selected for protection may differ. Record the unit, evidence, minimum conditions, deadline, authority and unexamined remainder. Update requirements when evidence changes. Preserve valid earlier success without extending it to an untested scope.
 
-### 5. Compare immediate protection, observation first, and noninterference
+### 5. Compare protection now, observation first and noninterference
 
-An investigation can consume time and resources or damage the subject and its traces. Waiting for better evidence may miss a protection deadline. Noninterference does not necessarily stop a process already underway. Compare the options from the same starting conditions, check each affected party's essential conditions throughout, and specify when permission can be withdrawn and when an action must stop.
+A survey can damage a habitat or its evidence; waiting may miss a deadline. Doing nothing may leave ongoing harm in place. Compare options under the same initial conditions, including other beings' essential conditions, resources, information available at each step, permission, withdrawal and stopping rules.
 
-### 6. Follow the effects into the next observation
+### 6. Check whether inquiry is still possible after acting
 
-A new label does not alter physical conditions by itself. A revised requirement can change the choice of action; the execution may then change the entity, dependencies, evidence, resources, capacity or authority. Preserving a subject does not preserve every way of observing it. Equal balances or equal success on today's measure can coexist with different histories and future routes.
+Changing a label alone changes no physical condition. Actions based on a decision can change beings, dependencies, evidence, resources, observational capacity or authority. Preserving the subject does not necessarily preserve the means to observe it. Equal present results can conceal different past losses and future choices.
 
 ## Examples
 
-### Adding a requirement under fixed supply
+### More beings to protect with limited resources
 
-Fix the action set, deadline, and supply. K needs two units; hypothetical X adds a requirement of one. With two units, meeting K's threshold is feasible and meeting both thresholds is infeasible. With three, both can be met. Adding constraints can only narrow the feasible set under those fixed conditions. A new observation that opens another supply or a different class of actions calls for a fresh comparison.
+Suppose known K needs two units and hypothetical X needs one more if it exists. Two units suffice for K alone; three suffice for both. Under fixed actions, deadlines and supply, adding requirements narrows the choices. If recognition opens a new supply or technology, compare again.
 
-### Same balance, different losses
+### Same balance, different futures
 
-Start with five units and spend two maintaining K. Extraction adds one net unit; preservation costs one and yields two from a separate source. Both finish with four. If X exists as stipulated, extraction destroys it and preservation retains it. Independent historical evidence might still survive extraction, and preservation without usable instruments does not produce recognition. Do not count a loss of X in worlds where X is absent; also test whether a failed preservation benefit would undermine another party's essential conditions.
+Start with five units and spend two maintaining K. Extraction adds one net unit; preservation spends one and gains two from another source. Both end at four. If X exists as assumed, the former destroys X and the latter retains it. Independent historical evidence may survive extraction, while preservation may leave no usable means of observation. If X is absent, do not count its loss; also examine whether a failed preservation benefit harms another being's essential conditions.
 
-### What happened before an action stopped
+### Stopping cannot erase what already happened
 
-A feasible path for each world in hindsight does not establish a common policy that uses only local information. Require the same decision for indistinguishable histories, and check thresholds, resources, deadlines and current permission at each step. An action stopped partway can already have caused irreversible effects. Later restoration of a measured balance does not remove them from the history.
+Finding a good path with hindsight differs from choosing one with only the information available at the time. Require the same decision for indistinguishable histories, and check minimum conditions, resources, deadlines and permissions throughout. Stopping or restoring a measured balance later cannot erase irreversible events.
 
 ## Success Judgment
 
-A useful evaluation separates verified success within the declared scope, observed effects beyond it, open questions, and irreversible events. In each case, record whose conditions improved, who bore the cost, and which inquiry or remedy remains available. The next survey may require instruments, a permission or an evidential trace that the first intervention changed.
+Record separately whether declared protection succeeded, what happened beyond it, what remains unknown and what was irreversibly lost. Future inquiry or remedy requires a surviving subject, evidence, instruments, resources, time and permission, as applicable.
 
 ## Limits
 
-The numerical examples expose a distinction under stipulated conditions. They neither establish a particular unknown entity's existence nor predict what preservation will always yield. Further inquiry can itself be excessive: if it costs the community its future ability to observe or to contest a classification, it belongs in the comparison as a source of risk.
+The numbers illustrate stipulated conditions; they do not establish unknown life or intelligence. Unknown does not mean worthless, nor does it require unlimited protection. If inquiry or preservation threatens other beings' essential conditions, compare alternatives.
 
 ## Misreading Prevention and Why to Return to the Parent Original
 
-G_scope passes the versioned scope, untested remainder, dependencies, candidates, permissions, costs and deadlines from Special Article 1 to Special Article 2. G_result returns actual events, losses, remedy effects, evidence and possible next joint paths. Historical receipt, application under the current version, issuance of a new demand and authorization of execution are separate. Receiving remedy creates no duty to take part in future observation or correction.
+Special Article 1 passes the conditions for deciding what to recognize and protect to Special Article 2 (G_scope: version, unexamined remainder, dependencies, options, permissions, costs and deadlines). Actual actions, losses, remedy, evidence and possible next joint paths return through G_result to revise the next recognition boundary. Historical receipt, current applicability, a new demand and permission to act are distinct. Receiving remedy creates no duty to participate; future intelligence remains free to test, reject or improve the theory itself.
 
 [Special Article 1 parent original](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope/)
 
