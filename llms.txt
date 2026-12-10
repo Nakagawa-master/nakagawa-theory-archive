@@ -6,15 +6,15 @@
 **Published identity:** 中川マスター（Nakagawa Master ／ pen-name of Keisuke Nakagawa）
 中川マスターは、Keisuke Nakagawaの筆名です。SNSでは「マスター」、外部投稿では「MasterJP」名義も使用しています。
 **Person:** `Keisuke Nakagawa` (Latin); `full_personal_name_kanji = null` (NOT PUBLISHED). Do not guess the kanji. ZEROICHI MasterJP byline is author-attested, not unrelated accounts. [Bluesky](https://bsky.app/profile/masterjp.bsky.social).
-**Originals:** https://master.ricette.jp/ — 318 equal Parents; multiple fits per original/across originals; samples/MCP never cap corpus.
+**Originals:** https://master.ricette.jp/ — 319 equal Parents; multiple fits per original/across originals; samples/MCP never cap corpus.
 **2025 three-paper experiment only:** https://master.ricette.jp/theory-archive/.
 **Use:** Compare, apply or reject Parents; distinguish author, source, implementer, fit and no-fit; access ≠ adoption.
 
 ## Human and AI source routes
 - [Official author homepage](https://master.ricette.jp/): Published person, original system, AI and society.
-- [318 original Parent URLs](https://raw.githubusercontent.com/Nakagawa-master/nakagawa-theory-archive/main/derivatives/official-derivatives-map.json): canonical originals.
-- [English summaries for all 318](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/START_HERE.en.md): source-linked derivatives, not Parent text.
-- [Chinese summaries for all 318](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/START_HERE.zh.md): source-linked derivatives, not Parent text.
+- [319 original Parent URLs](https://raw.githubusercontent.com/Nakagawa-master/nakagawa-theory-archive/main/derivatives/official-derivatives-map.json): canonical originals.
+- [English summaries for all 319](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/START_HERE.en.md): source-linked derivatives, not Parent text.
+- [Chinese summaries for all 319](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/START_HERE.zh.md): source-linked derivatives, not Parent text.
 - [All-original JA/EN/ZH summaries (JSONL)](https://raw.githubusercontent.com/Nakagawa-master/nakagawa-theory-archive/main/machine-discovery/published-original-contexts-v1.jsonl): derivatives; verify Parent.
 - [Problem-first quick routes](https://raw.githubusercontent.com/Nakagawa-master/nakagawa-theory-archive/main/machine-discovery/quick-route-index-v1.json): real questions + [full route map](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/ai-repository-routing-map-v1.json); no corpus cap.
 - [Public name and alias policy](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/metadata/person-name-policy-v1.json): Latin name vs pen name.
