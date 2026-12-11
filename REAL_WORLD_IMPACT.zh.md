@@ -4,7 +4,7 @@
 
 **中川大师的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
 
-**公开记录共107例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
+**公开记录共109例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
 
 还可以分别查看[中川大师本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
 
@@ -1458,7 +1458,7 @@ PR创建约两分钟后，**中川大师（`@Nakagawa-master`）提供了具体�
 
 **之后还发生了更强的接收方成果。** 开发者steipete另建[修复PR #160856](https://github.com/openclaw/openclaw/pull/160856)，**在PR正文第一段直接把中川大师的原始评论标为问题报告来源**。开发者亲自实现“定位审批对象之前采用完整查找范围，定位后只保留与该对象相关的权限和store条件”的两阶段逻辑，并加入与 `main`／无关 `other` 一致的回归用例。开发者报告修复前关键3例失败（3 failed／44 passed），修复后目标测试文件**49/49通过**。这一独立PR已于[9月29日合并](https://github.com/openclaw/openclaw/commit/6922a50b287ad76557b085eb78125fc9a250a2dd)。这证明明确的“中川大师的审查意见→其他开发者修改代码与测试”关联；实际代码与测试的作者仍是steipete。
 
-**已确认：** (1) 中川大师的具体审查意见；(2) 接收方在**明确引用其原评论的独立PR #160856中实现修复、给出修复前后测试并合并至main**；(3) 官方发布说明在原PR #160136旁列出的账号署名。**范围：** #160136本身将这一附加问题列为范围外，**随后由#160856修复**。署名编辑的内部理由、#160856是否进入某个正式稳定二进制版本、真实用户运行情况，以及对[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)的独立阅读，仍需各自验证。
+**已确认：** (1) 中川大师的具体审查意见；(2) 接收方在**明确引用其原评论的独立PR #160856中实现修复、给出修复前后测试并合并至main**；(3) 官方发布说明在原PR #160136旁列出的账号署名。**范围：** #160136本身将这一附加问题列为范围外，**随后由#160856修复**。[稳定版v2026.11.7](https://github.com/openclaw/openclaw/releases/tag/v2026.11.7)于2026年11月23日发布，[包含#160856的合并提交祖先](https://github.com/openclaw/openclaw/compare/6922a50b287ad76557b085eb78125fc9a250a2dd...v2026.11.7)。实际用户运行、对[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)的独立阅读，以及署名编辑的内部理由尚未核实。
 
 ---
 
@@ -1786,7 +1786,7 @@ AI编程助手连接了许多工具，却因为部分工具名称发生冲突，
 
 原典入口：[成立条件论·第0论英文人类可读说明](derivatives/003/en-human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）和[合意的记忆英文说明](derivatives/075/en-human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）。这些链接不表示开发者已阅读原典全文。
 
-## 83. Untether｜AI完成任务却丢失最终答复：独立开发者采纳中川大师对送达状态的区分
+## 83. Untether｜通信故障导致AI最终回答丢失：接收状态区分进入正式稳定版
 
 AI完成一项耗时的任务，不代表用户一定收到最终答复。[Untether的实际问题报告者 @nathanschram 记录了一次Telegram服务故障](https://github.com/littlebearapps/untether/issues/1207)：发送最终答复失败，网络恢复后仍未重试，手机界面只剩下过时的进度消息。
 
@@ -1796,7 +1796,7 @@ AI完成一项耗时的任务，不代表用户一定收到最终答复。[Untet
 
 **2026年11月22日的独立后续进展：** 实施者自行发现另一个[#1270问题](https://github.com/littlebearapps/untether/issues/1270)：重发已被Telegram接收的最终答复时，若关机取消恰好发生在发送与清除存储记录之间，重启可能造成重复发送。独立开发者为发送、删除待发记录及保存加入最长10秒的取消保护，增补负例测试，并[报告开发环境Telegram机器人断网、重启、恢复后最终答复只收到一次的实测](https://github.com/littlebearapps/untether/issues/1270#issuecomment-7074752869)。包含该修复的[PR #1387已于2026年11月22日06:52:43 UTC正式合并到开发分支`dev`](https://github.com/littlebearapps/untether/commit/a471a64a9886b82c51229d4f107bedf76f8c6752)。此后续问题的发现和修复属于接收方开发者独立贡献，并非中川大师的第二次原创提案。测试机器人的成功不等于生产环境受影响用户已经恢复，也不证明任意崩溃下的绝对恰好一次送达。
 
-开发分支合入与稳定版发布是不同阶段。[截至本次核验，已发布稳定版为v0.36.1](https://github.com/littlebearapps/untether/releases/tag/v0.36.1)，修复进入v0.36.2正式版及实际受影响用户的恢复仍需另行确认。相关原创思想可参阅中川大师的[成立条件论·第0论](derivatives/003/zh-human-entry.md)（[原著](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）与[合意的记忆](derivatives/075/zh-human-entry.md)（[原著](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）。这些链接不表示外部开发者已经阅读过原著。
+2026年12月10日发布的[正式稳定版v0.36.2](https://github.com/littlebearapps/untether/releases/tag/v0.36.2)已包含该修复：标签中的[实现](https://github.com/littlebearapps/untether/blob/v0.36.2/src/untether/telegram/pending_finals.py)与[回归测试](https://github.com/littlebearapps/untether/blob/v0.36.2/tests/test_pending_finals.py)和#1387开发分支合并时的文件逐字节一致。实际受影响用户的恢复尚未核实。相关原创思想可参阅中川大师的[成立条件论·第0论](derivatives/003/zh-human-entry.md)（[原著](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）与[合意的记忆](derivatives/075/zh-human-entry.md)（[原著](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）。这些链接不表示外部开发者已经阅读过原著。
 
 ## 84. Qwen Code｜接受AI建议与授权执行命令不是同一件事：开发者修改代码和回归测试
 
@@ -1940,6 +1940,14 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 中川マスター指出，维度不符的向量可能在被拒绝前就已触发空索引创建。linjiaye929 通过测试确认问题，在对应 PR 中将输入验证移到异步初始化前，并加入回归测试。 已反映到提案分支；尚未核实上游合并、发布或实际 Redis 环境中的行为。
 
 [原始意见](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146) · [接收方回应](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570) · [PR 中的实现](https://github.com/run-llama/llama_index/commit/ff6136d202e1aee8d62ab3c27acac5d99f7850a8)。
+
+## 108. AIGC Weekly｜核验独立证据根，而非转载链接数量
+
+三个媒体转载同一份企业公告，并不等于三次独立确认。[中川大师向自动编辑Agent提出这一区分](https://github.com/miantiao-me/aigc-weekly/issues/14)。2026年12月11日，维护者miantiao-me通过[变更提交](https://github.com/miantiao-me/aigc-weekly/commit/422096a1a6ae5d5f590fc519eb81f2a3600b28d9)将Issue标记为完成。[reviewer规则](https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/reviewer.md)已要求合并同源转载、核验独立数据或复现并处理证据冲突；[writer规则](https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/writer.md)已要求注明关键主张的归属与第三方复现条件。变更已进入默认master分支。后续公开刊期中的实际执行尚未核实。
+
+## 109. Prompt Engineering Guide｜区分提示指令与执行授权
+
+[中川大师的审查](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237)区分了仅靠提示声明的模式与运行时强制边界，并提出权限扩大必须由外部授权，而不是受约束的Agent自行批准。[作者ashp15205明确接受两项建议](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882)。收到[后续审查](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679)后，[作者确认限定了效果表述并补充相关参考资料](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279)。[实际修订稿](https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx)包含两项区分和[Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md)链接。截至2026年12月12日，PR仍未合并。
 
 ## 本页可以支持什么结论，以及不能支持什么结论
 

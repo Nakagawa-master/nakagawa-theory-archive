@@ -5889,12 +5889,19 @@
         "target_branch": "dev",
         "scope": "22-issue v0.36.2rc1 development batch including issue #1207; NOT main/stable release"
       },
-      "current_stage": "Independent developer accepted causal premise, authored and locally verified executable retry/persistence repair, merged into dev only; formal v0.36.2rc1 containing release, general installed-user recovery and separate human person relay NOT VERIFIED.",
+      "current_stage": "release_deployment_or_verified_use",
+      "verified_stable_release": {
+        "url": "https://github.com/littlebearapps/untether/releases/tag/v0.36.2",
+        "published_at": "2026-12-10T09:46:57Z",
+        "implementation": "https://github.com/littlebearapps/untether/blob/v0.36.2/src/untether/telegram/pending_finals.py",
+        "tests": "https://github.com/littlebearapps/untether/blob/v0.36.2/tests/test_pending_finals.py",
+        "verification": "Both tagged files match the #1387 dev merge a471a64a9886b82c51229d4f107bedf76f8c6752 byte-for-byte; affected-user recovery unverified."
+      },
       "not_claimed": [
         "all Telegram 5xx responses are always definitely unsent",
         "perfect exactly-once delivery in all networks",
         "production rollout",
-        "main-branch containing stable release",
+        "universal stable-release delivery guarantees",
         "outside user independently credited Master as a person",
         "developer endorsed whole original theories"
       ]
@@ -6620,6 +6627,72 @@
         "upstream merge",
         "release",
         "live Redis execution"
+      ]
+    },
+    {
+      "case_id": "aigc-weekly-14-independent-evidence-roots",
+      "topic": "Separate accessible source links from independent corroboration of material claims",
+      "external_repository": "miantiao-me/aigc-weekly",
+      "origin_action": {
+        "type": "issue",
+        "url": "https://github.com/miantiao-me/aigc-weekly/issues/14",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "actor": "miantiao-me",
+        "url": "https://github.com/miantiao-me/aigc-weekly/commit/422096a1a6ae5d5f590fc519eb81f2a3600b28d9",
+        "relationship": "Maintainer closed issue as completed with this default-branch commit."
+      },
+      "implementation": {
+        "url": "https://github.com/miantiao-me/aigc-weekly/commit/422096a1a6ae5d5f590fc519eb81f2a3600b28d9",
+        "reviewer": "https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/reviewer.md",
+        "writer": "https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/writer.md"
+      },
+      "current_stage": "merge_or_integration",
+      "status": {
+        "checked_utc_date": "2026-12-11",
+        "upstream": "DEFAULT_BRANCH",
+        "delivery_kind": "agent instruction change"
+      },
+      "human_numbered_case": 108,
+      "not_claimed": [
+        "subsequent published edition execution",
+        "independent model original selection",
+        "paid use"
+      ]
+    },
+    {
+      "case_id": "omp-778-external-mode-authority-reference",
+      "topic": "Separate prompt-only operating modes from runtime execution authority",
+      "external_repository": "dair-ai/Prompt-Engineering-Guide",
+      "origin_action": {
+        "type": "public_review",
+        "url": "https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237",
+        "origin": "Nakagawa Master",
+        "follow_up": "https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679"
+      },
+      "third_party_response": {
+        "actor": "ashp15205",
+        "url": "https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882",
+        "follow_up": "https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279",
+        "relationship": "Author confirms both distinctions and subsequent editorial changes including a related public regression reference."
+      },
+      "implementation": {
+        "url": "https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx",
+        "reference": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md"
+      },
+      "current_stage": "third_party_code_test_design_or_document_change",
+      "status": {
+        "checked_utc_date": "2026-12-11",
+        "upstream": "OPEN",
+        "delivery_kind": "contributor draft"
+      },
+      "human_numbered_case": 109,
+      "not_claimed": [
+        "upstream merge",
+        "published guide",
+        "runtime enforcement",
+        "paid use"
       ]
     }
   ],

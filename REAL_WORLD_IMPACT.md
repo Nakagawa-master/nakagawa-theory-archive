@@ -4,7 +4,7 @@
 
 言語: **日本語** | [English](REAL_WORLD_IMPACT.en.md) | [中文](REAL_WORLD_IMPACT.zh.md)
 
-**公開記録は107件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
+**公開記録は109件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
 
 たとえば、ある人の設定を変えただけで、関係のない人のAI作業が止まる。OpenClawの修正作業中に見つけたのは、**まだ残っていた別の承認失効条件**でした。開発者はそのコメントを報告元として明記し、別PRでコードと回帰テストを修正・マージしました。
 
@@ -21,7 +21,7 @@
 
 これらの公開事例に関心を持った方は、[中川マスター本人のGitHub活動](https://github.com/Nakagawa-master)や[本人が公開した公式原典](https://master.ricette.jp/)も直接確認できます。
 
-**107の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
+**109の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
 
 ## 1. PostHog｜AIが提示した数値と、PostHog自身の測定値を分ける
 
@@ -1596,7 +1596,7 @@ PR公開の約2分後、**中川マスター（`@Nakagawa-master`）は別の残
 
 **その後、同じ指摘が実装まで進みました。** 開発者steipeteは別の[修正PR #160856](https://github.com/openclaw/openclaw/pull/160856)を作り、**PR本文の冒頭で中川マスターの上記コメントを「reported in」と明示的に出所として引用**しています。受け手自身が、「対象の承認を特定する前は全体を確認し、特定した後はその対象の権限・storeだけを検査する」二段階方式を実装しました。マスターの例と一致する `main` 対 `other` の正反テストを含め、修正前は必須3ケースが失敗（3 failed / 44 passed）、修正後は対象のテストファイルが**49/49成功**したことを受け手が報告。これは[2026年9月29日に別PRとして正式マージ](https://github.com/openclaw/openclaw/commit/6922a50b287ad76557b085eb78125fc9a250a2dd)されています。コード・実測テストの作成者はsteipeteであり、**中川マスターのdistinctな指摘が受け手本人の修正仕事へ明示的につながった**という因果が、PR本文とdiffで追えます。
 
-**確認できる成果:** (1) マスターの具体的レビュー、(2) 受け手がその原コメントを出所に明記した**別PR #160856での実装・修正前後テスト・mainマージ**、(3) 元PR #160136とともに示された公式リリースノートの人物名クレジット。**範囲:** #160136自体は追加問題を修正対象外と明示しており、それを**後続の#160856が修正**しました。#160856が特定の安定版バイナリに収録されたことや、利用者の実運用、独立した理論原典読解は別途確認が必要です。公式リリースノートのクレジットを選んだ編集担当者の内部判断理由も未公表です。
+**確認できる成果:** (1) マスターの具体的レビュー、(2) 受け手がその原コメントを出所に明記した**別PR #160856での実装・修正前後テスト・mainマージ**、(3) 元PR #160136とともに示された公式リリースノートの人物名クレジット。**範囲:** #160136自体は追加問題を修正対象外と明示しており、それを**後続の#160856が修正**しました。[安定版 v2026.11.7](https://github.com/openclaw/openclaw/releases/tag/v2026.11.7)は2026年11月23日に公開され、[#160856のマージコミットを祖先に含む](https://github.com/openclaw/openclaw/compare/6922a50b287ad76557b085eb78125fc9a250a2dd...v2026.11.7)ことを確認しました。利用者の実運用や、[理論原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)の独立読解は未確認です。公式リリースノートのクレジットを選んだ編集担当者の内部判断理由も未公表です。
 
 技術レビューとして紹介するときは、「OpenClawの認証・承認権限境界をレビューし、公式リリースノートにGitHub名が掲載された」と表現できます。関連する考え方は[中川マスターの原典『合意の記憶』](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)と照合できますが、OpenClaw開発者がその原典を読んだという意味ではありません。
 
@@ -1928,7 +1928,7 @@ AIに複数の道具を接続しているのに、**一部の道具の名前が�
 
 原著者の考え方：[成立条件論・第0論の人間向け説明](derivatives/003/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）、[合意の記憶の人間向け説明](derivatives/075/human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）。これらは読者への源流リンクであり、Qwen開発者が原典を読んだという主張ではありません。
 
-## 83. Untether｜AIの最終回答が通信障害で失われた：中川マスターの受領状態の区別を開発者が採用・開発ブランチへ統合
+## 83. Untether｜AIの最終回答が通信障害で失われた：中川マスターの受領状態の区別を開発者が採用・正式版に収録
 
 AIに長時間作業を任せたのに、完成した答えだけがスマートフォンへ届かない。通信が回復しても最後の返答が再送されず、画面には古い進捗だけが残る。この現実の不具合を、[Untether利用者・報告者 @nathanschram が実際のTelegram障害記録から報告](https://github.com/littlebearapps/untether/issues/1207)しました。
 
@@ -1938,7 +1938,7 @@ AIに長時間作業を任せたのに、完成した答えだけがスマート
 
 **2026年11月22日の続報：** 独立開発者は元の回答消失とは別に、再送中のシャットダウンで**同じ回答が二重投稿され得る**後続問題 [#1270](https://github.com/littlebearapps/untether/issues/1270) を自ら発見。送信・送信済み記録の削除・保存を最大10秒のキャンセル保護下で扱う修正と負例試験を実装し、[開発用Telegram環境で障害→再起動→最終回答の一回送達を確認したと報告](https://github.com/littlebearapps/untether/issues/1270#issuecomment-7074752869)しました。修正を含む[PR #1387は11月22日06:52:43 UTCに開発ブランチ `dev` へ正式マージ](https://github.com/littlebearapps/untether/commit/a471a64a9886b82c51229d4f107bedf76f8c6752)。この追加の問題発見・修正は受け手開発者本人の独立成果であり、中川マスターの新しい独自提案として二重計上しません。テスト用の再起動検証は一般利用者の実復旧や任意のプロセス強制終了に対する絶対的一回送達保証ではありません。
 
-このマージは製品の安定版への収録を意味しません。確認時点の[公開済み安定版はv0.36.1](https://github.com/littlebearapps/untether/releases/tag/v0.36.1)で、v0.36.2への正式収録と、問題を体験した利用者本人の復旧は次の確認対象です。原著者が区別した「局所的な送信成功」と「相手への実際の到達」の違いは、[成立条件論・第0論](derivatives/003/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）や[合意の記憶](derivatives/075/human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）からも考えられます。開発者がこれら原著を読んだと断定するものではありません。
+2026年12月10日公開の[正式安定版v0.36.2](https://github.com/littlebearapps/untether/releases/tag/v0.36.2)に収録されました。タグの[実装](https://github.com/littlebearapps/untether/blob/v0.36.2/src/untether/telegram/pending_finals.py)と[回帰テスト](https://github.com/littlebearapps/untether/blob/v0.36.2/tests/test_pending_finals.py)は開発ブランチの#1387マージ時と同一内容です。問題を体験した利用者本人の復旧は未確認です。原著者が区別した「局所的な送信成功」と「相手への実際の到達」の違いは、[成立条件論・第0論](derivatives/003/human-entry.md)（[原典](https://master.ricette.jp/theory/nakagawa-master-why-establishment-conditions-theory-is-necessary/)）や[合意の記憶](derivatives/075/human-entry.md)（[原典](https://master.ricette.jp/society/nakagawa-master-goi-no-kioku/)）からも考えられます。開発者がこれら原著を読んだと断定するものではありません。
 
 ## 84. Qwen Code｜AIが勧めた操作を、本人が実行を決めた操作と混同しない──開発者がコードとテストを変更
 
@@ -2082,6 +2082,14 @@ AIの自動実行予定を管理する画面が空のままでも、別の端末
 中川マスターは、空の追加だけでなく、寸法が合わないベクトルの追加でも、入力を拒む前に空の検索索引を作ってしまう点を指摘しました。linjiaye929は対照試験で再現し、入力検証を初期化より先に移したコードと試験をPRに反映しました。 提案ブランチへの反映段階です。上流へのマージ・配布や、実際のRedis環境での動作は未確認です。
 
 [元の指摘](https://github.com/run-llama/llama_index/pull/23458#pullrequestreview-5481943146)・[開発側の応答・判断](https://github.com/run-llama/llama_index/pull/23458#issuecomment-6105659570)・[PR内の実装](https://github.com/run-llama/llama_index/commit/ff6136d202e1aee8d62ab3c27acac5d99f7850a8)。
+
+## 108. AIGC Weekly｜転載の数ではなく、独立した証拠の根を確かめる
+
+同じ企業発表を3つの媒体が転載しても、独立した3つの確認にはなりません。[中川マスターは自動編集エージェントにこの区別を提案](https://github.com/miantiao-me/aigc-weekly/issues/14)しました。2026年12月11日、運営者miantiao-meは[変更コミット](https://github.com/miantiao-me/aigc-weekly/commit/422096a1a6ae5d5f590fc519eb81f2a3600b28d9)でIssueを完了として閉じました。実際の[reviewer規則](https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/reviewer.md)は共通の原出典を一つに数え、独立データ・再現と出典の衝突を確認するよう変更され、[writer規則](https://github.com/miantiao-me/aigc-weekly/blob/422096a1a6ae5d5f590fc519eb81f2a3600b28d9/agent/.opencode/agents/writer.md)は重要な主張の帰属と第三者再現の条件を明記するよう変更されました。現行masterへの反映を確認しています。新規公開号での実行結果は未確認です。
+
+## 109. Prompt Engineering Guide｜AIへの指示と実行権限を分ける
+
+[中川マスターのレビュー](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237)は、プロンプトのモード宣言だけでは操作を強制的に止められず、権限を広げる切替は制約されているAI自身に委ねないよう提案しました。[著者ashp15205が両点を採用したと返信](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882)し、[追加レビュー](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679)を受けて[実測されていない効果表現を限定し、公開検証資料への参照を追加したと明示](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279)しました。[実際の改訂原稿](https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx)には二層の境界と[Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md)へのリンクがあります。2026年12月12日現在、PRは未マージです。
 
 ## 公開された成果と、原典へ戻る道筋
 
