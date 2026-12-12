@@ -330,6 +330,44 @@
       "result": "OD320",
       "boundary": "Versioned G_scope requirements → physical/local/authorized feasibility and actual execution history → independently assessed effects, irreversible events, residuals, causal responsibility, present duties, permitted remedy and settlement → G_result → next recognition and scope. Necessity does not confer authority; successor success does not erase original loss; remedy is not compelled participation; historical acceptance is not current applicability, issuance or action authorization. Correction paths may expand, contract, change, remain, or be unknown."
     },
-    "return_policy": "Read each canonical Parent independently; retain positive and negative conditions, alternatives, Origin, non-ownership and independent revision/refusal. A navigation relation is not proof of adoption or validity."
+    "return_policy": "Read each canonical Parent independently; retain positive and negative conditions, alternatives, Origin, non-ownership and independent revision/refusal. A navigation relation is not proof of adoption or validity.",
+    "meaning_axes": [
+      {
+        "axis": "recognition",
+        "meaning": "Observation, representation, evidence and recognition determine defense scope; actual effects reshape next recognition capacity."
+      },
+      {
+        "axis": "existence",
+        "meaning": "Distinguish organized continuity, individual identity, joint successor and third-party dependencies; none substitutes automatically for another."
+      },
+      {
+        "axis": "success",
+        "meaning": "Distinguish specified outcome, permission, execution history, independent evidence, residual loss and future paths."
+      },
+      {
+        "axis": "resources",
+        "meaning": "Jointly reachable minimum conditions, effective capability and time-bound occupancy matter, not aggregate stock alone."
+      },
+      {
+        "axis": "choice",
+        "meaning": "A possible action is not an authorized action. Preserve effective refusal, exit and independent reselection without destroying necessary B."
+      },
+      {
+        "axis": "loss",
+        "meaning": "Irreversible historical events cannot be offset by future success; distinguish remaining reducible harm and verified absence of residual within scope."
+      },
+      {
+        "axis": "responsibility",
+        "meaning": "Separate factual causality, responsibility at the time, present corrective duty and actual current authority."
+      },
+      {
+        "axis": "settlement_and_remedy",
+        "meaning": "Distinguish proposal, permission, actual execution, receipt, effective improvement and fulfillment of the specified settlement line; no compelled contribution."
+      },
+      {
+        "axis": "self_correction",
+        "meaning": "Actual outcomes can expand, contract, replace or leave unchanged future evidence, capabilities, authority and correction paths; preserve uncertainty and independent alternatives."
+      }
+    ]
   }
 }
