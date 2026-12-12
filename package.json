@@ -15,6 +15,7 @@
     "machine-discovery/launch-ai-answer-guard.mjs",
     "machine-discovery/quick-route-index-v1.json",
     "machine-discovery/problem-to-theory-origin-index-v1.json",
+    "machine-discovery/long-horizon-reference-reasons-v1.json",
     "derivatives/official-derivatives-map.json",
     "derivatives/*/README.md",
     "derivatives/*/human-entry.md",

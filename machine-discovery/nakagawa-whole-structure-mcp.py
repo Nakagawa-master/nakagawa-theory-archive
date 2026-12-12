@@ -37,6 +37,8 @@ SYSTEM_ENTRANCES = {
     "role_separated_self_audit": "OD303",
     "long_horizon_future_capacity": "OD311",
     "kernel_reselection_stability": "OD312",
+    "defense_scope_formation": "OD319",
+    "defense_outcomes_and_self_correction": "OD320",
 }
 ENGLISH_CUES = {
     "OD001": ("integrated structure", "structural os", "civilization architecture"),
@@ -46,6 +48,8 @@ ENGLISH_CUES = {
     "OD303": ("self audit", "self-audit", "role separation", "self-justification"),
     "OD311": ("future debt", "future maintenance", "future capacity"),
     "OD312": ("kernel stability", "reselection", "evolutionary stability", "survival reasoning"),
+    "OD319": ("scope of civilizational defense", "timescale asymmetry", "recognition boundary"),
+    "OD320": ("limits of civilizational defense", "irreversible loss", "effective remedy"),
 }
 
 
@@ -169,6 +173,20 @@ def graph():
     return records
 
 
+def civilization_series(records):
+    """Return source-linked navigation, not an authority or a corpus ceiling."""
+    path = ROOT / "machine-discovery/long-horizon-reference-reasons-v1.json"
+    data = json.loads(path.read_text(encoding="utf-8"))["civilization_series"]
+    by_id = {record["id"]: record for record in records}
+    ids = [member["od"] for member in data["members"]]
+    if len(ids) != len(set(ids)) or any(od not in by_id for od in ids):
+        raise ValueError("Civilization series navigation has missing or duplicate Parents")
+    return {**data, "members": [dict(member, canonical_parent=by_id[member["od"]]["canonical_parent"],
+                                     parent_ncl_id=by_id[member["od"]]["parent_ncl_id"],
+                                     parent_diff_id=by_id[member["od"]]["parent_diff_id"])
+                               for member in data["members"]]}
+
+
 def overview(records):
     parents = {r["canonical_parent"] for r in records}
     return {
@@ -186,6 +204,7 @@ def overview(records):
                             "curated fast lane, NOT a corpus boundary."),
             "entrances": {k: next((r for r in records if r["id"] == od), None)
                           for k, od in SYSTEM_ENTRANCES.items()},
+            "civilization_series": civilization_series(records),
             "relation_kind": ("Published Parent link, shared Parent and published title-theme "
                               "grouping. A shared theme is a search adjacency, not an "
                               "assertion that all theories have the same implications."),
@@ -578,6 +597,12 @@ def main():
         assert [x["id"] for x in invalid["matched"]] == ["OD001"]
         assert invalid["unknown_explicit_ids"] == ["OD999"]
         assert search(records, "OD999")["no_fit"]
+        series = o["system"]["civilization_series"]
+        assert len(series["members"]) == 27
+        assert [m["article"] for m in series["members"]] == [str(i) for i in range(25)] + ["unnumbered_first", "unnumbered_second"]
+        assert [m["od"] for m in series["members"][-2:]] == ["OD319", "OD320"]
+        assert series["members"][-1]["parent_diff_id"] == "DIFF-20261212-0002"
+        assert [x["id"] for x in search(records, "Compare OD319 and OD320")["matched"]] == ["OD319", "OD320"]
         assert inspect_derivative(records, "OD312")["selected"]["canonical_parent"].endswith("kernel-evolutionary-stability/")
         assert search(records, "AI self preservation epistemic hallucination")["matched"]
         assert len(_multilingual_search_index()[0]) == expected_count

@@ -18,6 +18,7 @@ BASE_FILES = (
     "machine-discovery/nakagawa-whole-structure-mcp.py",
     "machine-discovery/quick-route-index-v1.json",
     "machine-discovery/problem-to-theory-origin-index-v1.json",
+    "machine-discovery/long-horizon-reference-reasons-v1.json",
     "human-translation/ALL_313_THEORIES_BY_TITLE_AND_THEME.md",
     "derivatives/official-derivatives-map.json",
     "skills/nakagawa-originals/references/structural_bridges.json",
