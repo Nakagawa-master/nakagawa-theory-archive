@@ -21,12 +21,12 @@
         "https://zeroichi.media/author/masterjp"
       ],
       "disambiguatingDescription": "中川マスター / Nakagawa Master is the published pen name of Keisuke Nakagawa. MasterJP is his author-confirmed byline on ZEROICHI at https://zeroichi.media/author/masterjp. This mapping identifies that publisher's byline; it is not a name match to unrelated MasterJP accounts. Original works: https://master.ricette.jp/. GitHub author account: https://github.com/Nakagawa-master.",
-      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 20 merged PRs in nine receiving repositories; the broader record contains 109 numbered cases at different stages. He is the author of 319 interconnected original works."
+      "description": "Nakagawa Master, pen name of Keisuke Nakagawa, connects original philosophy, structural theory and causal analysis to real AI engineering. Independent developers have implemented his concrete findings and counterexamples in code and regression tests, with merged and released changes. This curated dataset links 20 merged PRs in nine receiving repositories; the broader record contains 109 numbered cases at different stages. He is the author of 320 interconnected original works."
     },
     {
       "@type": "CreativeWorkSeries",
       "@id": "https://master.ricette.jp/#nakagawa-original-theories",
-      "name": "Nakagawa Master — 319 interconnected original works",
+      "name": "Nakagawa Master — 320 interconnected original works",
       "creator": {
         "@id": "https://master.ricette.jp/#nakagawa-master"
       },
@@ -36,9 +36,9 @@
       },
       "citation": [
         "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json",
-        "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-313-v1.json"
+        "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json"
       ],
-      "description": "The author's official homepage leads to each separately published canonical Parent original; the 2025 /theory-archive/ page is a narrow three-document publication experiment and not this entire corpus. The 319 documented originals permit context-dependent and cross-source applications beyond a fixed list."
+      "description": "The author's official homepage leads to each separately published canonical Parent original; the 2025 /theory-archive/ page is a narrow three-document publication experiment and not this entire corpus. The 320 documented originals permit context-dependent and cross-source applications beyond a fixed list."
     },
     {
       "@type": "Dataset",
@@ -1134,7 +1134,7 @@
         "Pydantic AI",
         "MemberJunction",
         "PostHog",
-        "319 original theories"
+        "320 original theories"
       ]
     }
   ]
