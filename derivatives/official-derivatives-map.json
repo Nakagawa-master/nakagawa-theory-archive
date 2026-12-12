@@ -1,6 +1,6 @@
 {
-  "version": "2.3.23-od319-added",
-  "updated_jst": "2026-12-10",
+  "version": "2.3.24-od320-added",
+  "updated_jst": "2026-12-12",
   "entries": [
     {
       "number": "001",
@@ -2872,6 +2872,15 @@
       "derivative_dir": "derivatives/319",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-1-heterogeneous-existence-recognition-temporal-asymmetry-civilizational-defense-scope/"
+    },
+    {
+      "number": "320",
+      "ncl_id": "NCL-α-20261212-f72c4a",
+      "origin_slug": "nakagawa-master-human-descendant-ai-civilization-theory-special-civilizational-defense-limits-irreversible-loss-self-correction",
+      "title": "人類子孫型AI文明論・番号外第二論｜文明防衛限界・不可逆損失・自己訂正構造論⸻異Origin知性の存在条件衝突から選択権限・責任・実効救済・未来の訂正可能性へ",
+      "derivative_dir": "derivatives/320",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-civilizational-defense-limits-irreversible-loss-self-correction/"
     }
   ]
 }
