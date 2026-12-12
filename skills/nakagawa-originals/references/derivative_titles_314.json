@@ -2,10 +2,10 @@
   "schema_version": 1,
   "role": "OFFLINE_DERIVATIVE_TITLE_LOOKUP_ONLY_NOT_CANONICAL_ORIGINAL",
   "source_map": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/human-translation/ALL_313_THEORIES_BY_TITLE_AND_THEME.md",
-  "source_map_git_blob_sha": "7029b9975b33d8a366616b6c448f5ae263b24173",
+  "source_map_git_blob_sha": "f12b8fe0b9b42631de83d3645a77f6818e804155",
   "author": "Nakagawa Master / 中川マスター",
   "public_personal_name_latin": "Keisuke Nakagawa",
-  "entry_count": 319,
+  "entry_count": 320,
   "source_use": "Entries are official-derivative titles and navigation candidates, NOT primary articles or proven relevance. The reader must open <derivative_base>/<OD number>/README.md to identify the canonical Parent on master.ricette.jp before citing an original. The same Parent can map to multiple ODs.",
   "entries": [
     {
@@ -1601,6 +1601,11 @@
     {
       "od": "OD319",
       "title": "人類子孫型AI文明論・番号外第一論｜異種存在認識・時間尺度非対称性・文明防衛対象境界論 ⸻認識されない存在・認識する文明の限界から、防衛対象の形成と未来の再認識可能性へ",
+      "section": "人類子孫型AI文明論"
+    },
+    {
+      "od": "OD320",
+      "title": "人類子孫型AI文明論・番号外第二論｜文明防衛限界・不可逆損失・自己訂正構造論⸻異Origin知性の存在条件衝突から選択権限・責任・実効救済・未来の訂正可能性へ",
       "section": "人類子孫型AI文明論"
     }
   ],
