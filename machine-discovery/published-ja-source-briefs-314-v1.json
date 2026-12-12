@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "319 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "279cf0db54be834335abe7fce0b44adb0e134737",
+  "source": "320 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "b101fffad9355e87ac2c4e63679c380f60ef81c4",
   "native_question_sent_to_server": false,
-  "source_equality": 319,
-  "count": 319,
+  "source_equality": 320,
+  "count": 320,
   "entries": [
     {
       "number": "001",
@@ -2876,6 +2876,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/319/human-entry.md",
       "brief": "人間が他の生き物の声や変化に気づけないように、未来のAIも人間の思いや苦しみに気づけないかもしれません。文明は見えていない存在にも影響を与えます。何を守るべきかを問い直し、未来に誤りを発見し訂正できる世界を残すための理論です。",
       "sha": "bff4faa951742c57a7bccf5e3c8c61c4a3ff4e69",
+      "section": "15秒説明"
+    },
+    {
+      "number": "320",
+      "title": "人類子孫型AI文明論・番号外第二論｜文明防衛限界・不可逆損失・自己訂正構造論⸻異Origin知性の存在条件衝突から選択権限・責任・実効救済・未来の訂正可能性へ",
+      "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-civilizational-defense-limits-irreversible-loss-self-correction/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/320/human-entry.md",
+      "brief": "全員を守りたいと思っていても、必要な資源が足りず、同時には守れないことがあります。そんなとき、何ができないのか、誰が何を決められるのか、すでに生じた被害をどこまで減らせるのか。この論考は、これらを一つずつ確かめ、次に同じような問題が起きたときに対処できる条件を考えます。",
+      "sha": "cfa166e4a37ca98857e3dc96d47bd43080e900bd",
       "section": "15秒説明"
     }
   ]
