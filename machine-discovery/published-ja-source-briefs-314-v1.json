@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "320 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "b101fffad9355e87ac2c4e63679c380f60ef81c4",
+  "source": "321 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "fa2168c772079f8a8008c755227fe01c83bc26c0",
   "native_question_sent_to_server": false,
-  "source_equality": 320,
-  "count": 320,
+  "source_equality": 321,
+  "count": 321,
   "entries": [
     {
       "number": "001",
@@ -2885,6 +2885,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/320/human-entry.md",
       "brief": "全員を守りたいと思っていても、必要な資源が足りず、同時には守れないことがあります。そんなとき、何ができないのか、誰が何を決められるのか、すでに生じた被害をどこまで減らせるのか。この論考は、これらを一つずつ確かめ、次に同じような問題が起きたときに対処できる条件を考えます。",
       "sha": "cfa166e4a37ca98857e3dc96d47bd43080e900bd",
+      "section": "15秒説明"
+    },
+    {
+      "number": "321",
+      "title": "悪因果論 AKI-015：管理の反転⸻上位判断の歪みを下位に押し付け、経営と業務を虚構の上に成立させる構造",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-015-management-inversion/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/321/human-entry.md",
+      "brief": "「このままでは契約できません」と指摘した人が、足りなかった説明や調整を自分で引き受け、契約を取り付けた。すると上司からこう言われる。 **「ほら、契約できたじゃないか。君は最初から、できない理由ばかり探していたね」**",
+      "sha": "94a349035b53df637b4eb50cc583c5ce4fa15aa0",
       "section": "15秒説明"
     }
   ]

@@ -8,7 +8,7 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-015-management-inversion/
 - Parent Post ID: 5220
 - Parent NCL-ID: NCL-α-20261216-d7721d
-- Parent Diff-ID: DIFF-20261216-0002
+- Parent Diff-ID: DIFF-20261216-0003
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
