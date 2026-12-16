@@ -1,6 +1,6 @@
 {
-  "version": "2.3.24-od320-added",
-  "updated_jst": "2026-12-12",
+  "version": "2.3.25-od321-added",
+  "updated_jst": "2026-12-16",
   "entries": [
     {
       "number": "001",
@@ -2881,6 +2881,15 @@
       "derivative_dir": "derivatives/320",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-civilizational-defense-limits-irreversible-loss-self-correction/"
+    },
+    {
+      "number": "321",
+      "ncl_id": "NCL-α-20261216-d7721d",
+      "origin_slug": "nakagawa-master-aki-015-management-inversion",
+      "title": "悪因果論 AKI-015：管理の反転⸻上位判断の歪みを下位に押し付け、経営と業務を虚構の上に成立させる構造",
+      "derivative_dir": "derivatives/321",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-015-management-inversion/"
     }
   ]
 }
