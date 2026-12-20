@@ -2762,3 +2762,14 @@
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-special-civilizational-defense-limits-irreversible-loss-self-correction/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/320/human-entry.md)
 - **出典ファイルのGit blob SHA:** `cfa166e4a37ca98857e3dc96d47bd43080e900bd`
+
+
+### OD321 — 悪因果論 AKI-015：管理の反転⸻上位判断の歪みを下位に押し付け、経営と業務を虚構の上に成立させる構造
+
+> 「このままでは契約できません」と指摘した人が、足りなかった説明や調整を自分で引き受け、契約を取り付けた。すると上司からこう言われる。
+>
+> **「ほら、契約できたじゃないか。君は最初から、できない理由ばかり探していたね」**
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-015-management-inversion/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/321/human-entry.md)
+- **出典ファイルのGit blob SHA:** `94a349035b53df637b4eb50cc583c5ce4fa15aa0`
