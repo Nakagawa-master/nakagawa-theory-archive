@@ -1451,6 +1451,8 @@ AIの処理が途中で人間の承認待ちになるとき、Aを承認して�
 **対象:** [Qwen Code #13632](https://github.com/QwenLM/qwen-code/issues/13632) / [外部実装者のfork commit](https://github.com/glmn/qwen-code/commit/92fb10bf19ae1087d072ce9079861cd6be1132ae) / [upstream PR #21407](https://github.com/QwenLM/qwen-code/pull/21407)  
 **段階:** `glmn` が `@Nakagawa-master` に直接同意してforkのcode/testへ反映し、起動競合も実再現・修正。Qwen保守側 `qqqys` はこの議論の順序・削除・起動競合・refresh中call分析をP0-a実装の参照と明記し、upstream PR #21407本文で `glmn` と `Nakagawa-master` を明示して謝辞を記載。PRは2026年12月19日に本線マージされ、2026年12月20日JST公開の[正式安定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)に収録。
 
+正式版に入ったのは、再起動なしでツール一覧を更新する機能です。更新に失敗したときに旧一覧のツールを一律に呼び出し不可とする提案まで、同じ形で入ったわけではありません。
+
 `notifications/tools/list_changed` を受けて `tools/list` の再取得に失敗したとき、過去のregistryにツール名が残ることは、現在そのツールを呼んでよい根拠にはなりません。中川マスターは失敗、成功、削除、遅い応答の逆転という4条件を提示し、さらに初期discovery中に通知を取りこぼす起動競合を指摘しました。
 
 - [中川マスターの4ケース提案](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6050490036)

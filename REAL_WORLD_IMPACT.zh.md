@@ -1,25 +1,25 @@
-# 可由公开记录核验的外部实现案例｜中川大师公开评论之后第三方项目中可确认的变化
+# 可由公开记录核验的外部实现案例｜公开审查之后第三方项目中可确认的变化
 
 语言: [日本語](REAL_WORLD_IMPACT.md) | [English](REAL_WORLD_IMPACT.en.md) | **中文**
 
-**中川大师的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
+**原作者的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
 
 **公开记录共109例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
 
-还可以分别查看[中川大师本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
+还可以分别查看[原作者本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
 
-**从源码评论到独立媒体的多语言公开发行：** 中川マスター先向 [The Daily AI Pulse](https://github.com/GadDev/daily-ai-pulse/pull/253) 提交Qwen Code审查证据问题的选题；外部编辑者 @GadDev 自行编辑并合并了[英文文章](https://daily-ai-pulse-db253.web.app/stories/2026-10-26-qwen-review-integrity/)和[法文译文](https://daily-ai-pulse-db253.web.app/fr/stories/2026-10-26-qwen-review-integrity/)，将原始Qwen报告者与[中川マスター提出的来源完整性检查](https://github.com/QwenLM/qwen-code/issues/15507#issuecomment-6394240323)分别列为来源。[2026年10月26日接收方自己的Firebase部署流程](https://github.com/GadDev/daily-ai-pulse/actions/runs/40332697382)在准确的编辑合并提交 `e275f243` 上成功生成两个页面、部署并通过线上入口检查。这是可核查的**独立编辑与实际多语言出版**，但选题由中川マスター提交，**并非媒体自发发现**。访问人数、二次传播、AI自主采用及大规模人物认知均未得到证实。该媒体PR也不计入14件软件修复合并PR。
+**从源码评论到独立媒体的多语言公开发行：** 原作者先向 [The Daily AI Pulse](https://github.com/GadDev/daily-ai-pulse/pull/253) 提交Qwen Code审查证据问题的选题；外部编辑者 @GadDev 自行编辑并合并了[英文文章](https://daily-ai-pulse-db253.web.app/stories/2026-10-26-qwen-review-integrity/)和[法文译文](https://daily-ai-pulse-db253.web.app/fr/stories/2026-10-26-qwen-review-integrity/)，将原始Qwen报告者与[原作者提出的来源完整性检查](https://github.com/QwenLM/qwen-code/issues/15507#issuecomment-6394240323)分别列为来源。[2026年10月26日接收方自己的Firebase部署流程](https://github.com/GadDev/daily-ai-pulse/actions/runs/40332697382)在准确的编辑合并提交 `e275f243` 上成功生成两个页面、部署并通过线上入口检查。这是可核查的**独立编辑与实际多语言出版**，但选题由原作者提交，**并非媒体自发发现**。访问人数、二次传播、AI自主采用及大规模人物认知均未得到证实。该媒体PR也不计入14件软件修复合并PR。
 
 ## 先看成果：其他开发者实际修改并合并代码
 
-- **[CUGA Agent｜正式版回归测试明确记载中川大师的贡献](https://github.com/cuga-project/cuga-agent/blob/v0.4.6/src/cuga/backend/cuga_graph/nodes/cuga_lite/tests/test_fc_actions.py#L392-L414)** — [中川大师指出](https://github.com/cuga-project/cuga-agent/pull/777#pullrequestreview-5468178558)正常工具结果被误判为失败的问题，独立开发者完成修复，[2026年11月22日发布的正式版 v0.4.6](https://github.com/cuga-project/cuga-agent/releases/tag/v0.4.6)已收录，回归测试说明中明确写有 `Nakagawa-master`。详见[案例86](#86-cuga-agent正常工具结果不应被误判为执行失败正式版回归测试明确署名)。
-- **OpenClaw｜修改无关代理配置，却让另一个人的审批失效。** 中川大师[指出具体漏洞和回归测试](https://github.com/openclaw/openclaw/pull/160136#issuecomment-5863857114)。开发者**明确引用其报告**，在[独立PR中实现并合并修复](https://github.com/openclaw/openclaw/pull/160856)；[官方版本文档列出 `@Nakagawa-master`](https://github.com/openclaw/openclaw/blob/main/docs/releases/2026.9.7.md)。详见案例51。
+- **[CUGA Agent｜正式版回归测试明确记载原作者的贡献](https://github.com/cuga-project/cuga-agent/blob/v0.4.6/src/cuga/backend/cuga_graph/nodes/cuga_lite/tests/test_fc_actions.py#L392-L414)** — [原作者指出](https://github.com/cuga-project/cuga-agent/pull/777#pullrequestreview-5468178558)正常工具结果被误判为失败的问题，独立开发者完成修复，[2026年11月22日发布的正式版 v0.4.6](https://github.com/cuga-project/cuga-agent/releases/tag/v0.4.6)已收录，回归测试说明中明确写有 `Nakagawa-master`。详见[案例86](#86-cuga-agent正常工具结果不应被误判为执行失败正式版回归测试明确署名)。
+- **OpenClaw｜修改无关代理配置，却让另一个人的审批失效。** 原作者[指出具体漏洞和回归测试](https://github.com/openclaw/openclaw/pull/160136#issuecomment-5863857114)。开发者**明确引用其报告**，在[独立PR中实现并合并修复](https://github.com/openclaw/openclaw/pull/160856)；[官方版本文档列出 `@Nakagawa-master`](https://github.com/openclaw/openclaw/blob/main/docs/releases/2026.9.7.md)。详见案例51。
 - **[Qwen Code｜MCP工具变更处理从署名设计输入进入正式稳定版](https://github.com/QwenLM/qwen-code/pull/21407)。** Qwen维护者 `qqqys` 明确把 #13632 中关于顺序、删除、启动竞态和刷新期间调用的分析作为P0-a实现参考；PR #21407正文明确感谢 `glmn` 与 `Nakagawa-master`。该PR于2026年12月19日合并上游，并已列入**[正式稳定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)**。实现作者为 @qqqys。独立安装用户复测、用户规模以及PRE所需的独立AI任务优先原典发现/使用仍未确认。详见案例43。
 - **MemberJunction｜ID相同不代表有权覆盖已有记录。** 接收团队修改代码和测试，并发布[正式版v6.1.2](https://github.com/MemberJunction/MJ/releases/tag/v6.1.2)。详见案例3。
 - **PostHog｜数据提供者自称的数值，不等于产品独立测量的结果。** 接收团队将修改拆为[三个已合并的后续PR](https://github.com/PostHog/posthog/pull/107795)，并有dev、美国和欧洲生产环境部署记录；客户开放范围及项目当前状态见案例1。
 - **[Qwen Code｜权限解析器误拒绝只读命令，也可能漏掉受保护文件的实际写入目标](https://github.com/QwenLM/qwen-code/pull/15681)。** 除了原有 `2>&1` 被误判为写入，审查还[指出](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6412304134)，`>&protected.txt` 实际写入 `protected.txt`，旧解析器却检查 `&protected.txt`，可能绕过针对具体文件的拒绝规则。[原问题报告者独立验证权限判定从修复前 `allow` 变为修复后 `deny`](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6413173175)，并自行完成代码及回归测试。[PR #15681 于2026年11月1日合并](https://github.com/QwenLM/qwen-code/pull/15681)。[正式稳定版 v0.26.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6) 的源码标签包含 #15681 的合并提交（2026年11月2日发布）；受影响用户安装该版本后的独立复测仍无公开证据。
-- **[Qwen Code｜准备了提醒，却没有真正送到AI](https://github.com/QwenLM/qwen-code/pull/15559)。** 中川大师指出下一次模型请求尚未开始就结束的反例；[开发者确认并修复代码及测试](https://github.com/QwenLM/qwen-code/pull/15559#discussion_r4374913110)，[11月1日正式合并](https://github.com/QwenLM/qwen-code/commit/ae7901552e1907203e658e661499f0bfc1937f7f)，并已包含在[11月2日发布的正式稳定版 v0.26.6 源码标签](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)中。详见案例54。
-- **[Qwen Code｜被拒绝的私人聊天信息仍可能进入日志](https://github.com/QwenLM/qwen-code/pull/15634)。** 开发者根据[中川大师的具体发现](https://github.com/QwenLM/qwen-code/pull/15634#discussion_r4423012915)[完成修复和回归测试](https://github.com/QwenLM/qwen-code/pull/15634#discussion_r4423074659)， 同一开发者还认可了[另一项跨聊天到达顺序问题](https://github.com/QwenLM/qwen-code/pull/15634#issuecomment-6887294235)，并[完成连续聊天区间的修复及两项测试](https://github.com/QwenLM/qwen-code/pull/15634#issuecomment-6887385765)。 PR仍未合并，详见案例55。
+- **[Qwen Code｜准备了提醒，却没有真正送到AI](https://github.com/QwenLM/qwen-code/pull/15559)。** 原作者指出下一次模型请求尚未开始就结束的反例；[开发者确认并修复代码及测试](https://github.com/QwenLM/qwen-code/pull/15559#discussion_r4374913110)，[11月1日正式合并](https://github.com/QwenLM/qwen-code/commit/ae7901552e1907203e658e661499f0bfc1937f7f)，并已包含在[11月2日发布的正式稳定版 v0.26.6 源码标签](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)中。详见案例54。
+- **[Qwen Code｜被拒绝的私人聊天信息仍可能进入日志](https://github.com/QwenLM/qwen-code/pull/15634)。** 开发者根据[原作者的具体发现](https://github.com/QwenLM/qwen-code/pull/15634#discussion_r4423012915)[完成修复和回归测试](https://github.com/QwenLM/qwen-code/pull/15634#discussion_r4423074659)， 同一开发者还认可了[另一项跨聊天到达顺序问题](https://github.com/QwenLM/qwen-code/pull/15634#issuecomment-6887294235)，并[完成连续聊天区间的修复及两项测试](https://github.com/QwenLM/qwen-code/pull/15634#issuecomment-6887385765)。 PR仍未合并，详见案例55。
 - **Qwen Code｜“之前曾停止”不等于“本次AI调用确实已停止”。** 开发者`wenshao`完成修复，并于[10月12日合并](https://github.com/QwenLM/qwen-code/pull/13923)。详见案例47。
 - **PydanticAI｜跳过重复请求，仍可能留下多余的AI历史写入。** 开发者[独立复现并修复](https://github.com/pydantic/pydantic-ai/pull/9982#issuecomment-6063881879)，[修复已合并](https://github.com/pydantic/pydantic-ai/pull/9982)。详见案例41。
 
@@ -1343,6 +1343,8 @@ zero shared infrastructure
 ## 43. Qwen Code｜MCP目录变更通知后，旧工具不自动保留执行资格
 
 **对象：** [issue #13632](https://github.com/QwenLM/qwen-code/issues/13632) / [第三方fork commit](https://github.com/glmn/qwen-code/commit/92fb10bf19ae1087d072ce9079861cd6be1132ae) / [upstream PR #21407](https://github.com/QwenLM/qwen-code/pull/21407)。**阶段：** 实现者 `glmn` 明确感谢 `@Nakagawa-master`，在fork中实现并测试四项条件，随后实测复现并修复启动竞态。Qwen维护者 `qqqys` 后来明确说明，该讨论中的顺序、删除、启动竞态和刷新期间调用分析是P0-a的实现参考。PR #21407正文明确感谢 `glmn` 与 `Nakagawa-master`，于2026年12月19日合并上游，并已进入[正式稳定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)。
+
+正式版收录的是无需重启即可更新工具列表的功能，并未照搬分支中刷新失败后一律不允许调用旧列表工具的做法。
 
 MCP服务发送 `tools/list_changed` 后，如果刷新 `tools/list` 失败，旧registry记录不等于当前可调用权限。[四项验收条件](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6050490036)获得[外部实现者明确采纳](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6053560779)；[启动阶段的通知丢失竞态](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6054202354)随后被[外部开发者明确实测为真实问题并在fork中修复](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6091440384)。之后，[Qwen维护者把这些分析明确列为实现参考](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-7838357990)，[PR #21407](https://github.com/QwenLM/qwen-code/pull/21407)完成receiver-owned上游实现并进入main。
 
