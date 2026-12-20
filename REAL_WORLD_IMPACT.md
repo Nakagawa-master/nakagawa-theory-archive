@@ -10,9 +10,10 @@
 
 - **[CUGA Agent｜正式版の回帰テストに功績が明記](https://github.com/cuga-project/cuga-agent/blob/v0.4.6/src/cuga/backend/cuga_graph/nodes/cuga_lite/tests/test_fc_actions.py#L392-L414)** — 正常なツール結果を実行失敗と混同する欠陥を[指摘](https://github.com/cuga-project/cuga-agent/pull/777#pullrequestreview-5468178558)し、[独立開発者が修正](https://github.com/cuga-project/cuga-agent/pull/777#issuecomment-6107352135)。[正式版 v0.4.6（2026年11月22日公開）](https://github.com/cuga-project/cuga-agent/releases/tag/v0.4.6)に収録され、回帰テストに `Nakagawa-master` の名前が残されています。[事例86を読む](#86-cuga-agent正常なツール結果を失敗と誤認しない設計正式版の回帰テストに本人の功績を明記)。
 - **[OpenClaw](https://github.com/openclaw/openclaw/pull/160856)** — 数十万スターのAIエージェント。**[公式リリース文書に `@Nakagawa-master` の名前を掲載](https://github.com/openclaw/openclaw/blob/main/docs/releases/2026.9.7.md)**（掲載対象は[別件の #160136](https://github.com/openclaw/openclaw/pull/160136)）。さらに別の[#160856](https://github.com/openclaw/openclaw/pull/160856)では、指摘を報告元と明記した独立開発者が**回帰テスト49件成功・正式マージ**。[事例51を読む](#51-openclawaiの権限変更で他人の処理まで止まる問題をレビューし公式リリースノートに名前が掲載)。
+- **[Qwen Code｜MCPツール変更通知の設計が本線マージから正式安定版へ](https://github.com/QwenLM/qwen-code/pull/21407)** — #13632で `glmn` と `Nakagawa-master` が詰めた順序・削除・失敗時更新・起動競合の分析を、Qwen保守側がP0-a実装の参照と明記し、PR #21407本文でも両者を明示して謝辞を記載。PRは2026年12月19日に本線へマージされ、**[正式安定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)** のリリースノートに #21407 が収録されています。実装者は @qqqys。受影響ユーザーの独立復測・利用者規模・PREの独立AI原典利用は未確認です。[事例43を読む](#43-qwen-codemcpツールの変更通知後失敗した一覧更新を現在も使用可能の根拠にしない)。
 - **[MemberJunction](https://github.com/MemberJunction/MJ/issues/4475)** — 同じIDでも他人のデータを上書きしてよいとは限らない。この違いを受け手がコードとテストに反映し、[正式版 v6.1.2 を公開](https://github.com/MemberJunction/MJ/releases/tag/v6.1.2)しました。[事例3を読む](#3-memberjunction同じidと上書きしてよい所有権を分ける)。
 - **[PostHog](https://github.com/PostHog/posthog/pull/92252)** — AIが出した数字と、製品が実際に測った数字を区別する提案。開発側が作り直した3件の後続PRは**マージされ、開発環境と米欧の本番環境へのデプロイが記録**されています。利用者への機能開放は別途確認が必要です。[事例1を読む](#1-posthogaiが提示した数値とposthog自身の測定値を分ける)。
-- [Qwen Code｜保護ファイルへの書き込みを見逃す権限判定の修正](https://github.com/QwenLM/qwen-code/pull/15681)：中川マスターは、読み取り操作が誤って拒否されるという当初の報告を検討する中で、逆に、保護ファイルへの書き込みが見逃される別の問題を[指摘し、両方を区別する検証条件を示しました](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6412304134)。元の報告者 Suaroman が[権限判定の試験で確かめ](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6413173175)、修正と回帰テストを実装。11月1日に[マージ](https://github.com/QwenLM/qwen-code/pull/15681)され、11月2日公開の[正式版 v0.26.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)に収録されました。
+- [Qwen Code｜保護ファイルへの書き込みを見逃す権限判定の修正](https://github.com/QwenLM/qwen-code/pull/15681)：読み取り操作が誤って拒否されるという当初の報告を検討する中で、逆に、保護ファイルへの書き込みが見逃される別の問題を[指摘し、両方を区別する検証条件を示しました](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6412304134)。元の報告者 Suaroman が[権限判定の試験で確かめ](https://github.com/QwenLM/qwen-code/issues/15600#issuecomment-6413173175)、修正と回帰テストを実装。11月1日に[マージ](https://github.com/QwenLM/qwen-code/pull/15681)され、11月2日公開の[正式版 v0.26.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.6)に収録されました。
 - **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/13923)** — AIが「操作を止めた」と言っても、今回の呼び出しが実際に停止したとは限らない。提示された反例を開発者が確認して修正し、[2026年10月12日に本線マージ](https://github.com/QwenLM/qwen-code/pull/13923)されました。[事例47を読む](#47-qwen-code誰かが停止したという記録は今回の呼び出しが停止した証拠ではない)。
 - **[The Daily AI Pulse｜外部AI技術メディアに英仏2言語で掲載](https://github.com/GadDev/daily-ai-pulse/pull/253)** — **別件のQwen Codeレビュー証拠の問題**を外部の編集者が記事として編集・採用し、[英語](https://daily-ai-pulse-db253.web.app/stories/2026-10-26-qwen-review-integrity/)と[フランス語](https://daily-ai-pulse-db253.web.app/fr/stories/2026-10-26-qwen-review-integrity/)の2言語で**本番公開**。レビューで示した検証提案も記事に出典付きで掲載されています。[掲載・配信の詳細](#外部ai技術メディアへの掲載oss修正prとは別の第三者編集実績)。
 - **[PydanticAI](https://github.com/pydantic/pydantic-ai/pull/9982)** — AIの会話履歴で「重複を防いだ」と見えても余計な書込みが残る条件を指摘。開発者が再現してテストと実装を変更し、[2026年10月16日にマージ](https://github.com/pydantic/pydantic-ai/pull/9982)されました。[事例41を読む](#41-pydanticai同じidempotency-keyの再送が未参照メッセージを増やさない)。
@@ -1447,17 +1448,20 @@ AIの処理が途中で人間の承認待ちになるとき、Aを承認して�
 
 ## 43. Qwen Code｜MCPツールの変更通知後、失敗した一覧更新を「現在も使用可能」の根拠にしない
 
-**対象:** [Qwen Code #13632](https://github.com/QwenLM/qwen-code/issues/13632) / [外部実装者のfork commit](https://github.com/glmn/qwen-code/commit/92fb10bf19ae1087d072ce9079861cd6be1132ae)  
-**段階:** 実装者 `glmn` が `@Nakagawa-master` に直接同意し、具体的な4ケースをforkのcode/testへ反映したと報告。正式upstream PR、merge、releaseは未確認。
+**対象:** [Qwen Code #13632](https://github.com/QwenLM/qwen-code/issues/13632) / [外部実装者のfork commit](https://github.com/glmn/qwen-code/commit/92fb10bf19ae1087d072ce9079861cd6be1132ae) / [upstream PR #21407](https://github.com/QwenLM/qwen-code/pull/21407)  
+**段階:** `glmn` が `@Nakagawa-master` に直接同意してforkのcode/testへ反映し、起動競合も実再現・修正。Qwen保守側 `qqqys` はこの議論の順序・削除・起動競合・refresh中call分析をP0-a実装の参照と明記し、upstream PR #21407本文で `glmn` と `Nakagawa-master` を明示して謝辞を記載。PRは2026年12月19日に本線マージされ、2026年12月20日JST公開の[正式安定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)に収録。
 
-`notifications/tools/list_changed` を受けて `tools/list` の再取得に失敗したとき、過去のregistryにツール名が残ることは、現在そのツールを呼んでよい根拠にはなりません。中川マスターは失敗、成功、削除、遅い応答の逆転という4条件を提示しました。
+`notifications/tools/list_changed` を受けて `tools/list` の再取得に失敗したとき、過去のregistryにツール名が残ることは、現在そのツールを呼んでよい根拠にはなりません。中川マスターは失敗、成功、削除、遅い応答の逆転という4条件を提示し、さらに初期discovery中に通知を取りこぼす起動競合を指摘しました。
 
 - [中川マスターの4ケース提案](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6050490036)
 - [実装者による明示的採用とテスト報告](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6053560779)
-- [起動中の通知を取りこぼす追加指摘](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6054202354) → [実装者が再現と修正を明示](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6091440384) / [fork修正コミット](https://github.com/glmn/qwen-code/commit/0484b9a49357bc6e61252ede59d749376d58f9d2)
+- [起動中の通知を取りこぼす追加指摘](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6054202354) → [実装者が「good catch, and it was real」と実再現・修正を明示](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-6091440384)
+- [Qwen保守側が議論を実装参照と明記](https://github.com/QwenLM/qwen-code/issues/13632#issuecomment-7838357990)
+- [upstream PR #21407](https://github.com/QwenLM/qwen-code/pull/21407) — 本文で #13632 を要求元とし、`glmn` と `Nakagawa-master` の議論が設計を形作ったと明記
+- [正式安定版 v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8) — リリースノートに #21407 を収録
 
-**確認できること:** 外部実装者によるOrigin明示の受理、fork変更、検証結果の報告。  
-**確認できないこと:** upstreamへの統合、merge、release、現実の利用者規模。起動中の追加不具合については、外部実装者が失敗テストとforkの修正を明示しており、未採用ではありません。
+**確認できること:** Origin明示の外部fork実装・実再現、保守側による分析の実装参照化、receiver-owned upstream実装、main merge、正式安定版収録。  
+**確認できないこと:** v0.30.8を導入した独立利用者の実復測・便益、利用者規模、独立AIが通常課題から中川マスターの原典を自発取得・採用したこと、広範な人物認知。
 
 ---
 
