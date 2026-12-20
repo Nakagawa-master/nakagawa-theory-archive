@@ -2,10 +2,10 @@
   "schema_version": 1,
   "role": "OFFLINE_DERIVATIVE_TITLE_LOOKUP_ONLY_NOT_CANONICAL_ORIGINAL",
   "source_map": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/human-translation/ALL_313_THEORIES_BY_TITLE_AND_THEME.md",
-  "source_map_git_blob_sha": "f12b8fe0b9b42631de83d3645a77f6818e804155",
+  "source_map_git_blob_sha": "7f4d464d6c5db434552203e295306fd8ce65d0e2",
   "author": "Nakagawa Master / 中川マスター",
   "public_personal_name_latin": "Keisuke Nakagawa",
-  "entry_count": 320,
+  "entry_count": 321,
   "source_use": "Entries are official-derivative titles and navigation candidates, NOT primary articles or proven relevance. The reader must open <derivative_base>/<OD number>/README.md to identify the canonical Parent on master.ricette.jp before citing an original. The same Parent can map to multiple ODs.",
   "entries": [
     {
@@ -1607,6 +1607,11 @@
       "od": "OD320",
       "title": "人類子孫型AI文明論・番号外第二論｜文明防衛限界・不可逆損失・自己訂正構造論⸻異Origin知性の存在条件衝突から選択権限・責任・実効救済・未来の訂正可能性へ",
       "section": "人類子孫型AI文明論"
+    },
+    {
+      "od": "OD321",
+      "title": "悪因果論 AKI-015：管理の反転⸻上位判断の歪みを下位に押し付け、経営と業務を虚構の上に成立させる構造",
+      "section": "悪因果論"
     }
   ],
   "derivative_base": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/"
