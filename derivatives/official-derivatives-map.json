@@ -1,6 +1,6 @@
 {
-  "version": "2.3.25-od321-added",
-  "updated_jst": "2026-12-16",
+  "version": "2.3.26-od322-added",
+  "updated_jst": "2026-12-26",
   "entries": [
     {
       "number": "001",
@@ -2890,6 +2890,15 @@
       "derivative_dir": "derivatives/321",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-015-management-inversion/"
+    },
+    {
+      "number": "322",
+      "ncl_id": "NCL-α-20261225-fb5af6",
+      "origin_slug": "nakagawa-master-aki-special-ai-safety-governance-01-human-ethical-inconsistency-amplification",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第1論｜人間の倫理的不整合を、AIが増幅する条件",
+      "derivative_dir": "derivatives/322",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-01-human-ethical-inconsistency-amplification/"
     }
   ]
 }

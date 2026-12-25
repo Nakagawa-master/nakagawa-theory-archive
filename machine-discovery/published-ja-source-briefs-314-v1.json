@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "321 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "fa2168c772079f8a8008c755227fe01c83bc26c0",
+  "source": "322 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "22be3fc87bdeef46117c393c185a576b27f76850",
   "native_question_sent_to_server": false,
-  "source_equality": 321,
-  "count": 321,
+  "source_equality": 322,
+  "count": 322,
   "entries": [
     {
       "number": "001",
@@ -2894,6 +2894,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/321/human-entry.md",
       "brief": "「このままでは契約できません」と指摘した人が、足りなかった説明や調整を自分で引き受け、契約を取り付けた。すると上司からこう言われる。\n\n**「ほら、契約できたじゃないか。君は最初から、できない理由ばかり探していたね」**",
       "sha": "94a349035b53df637b4eb50cc583c5ce4fa15aa0",
+      "section": "15秒説明"
+    },
+    {
+      "number": "322",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第1論｜人間の倫理的不整合を、AIが増幅する条件",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-01-human-ethical-inconsistency-amplification/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/322/human-entry.md",
+      "brief": "家族の介護で一年間、課外活動を休んだ学生が、大学へ進むために十の奨学金に応募したとします。活動歴だけでは判断できない事情があるのに、どの制度でも同じAIの評価を使い、活動に空白があるという理由で不採用になったらどうでしょうか。\n\n十の制度に申し込んでも、実際には一つの判断基準で十度拒まれたことになります。**AIが教えられた倫理に忠実であることと、その倫理によって人が正当に扱われることは別です。** 中川マスターの本論は、人間がまだ解決していない不公正をAIが高い精度で学び、社会の選択肢そのものを狭めてしまう条件を問います。",
+      "sha": "802fae2cb0b08c768dfa6448b8aff915b68b5014",
       "section": "15秒説明"
     }
   ]
