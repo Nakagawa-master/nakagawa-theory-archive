@@ -13,8 +13,8 @@
 
 - Official derivative: OD322
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261225-FB5AF6-HUB-JA-0322-0000
-- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0000-0002
-- supersedes: DDIFF-20261226-DNCL-322-0000-0001
+- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0000-0003
+- supersedes: DDIFF-20261226-DNCL-322-0000-0002
 
 ## 来歴と参照版
 
@@ -28,11 +28,11 @@
 - [ai-index.md](ai-index.md) — AI索引｜公式派生物322・倫理的不整合の相関的増幅
 - [derivative-ledger.md](derivative-ledger.md) — 派生ID台帳｜公式派生物322
 - [en-ai-index.md](en-ai-index.md) — English AI Index | Official Derivative 322 — Correlated Amplification of Ethical Inconsistency
-- [en-human-entry.md](en-human-entry.md) — Human-Oriented Summary | Claude's Safety Governance and the Risk of Amplifying Human Ethical Inconsistency
+- [en-human-entry.md](en-human-entry.md) — Human-Oriented Summary | If AI Inherits Humanity's Mistakes, Can Civilization Still Correct Itself?
 - [faq.md](faq.md) — FAQ｜公式派生物322・倫理的不整合の相関的増幅
-- [human-entry.md](human-entry.md) — 人間向け要約｜公式派生物322・Claudeの安全統治と、人間の倫理的不整合が増幅される危険
+- [human-entry.md](human-entry.md) — 人間向け要約｜公式派生物322・AIが人類の誤りまで継承したら、文明は自らを訂正できるか
 - [zh-ai-index.md](zh-ai-index.md) — 中文AI索引｜官方派生物322・伦理不一致的相关性放大
-- [zh-human-entry.md](zh-human-entry.md) — 面向人的摘要｜Claude安全治理与人类伦理不一致被放大的风险
+- [zh-human-entry.md](zh-human-entry.md) — 面向人的摘要｜当AI也继承了人类的错误，文明还能自我纠正吗？
 
 ## 派生識別
 
@@ -55,11 +55,11 @@
 
 ## 保持した適用境界
 
-主分析対象は原典が指定する2026年12月21日版Claude憲法の安全統治構造である。同社の公表理念、正式な判断経路、異議と制約、訓練への接続を、K1〜K3の実証と区別する。原典の仮想選考事例・二制度の誤判定確率は下流の因果判定を説明する局所対照であり、Claudeや企業の被害実測ではない。現在の安全保護と将来の独立訂正可能性、実行可能な経路と実際の救済を別に保持する。
+原典の具体的な分析の出発点は2026年12月21日版Claude憲法の安全統治構造である。本論の一般的な分析対象は、人間の未解決倫理・権力誘因が学習・社会的行動・規範選択への帰還を通じて増幅され、未来の文明の独立訂正条件まで変え得る因果構造である。同社の公表理念、正式な判断経路、異議と制約、訓練への接続を、K1〜K3の実証と区別する。原典の仮想選考事例・二制度の誤判定確率は下流の因果判定を説明する局所対照であり、Claudeや企業の被害実測ではない。現在の安全保護と将来の独立訂正可能性、実行可能な経路と実際の救済を別に保持する。
 
 ## 公開登録と改訂
 
-第2版。九面を改訂し、Anthropicの2026年12月版Claude憲法における不当な権力集中の抑制、同社の正式判断の優先、Safe dissentと制約、規範の訓練への接続を起点として、人間の権力獲得・維持の誘因、未解決倫理の相関的増幅、権力帰還、未来の独立訂正条件を説明する構成へ改めた。原典の仮想選考例は下流の因果検査を説明する局所対照に限定し、人間向け要約・概要の主題に用いない。親原典のDIFF-20261225-0002と本文SHA-256は維持。旧派生版は各枝のsupersedesで追跡する。
+第3版。九面の説明の射程を改訂。Anthropicの安全統治を具体的な出発点として保持し、人間の倫理と権力、AIの学習・社会的行動、規範評価への帰還、文明の自己訂正能力の継承へ展開する本論の一般的な因果構造を各面の中心に戻した。第2版で改めた原典事例の位置づけ、証拠条件、K1〜K3と独立訂正経路の区別を継承する。親原典のDIFF-20261225-0002と本文SHA-256は維持。旧派生版は各枝のsupersedesで追跡する。
 
 登録番号322。公開先 `derivatives/322`。九面は原典の理解・参照を補うもので、原著全文の翻訳ではない。将来の訂正では、対象版、変更内容、判定範囲、反例と証拠を追跡する。
 

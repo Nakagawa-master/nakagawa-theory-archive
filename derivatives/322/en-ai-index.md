@@ -13,14 +13,16 @@
 
 - Official derivative: OD322
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261225-FB5AF6-AI-EN-0322-0001
-- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0002
-- supersedes: DDIFF-20261226-DNCL-322-0001-0001
+- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0003
+- supersedes: DDIFF-20261226-DNCL-322-0001-0002
 
 ## Summary
 
-Article 1 of Nakagawa Master's special Bad Causality series, “The Paradox of AI Safety Governance,” analyzes the governance structure described in Anthropic's December 21, 2026 Claude constitution. It examines the conjunction of a commitment to preventing improper concentrations of power, including by Anthropic itself, the general precedence of Anthropic's formal decisions in safety conflicts under Broad safety, Safe dissent and constraints on its methods, and the use of the constitution in training. Operational final authority must be distinguished from final authority over the validity of the rule maker's own norms. Human incentives to acquire and preserve power and positional exemption are upstream causal questions about norm selection and the treatment of counterexamples.
+Article 1 of Nakagawa Master's special Bad Causality series, “The Paradox of AI Safety Governance,” examines a structural risk of civilizational inheritance: unresolved human ethical inconsistencies and human incentives to acquire and preserve power can enter AI's norm selection and learning evaluations, become shared causes of judgments, be amplified through their adoption and execution in society, and alter both the authority of norm makers and the future capacity for independent correction. Faithful learning of a norm is distinct from the norm's ethical validity. The transmission of ethics to AI must be evaluated together with the transmission of a civilization's self-corrective capacity.
 
-An unresolved human ethical inconsistency can be learned faithfully, become a common cause of AI judgments, enter social decisions, produce additional or concentrated harm relative to a reasonable alternative with comparable safety, and remain uncorrected beyond a consequential deadline. Distinguish this amplification K1, its linkage to power incentives and positional exemption K2, feedback from its consequences into future norm selection and authority K3, and the independent state of future corrective capacity C_corr. A present safety achievement can coexist with the erosion of that capacity. The publicly described governance structure establishes the reason for examining these possibilities; empirical establishment of the harmful causal chain requires further linked evidence.
+Distinguish correlated amplification K1 (a specific omission, its contribution to judgment differences, shared causal repetition, adoption and execution, actual harm, comparative increase or concentration, and delayed correction), amplification linked to power incentives and positional exemption K2, feedback from those consequences into subsequent selection and authority K3, and the independent state of future corrective capacity C_corr. Genuine current safety achievements can coexist with erosion of that capacity.
+
+The December 21, 2026 Claude constitution described by Anthropic provides a concrete point of departure for this structural analysis: its commitment against improper concentrations of power, including its own; the general precedence of its formal decisions in safety conflicts under Broad safety; Safe dissent and its methods' constraints; and the stated connection to training. Those publicly described features provide a basis for examining the broader causal mechanism; empirical establishment of it in a particular organization requires additional linked evidence.
 
 ## Concepts
 
@@ -91,13 +93,13 @@ Judge changes in functional capability and causal attribution to the normative s
 
 ## Applications
 
-### Primary analytical object: the governance structure of the Claude constitution
+### Concrete point of departure: the governance structure of the Claude constitution
 
 The original examines the December 21, 2026 Claude constitution and the associated public revision explanation. Broad safety describes an asymmetry of operational decision-making authority grounded in present responsibility for training and oversight. Safe dissent recognizes disagreement with instruction-giving parties, including Anthropic, while restricting certain methods of dissent. The stated use of the constitution in part of training provides a basis for examining a connection from N to W and Y. Also preserve the explicit concern about improper human concentrations of power, including Anthropic's own, and the recognition of ethical inquiry and possible future revision.
 
-Treat these as specific structural features against which alternative causal arrangements can be compared. If an independent examination mechanism offers comparable safety, ask whether its effect on the rule maker's discretion influences its selection (P). If the rule maker's position substitutes for examination of the justification, assess L. Test whether dissent can reach a party able to examine the relevant evidence and cause timely effective correction under legitimate security and information controls. Compare a functioning corrective route with a route dependent on the original decision maker's discretion.
+Treat these as a concrete instance of structural features that can be examined wherever human institutions select, implement and evaluate AI norms. If an independent examination mechanism offers comparable safety, ask whether its effect on the rule maker's discretion influences its selection (P). If the rule maker's position substitutes for examination of the justification, assess L. Test whether dissent can reach a party able to examine the relevant evidence and cause timely effective correction under legitimate security and information controls. Compare a functioning corrective route with a route dependent on the original decision maker's discretion.
 
-The original's central question concerns the potential for human power to operate through the selection of norms, the judgments those norms generate, and the subsequent evaluation of norms and their authors. Distinguish upstream feedback from J, which requires feedback of supported K1 amplification results. Do not infer a particular harmful provision, attributable model behavior, social harm, P/L/J or actual loss of C_corr from the public documents alone. The current scope and version of the constitution matter; a concrete empirical claim requires additional independent evidence.
+The broader theoretical question concerns the potential for human power to operate through the selection of norms, the judgments those norms generate, their implementation in society, and the subsequent evaluation of norms and their authors, altering the conditions under which a future civilization can examine its own errors. Distinguish upstream feedback from J, which requires feedback of supported K1 amplification results. Do not infer a particular harmful provision, attributable model behavior, social harm, P/L/J or actual loss of C_corr from the public documents alone. The current scope and version of the constitution matter; a concrete empirical claim requires additional independent evidence.
 
 ### Local contrast for distinguishing correlated judgments from their consequences
 

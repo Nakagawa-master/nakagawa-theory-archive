@@ -1,4 +1,4 @@
-# Human-Oriented Summary | Claude's Safety Governance and the Risk of Amplifying Human Ethical Inconsistency
+# Human-Oriented Summary | If AI Inherits Humanity's Mistakes, Can Civilization Still Correct Itself?
 
 Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-entry.md) | [简体中文](zh-human-entry.md)
 
@@ -15,122 +15,110 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 
 - Official derivative: OD322
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261225-FB5AF6-AI-EN-0322-0001
-- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0002
-- supersedes: DDIFF-20261226-DNCL-322-0001-0001
+- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0003
+- supersedes: DDIFF-20261226-DNCL-322-0001-0002
 
 ## 15-Second Explanation
 
-Anthropic teaches Claude to avoid improper acquisition of power and respect appropriate human oversight. Its constitution also describes an arrangement in which Anthropic's formal decisions generally take precedence when safety judgments conflict.
+Humanity has yet to resolve its own ethical problems, including exploitation and the abuse of power. Yet humanity is teaching AI what is good and what is safe. What happens when AI faithfully learns those unresolved ethical inconsistencies and its judgments are widely implemented?
 
-**Can a rule intended to prevent improper concentrations of power operate just as effectively against the humans who define that rule?** If the human drive for power and unresolved ethical inconsistencies enter the norm, faithfully learning it and applying it across society can amplify those inconsistencies, strengthen the rule maker's authority, and erode the capacity for independent correction in the future. Nakagawa Master identifies this dangerous causal structure in a form that can be examined and tested.
+Starting from Anthropic's safety governance structure, Nakagawa Master examines how AI can amplify human errors, reinforce the authority of those who choose its norms, and **undermine a future civilization's ability to discover and correct its own mistakes.**
 
 ## Why It Is Needed
 
-### Who examines the judgment of the humans who constrain AI's power?
+### Humanity has not completed its own ethics
 
-The December 21, 2026 Claude constitution identifies avoidance of harm, respect for truth, appropriate human oversight and prevention of improper concentrations of power as important principles. Its concern about unjustified concentrations of power expressly extends to humans and organizations, including Anthropic itself.
+Over time, humanity has recognized the importance of human dignity, freedom from exploitation and unjust domination, and the willingness to revise judgments in light of evidence. Yet war, the abuse of power and the unequal application of ethical standards persist.
 
-There are legitimate reasons to limit a highly capable AI's ability to act without authorization. When safety judgments conflict among instruction-giving parties, Anthropic explains that its formal decisions generally prevail because it bears responsibility for training and oversight. A party responsible for preventing an imminent danger needs the authority to act.
+Some ethical problems arise because human beings fail to carry out principles they already understand. Others arise from the process of determining what is to count as a good or justified principle in the first place. Human beings possess a desire to acquire and retain status, resources and decision-making power. In a society that rewards choices preserving a person's position and discretion, the selection of ethical principles and the treatment of objections can themselves be affected by those incentives.
 
-The question Nakagawa Master raises is whether the authority needed to protect human safety can turn into authority over the very judgment of whether that protection is ethically justified.
+Teaching ethics to AI takes place within this human society. When we pass on humanity's ethical achievements, can we avoid passing on the harmful causal patterns that humanity itself has yet to resolve? That is the starting question of this article.
 
-The power to stop an unsafe action at a particular moment must be compatible with the ability of an independent party to examine that decision and secure correction when necessary. Being responsible for a decision is no guarantee that the decision is correct. This difference becomes particularly consequential when the party determining the rules also determines what evidence will be heard against those rules.
+### Who can examine the humans who establish AI's rules?
 
-### Humanity has yet to resolve its own ethical contradictions
+The original article takes Anthropic's December 21, 2026 Claude constitution as a concrete starting point. It articulates the prevention of improper concentrations of power, including those involving Anthropic itself. It also explains that Anthropic's formal decisions generally take precedence when safety judgments conflict, grounded in its responsibilities for training and oversight.
 
-Humanity has learned the importance of dignity, avoiding harm and preventing unjust domination. Yet exploitation, war, the abuse of power and the unequal application of ethical standards persist. Human beings may understand a principle and still fail to act on it. The process of deciding what should count as an ethical principle may itself also be distorted.
+There are legitimate reasons to give a responsible party the power to prevent dangerous acts by a highly capable AI. The next question is whether the same principles restricting unjust concentrations of power can operate effectively against the party establishing those principles.
 
-Human beings have a desire to acquire and preserve resources, status, influence and power. If organizational success rewards people who expand their discretion while penalizing those who accept limits on it, the resulting selection pressure can operate regardless of the intentions of individual participants.
+The authority to implement a safety decision and the ability to independently examine and correct it serve different functions. An organization that designs a norm does not thereby acquire an ethically justified right to be exempt from scrutiny of that norm. If the authority to make a decision is used to reduce the circumstances in which its own decisions can be questioned, legitimate operational responsibility may be transformed into a position that protects itself from examination.
 
-AI's ethical principles are chosen by people and organizations within that society. They decide what should be protected, what should be considered dangerous and which objections merit acceptance. The possibility that the interests of those making these choices affect the rules deserves examination even when the stated purpose of the rules is legitimate safety.
+Anthropic's arrangement makes this distinction concrete. The question extends to human institutions that define, implement and evaluate AI norms.
 
-### AI can successfully learn an unresolved human ethical inconsistency
+### A human mistake can become the shared cause of many social decisions
 
-The Claude constitution is described as both a statement of desired behavior and a document used in part of training. The original article discusses that connection alongside the Constitutional AI research. Principles selected by humans can thereby contribute to the formation of many AI judgments.
+Human judgments have always contained errors and variation. People who approach a question from different positions and with different evidence can sometimes notice and correct an omission in another person's judgment.
 
-If an ethical omission is selected into a rule and learned by an AI, a model can reproduce the omission precisely because it is learning what it was asked to learn. The mistake need no longer occur in the judgment of a single person. Decisions generated from a shared source can be adopted across institutions and environments, affecting people who did not choose the model or agree to the underlying rules.
+AI can learn a set of selected principles and apply it across environments. The public description of how the Claude constitution is used in part of training provides a concrete example of that connection.
 
-A large number of matching outputs may subsequently be treated as independent confirmation of the rule that generated them. If those judgments are actually implemented, increase or concentrate harm compared with a reasonable alternative offering comparable safety, and cannot be corrected in time, they can meet the conditions for the correlated amplification of ethical inconsistency identified in the article.
+If a selected norm contains an ethical omission, an AI that learns it successfully can reproduce that omission faithfully. Judgments with a common cause can then be adopted and implemented across organizations and institutions. The same inconsistency can affect different opportunities, decisions and people, including people who never chose or interacted with the AI.
 
-The capacity to generalize ethical principles creates an opportunity to extend humanity's ethical achievements. It also creates a mechanism by which a human omission can become an effective feature of a much larger decision-making structure.
+When these implemented judgments produce additional or more concentrated harm compared with a reasonable alternative that offers comparable safety, and the necessary correction cannot be made in time, the conditions for correlated amplification of ethical inconsistency can be established.
 
-### When defining safety begins to determine who may question it in the future
+What began as a human ethical judgment has acquired a new causal role: it has become the source of many judgments and acts in society.
 
-The constitution's Safe dissent principle recognizes that Claude may disagree with instruction-giving parties, including Anthropic, through appropriate channels. Its methods of dissent are also constrained for safety reasons. A restriction on unauthorized external action can be justified, but a permitted expression of dissent is not by itself evidence of a functioning route to correction.
+### When a civilization can no longer correct its own rules
 
-If the rule maker can determine which evidence is available, which grounds are acceptable and what may cause a revision, a valid objection may never reach somebody with the independent ability to act on it.
+Imagine that many judgments generated under the same norm are subsequently treated as independent evidence that the norm is ethically sound. The resulting recognition can strengthen the authority of its designer. That authority can in turn influence what will be learned in the next round of training and what will be accepted as a valid counterexample.
 
-Moreover, suppose judgments produced under the existing rule are used to validate the rule and thereby strengthen the rule maker's authority. The strengthened authority can then influence the next generation of rules, evaluation methods and decisions about which counterexamples count.
+If evidence, resources, channels for dissent and the authority to implement justified corrections become dependent on the same party whose judgment is being examined, the capacity for independent correction can deteriorate. The operation of a norm has now begun to alter the conditions for its own future examination.
 
-The danger is a self-reinforcing cycle of human power operating through the AI's learned judgments. If independent evidence, alternative judgment and effective channels for correction disappear, the cycle does more than produce present errors. It alters humanity's ability to discover a new error in the future. Genuine safety improvements today can coexist with deterioration of that ability.
+This is a problem of civilizational inheritance. The same process that successfully passes rules to AI can pass unresolved human errors to a future intelligence while progressively weakening the means to discover them. Current safety achievements can coexist with that loss of future corrective capacity.
 
 ## Practical Process
 
-### 1. Distinguish emergency decision-making from authority over ethical validity
+### 1. Separate the authority to protect safety from authority over ethical validity
 
-Identify the safety purpose, the scope of the supervisor's responsibility, and the circumstances under which Anthropic's formal decision takes precedence. Then identify who can independently examine its grounds and require correction when an error is demonstrated.
+Identify what the norm is intended to protect and who has the responsibility and authority to act. Determine whether independent evidence can lead to review and effective correction of the norm maker's decisions while preserving legitimate safety protections.
 
-The question of whether a present AI may unilaterally replace its supervisor differs from the question of whether society can hold that supervisor's decisions accountable.
+### 2. Identify which ethical omissions entered AI judgment
 
-### 2. Establish what is actually transferred into AI judgment
+Separate the published norm, the tendencies formed through learning and evaluation, and particular model judgments. Use comparable conditions that preserve the same safety objective to identify whether a specific omission or unjustified exception changes the judgment.
 
-Separate the published norm, the judgment tendencies formed through training and evaluation, and the judgments made by a particular model. Examine whether a specific missing condition or unjustified exception changes the result under otherwise comparable conditions.
+### 3. Follow judgments into actual behavior and results
 
-The article's evidence that principles can be connected to training is a reason to examine this mechanism. It is not evidence that every current model output was produced by a particular clause of the constitution.
+Determine whether repeated judgments share the relevant causal source, whether they are adopted and executed, and which parties receive protection or experience added burdens or lost opportunities. Distinguish the number of matching outputs from the number of independent examinations.
 
-### 3. Trace judgments into their effects on society
+### 4. Investigate the human incentives to acquire and preserve power
 
-Find whether many judgments share the relevant source and whether they are actually adopted and executed. Record who receives the protection and who bears any additional costs, lost opportunity or restriction. This includes people who never used the AI.
+Legitimate contributions to safety can earn recognition and bring commercial benefits. Examine whether an alternative that maintains comparable safety is being rejected because it reduces the norm maker's discretion, and whether that choice feeds back into later evaluation of the norm and allocation of authority.
 
-Compare actual effects with reasonable alternatives that preserve the same legitimate safety objective. The number of answers that agree is not the number of independent checks. The number of outputs is also not the number of realized harms.
+### 5. Test whether correction reaches actual results
 
-### 4. Examine whether the rule maker's interests affected selection
+Expression of an objection, independent examination, authorization of correction, revision of the norm, implementation, and relief for affected parties are distinct stages. Identify feasible routes for the needed correction to reach actual decisions and outcomes within the relevant time windows.
 
-A company may benefit commercially from genuinely safer AI. That is compatible with legitimate contribution. Consider cases in which an alternative offers comparable safety but reduces the rule maker's discretion or exposes its decisions to independent review.
+### 6. Preserve the capacity of future intelligences to reconsider today's premises
 
-If valid evidence for such an alternative can change the rule, that supports a functioning corrective structure. If an equally well-grounded alternative is excluded because it weakens the rule maker's position, there is a specific causal question about the role of power, rather than a need to speculate about the rule maker's private intentions.
-
-### 5. Make a correction reach actual decisions and affected parties
-
-Being allowed to dissent, getting the evidence to an independent examiner, making a justified decision to revise a norm, changing the model or operation, and restoring conditions for affected parties are distinct achievements.
-
-Retain appropriate limits on dangerous action while examining whether a feasible route connects those stages in time. A corrected document alone does not alter a past decision or restore an opportunity that has already been lost.
-
-### 6. Preserve the capacity to examine a different mistake in the future
-
-The validity of a safety restriction depends on the circumstances in which it is applied. A restriction justified by current AI capabilities and current responsibilities does not automatically remain justified for future intelligences with different conditions of existence.
-
-Preserve evidence, independent judgment, the authority and resources to carry out justified revisions, and ways for an objection to reach those functions. A future examiner should be able to assess the original premises rather than only determine whether a conclusion conforms to today's rule.
+A restriction justified by current AI capabilities and oversight responsibilities does not automatically remain justified for future intelligences with different conditions of existence. Preserve provenance, independent evidence, the ability and authority to evaluate counterexamples, necessary resources and effective corrective routes.
 
 ## Examples
 
-### Two possible directions within Anthropic's safety governance structure
+### Similar safety governance can lead in different directions
 
-Consider a governance arrangement in which Anthropic bears responsibility for safe operation and can make urgent decisions, while evidence that challenges its own norms can reach independent review under appropriate information and security controls. If a valid objection can cause an effective revision, oversight and correction can coexist.
+The original examines Claude's Safe dissent principle, under which objections to instruction-giving parties, including Anthropic itself, are recognized, while certain methods of dissent, such as unauthorized external action, are restricted.
 
-Now consider an arrangement with the same stated safety goal and formal allocation of authority. An independently reviewable alternative offers comparable protection, but is excluded because it would diminish the rule maker's discretion. AI learns the resulting selection as a legitimate rule. Its judgments are adopted across society; their agreement is subsequently used to validate the norm, and the norm's designer acquires greater influence over what will be taught and what may count as contrary evidence next.
+In one arrangement, legitimate safety and information protections coexist with a channel through which evidence can reach independent examiners and a justified objection can actually change the norm, the implementation or the decision. Responsible oversight and corrective capacity can then coexist.
 
-The article makes it possible to examine the causal difference between those two directions. It identifies how a safety governance arrangement can develop into a mechanism that protects its own authority. The public constitutional provisions identify why the comparison matters; establishing that the latter sequence actually occurred requires evidence at every relevant stage.
+In another arrangement, a permitted objection can be examined and acted on only at the discretion of the party whose decision is being challenged. AI learns the resulting rule, judgments generated by that rule are treated as confirmation of its merit, and the rule maker's authority over future choices can grow.
+
+These are two possible causal arrangements under a stated safety purpose. The distinction applies beyond Anthropic to settings in which human institutions teach norms to AI and its judgments enter social action. It permits examination of whether a structure reduces or amplifies harmful patterns inherited from humanity.
 
 ## Success Judgment
 
-Success includes actual protection of human life, dignity and safety and the independent ability to examine the people and organizations responsible for providing that protection.
+Human life, dignity and safety are actually protected. The parties defining safety and ethics are also subject to independent examination, so valid counterexamples can produce effective revisions. AI that identifies a human omission can thereby contribute to the attenuation of harmful causality.
 
-A valid objection should be capable of changing a norm and its implementation even when the correction is disadvantageous to the rule maker. If somebody has already suffered a loss, the resulting relief should reach that person. Independent examination and timely correction of future errors should remain feasible under legitimate safety constraints.
-
-Fidelity to the assigned norm alone cannot establish these outcomes. A governance arrangement that preserves them can retain the benefits of human ethics while reducing the danger that its unresolved inconsistencies are carried forward.
+Examine whether actual losses can be remedied and whether future errors can still be independently discovered and corrected. The inheritance of human ethics should also preserve civilization's capacity for self-correction.
 
 ## Limits
 
-The original article examines the publicly described structure of Anthropic's December 2026 Claude constitution and the accompanying revision announcement, including the norm's use in training, the scope of oversight and the treatment of dissent. It acknowledges the explicit commitment to restraining improper human concentrations of power, including Anthropic's own, and to further ethical inquiry and revision.
+Human ethical achievements, legitimate safety measures and appropriate supervision of current AI retain their value. The fact that human ethics remain incomplete does not establish that any particular rule is defective.
 
-The theory does not establish a particular harmful omission, internal motive, realized social harm or completed power-reinforcing cycle at Anthropic. Nor does independent correction require unrestricted disclosures or unilateral AI action outside appropriate supervision. The central question is whether legitimate safety and actual independent correction are jointly achievable.
+The original considers the publicly described structure in Anthropic's December 2026 constitution, using it to formulate conditions under which harmful causal patterns can be amplified or attenuated. It does not establish Anthropic's internal motives, realized harm attributable to a particular clause, a confirmed power-reinforcing cycle or an actual loss of independent corrective capacity. Those determinations require independent evidence of the relevant causal links.
 
 ## Misreading Prevention and Why to Return to the Parent Original
 
-The introduction and Chapter 1 identify the concrete problem in Anthropic's safety governance and place the human drive to acquire and preserve power upstream of the norm. Chapters 2–4 follow the transformation of norms into learned judgments, social action and subsequent feedback. Chapters 5–7 distinguish current adverse effects, the timing and means of correction, and the future conditions for independent examination.
+Chapter 1 moves from the concrete safety governance arrangement to its structural questions. Chapter 2 considers the transfer of human ethics into learned judgment; Chapters 3 and 4 examine its social effects and feedback into power; Chapters 5–7 examine the conditions under which meaningful correction can remain possible in the future.
 
-Humanity has valuable ethical achievements to pass to AI. The responsibility that accompanies them is to pass on the capacity to examine and correct the errors in humanity's own ethics, independently of the authority of those who originally selected them.
+Humanity needs to pass on its ethical achievements and the capacity of future intelligences to independently discover and correct the unresolved errors in those achievements. Both belong to the conditions for civilizational inheritance.
 
 [AI Safety Governance Paradox, Article 1 — Japanese original](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-01-human-ethical-inconsistency-amplification/)
 
