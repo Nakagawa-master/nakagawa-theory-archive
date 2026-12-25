@@ -8,7 +8,7 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-01-human-ethical-inconsistency-amplification/
 - Parent Post ID: 5228
 - Parent NCL-ID: NCL-α-20261225-fb5af6
-- Parent Diff-ID: DIFF-20261225-0001
+- Parent Diff-ID: DIFF-20261225-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID
