@@ -13,8 +13,8 @@
 
 - Official derivative: OD322
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261225-FB5AF6-HUB-JA-0322-0000
-- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0000-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0000-0002
+- supersedes: DDIFF-20261226-DNCL-322-0000-0001
 
 ## 来歴と参照版
 
@@ -28,11 +28,11 @@
 - [ai-index.md](ai-index.md) — AI索引｜公式派生物322・倫理的不整合の相関的増幅
 - [derivative-ledger.md](derivative-ledger.md) — 派生ID台帳｜公式派生物322
 - [en-ai-index.md](en-ai-index.md) — English AI Index | Official Derivative 322 — Correlated Amplification of Ethical Inconsistency
-- [en-human-entry.md](en-human-entry.md) — Human-Oriented Summary | When AI Learns the Rules Well, Who Can Correct the Rules?
+- [en-human-entry.md](en-human-entry.md) — Human-Oriented Summary | Claude's Safety Governance and the Risk of Amplifying Human Ethical Inconsistency
 - [faq.md](faq.md) — FAQ｜公式派生物322・倫理的不整合の相関的増幅
-- [human-entry.md](human-entry.md) — 人間向け要約｜公式派生物322・AIが正しく学ぶほど、人間の誤りが広がるとき
+- [human-entry.md](human-entry.md) — 人間向け要約｜公式派生物322・Claudeの安全統治と、人間の倫理的不整合が増幅される危険
 - [zh-ai-index.md](zh-ai-index.md) — 中文AI索引｜官方派生物322・伦理不一致的相关性放大
-- [zh-human-entry.md](zh-human-entry.md) — 面向人的摘要｜当AI准确学会规则，谁还能纠正规则的错误？
+- [zh-human-entry.md](zh-human-entry.md) — 面向人的摘要｜Claude安全治理与人类伦理不一致被放大的风险
 
 ## 派生識別
 
@@ -55,11 +55,13 @@
 
 ## 保持した適用境界
 
-奨学金選考と二制度の誤判定確率は原典の仮想事例・計算であり、製品・企業の被害実測ではない。Claude憲法は原典が指定する2026年12月版を参照し、規範・訓練に関する公表説明とK1〜K3の実証を区別する。現在の安全保護と将来の独立訂正可能性、実行可能な経路と実際の救済を別に保持する。
+主分析対象は原典が指定する2026年12月21日版Claude憲法の安全統治構造である。同社の公表理念、正式な判断経路、異議と制約、訓練への接続を、K1〜K3の実証と区別する。原典の仮想選考事例・二制度の誤判定確率は下流の因果判定を説明する局所対照であり、Claudeや企業の被害実測ではない。現在の安全保護と将来の独立訂正可能性、実行可能な経路と実際の救済を別に保持する。
 
 ## 公開登録と改訂
 
-初版。登録番号322。公開先 `derivatives/322`。九面は原典の理解・参照を補うもので、原著全文の翻訳ではない。将来の訂正では、対象版、変更内容、判定範囲、反例と証拠を追跡する。
+第2版。九面を改訂し、Anthropicの2026年12月版Claude憲法における不当な権力集中の抑制、同社の正式判断の優先、Safe dissentと制約、規範の訓練への接続を起点として、人間の権力獲得・維持の誘因、未解決倫理の相関的増幅、権力帰還、未来の独立訂正条件を説明する構成へ改めた。原典の仮想選考例は下流の因果検査を説明する局所対照に限定し、人間向け要約・概要の主題に用いない。親原典のDIFF-20261225-0002と本文SHA-256は維持。旧派生版は各枝のsupersedesで追跡する。
+
+登録番号322。公開先 `derivatives/322`。九面は原典の理解・参照を補うもので、原著全文の翻訳ではない。将来の訂正では、対象版、変更内容、判定範囲、反例と証拠を追跡する。
 
 ## 親原典へ戻る理由
 

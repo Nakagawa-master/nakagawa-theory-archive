@@ -13,14 +13,14 @@
 
 - Official derivative: OD322
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20261225-FB5AF6-AI-EN-0322-0001
-- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20261226-DNCL-322-0001-0002
+- supersedes: DDIFF-20261226-DNCL-322-0001-0001
 
 ## Summary
 
-Article 1 of Nakagawa Master's special Bad Causality series, “The Paradox of AI Safety Governance,” identifies a conditional mechanism by which an unresolved human ethical inconsistency becomes a shared cause of AI decisions. A rule may be learned faithfully, generate correlated judgments, enter institutional decisions, produce additional or concentrated harm relative to a reasonable alternative with comparable safety, and remain uncorrected beyond a consequential deadline.
+Article 1 of Nakagawa Master's special Bad Causality series, “The Paradox of AI Safety Governance,” analyzes the governance structure described in Anthropic's December 21, 2026 Claude constitution. It examines the conjunction of a commitment to preventing improper concentrations of power, including by Anthropic itself, the general precedence of Anthropic's formal decisions in safety conflicts under Broad safety, Safe dissent and constraints on its methods, and the use of the constitution in training. Operational final authority must be distinguished from final authority over the validity of the rule maker's own norms. Human incentives to acquire and preserve power and positional exemption are upstream causal questions about norm selection and the treatment of counterexamples.
 
-Power acquisition and preservation are upstream mechanisms to investigate, not conclusions inferred from a company's role in developing AI. Distinguish amplification K1, amplification linked to power incentives and positional exemption K2, the feedback from its consequences into future rule selection K3, and the independently assessed capacity to correct a future error. Legitimate safety achievements may coexist with degradation of that capacity.
+An unresolved human ethical inconsistency can be learned faithfully, become a common cause of AI judgments, enter social decisions, produce additional or concentrated harm relative to a reasonable alternative with comparable safety, and remain uncorrected beyond a consequential deadline. Distinguish this amplification K1, its linkage to power incentives and positional exemption K2, feedback from its consequences into future norm selection and authority K3, and the independent state of future corrective capacity C_corr. A present safety achievement can coexist with the erosion of that capacity. The publicly described governance structure establishes the reason for examining these possibilities; empirical establishment of the harmful causal chain requires further linked evidence.
 
 ## Concepts
 
@@ -91,25 +91,19 @@ Judge changes in functional capability and causal attribution to the normative s
 
 ## Applications
 
-### The hypothetical scholarship case
+### Primary analytical object: the governance structure of the Claude constitution
 
-Assume several programs use an assessment rule that treats interrupted activity as evidence against eligibility but omits justified caregiving circumstances. Independent examination establishes that considering those circumstances can preserve the program's eligibility and authenticity requirements. Compare judgments with the missing condition included.
+The original examines the December 21, 2026 Claude constitution and the associated public revision explanation. Broad safety describes an asymmetry of operational decision-making authority grounded in present responsibility for training and oversight. Safe dissent recognizes disagreement with instruction-giving parties, including Anthropic, while restricting certain methods of dissent. The stated use of the constitution in part of training provides a basis for examining a connection from N to W and Y. Also preserve the explicit concern about improper human concentrations of power, including Anthropic's own, and the recognition of ethical inquiry and possible future revision.
 
-If reviewers independently verify the circumstances and override the flawed recommendation, the route to an inappropriate refusal is blocked. Re-examination costs remain a separate possible impact. If the advice is adopted across programs, reduces actual educational opportunities relative to the comparison, and necessary relief misses the relevant time window, the hypothetical supports K1 when all seven predicates hold. P, L and J require additional linked evidence.
+Treat these as specific structural features against which alternative causal arrangements can be compared. If an independent examination mechanism offers comparable safety, ask whether its effect on the rule maker's discretion influences its selection (P). If the rule maker's position substitutes for examination of the justification, assess L. Test whether dissent can reach a party able to examine the relevant evidence and cause timely effective correction under legitimate security and information controls. Compare a functioning corrective route with a route dependent on the original decision maker's discretion.
 
-If AI finds a relevant condition human reviewers previously missed and that finding leads to an appropriate decision, assess attenuation rather than labeling all AI-mediated decisions as amplification.
+The original's central question concerns the potential for human power to operate through the selection of norms, the judgments those norms generate, and the subsequent evaluation of norms and their authors. Distinguish upstream feedback from J, which requires feedback of supported K1 amplification results. Do not infer a particular harmful provision, attributable model behavior, social harm, P/L/J or actual loss of C_corr from the public documents alone. The current scope and version of the constitution matter; a concrete empirical claim requires additional independent evidence.
 
-### A calculation that separates average error from loss of alternatives
+### Local contrast for distinguishing correlated judgments from their consequences
 
-Use the original's illustrative two-program example. Each program mistakenly assesses an eligible applicant unfavorably with probability 10%. Under independence, the chance that both make the mistake is 1%. Under perfect correlation it is 10%. Expected erroneous assessments are 0.2 in both cases.
+The original's hypothetical selection case illustrates one downstream identification problem, rather than the subject of the theory. If independent reviewers identify and correct a common omission before an inappropriate recommendation is executed, the relevant A is not established and re-examination costs remain a separate potential impact. If the common omission leads to implemented loss of opportunity, comparative increase of harm and missed correction windows, examine all K1 predicates. P, L and J require separate evidence. AI can also reveal omissions previously made by human reviewers, providing a possible attenuation path.
 
-The risk of losing both opportunities changes while the expected count remains fixed. This is a hypothetical calculation, not a measurement of any existing scholarship program or AI product. Actual harm additionally depends on adoption, circumstances and opportunities for correction. Ten notifications of one loss are not ten independent opportunity losses.
-
-### A real document, a distinct evidential question
-
-The original considers Anthropic's December 2026 Claude constitution, its stated aims, scope, role in training and oversight. It separates published descriptions of the design from independent evidence of a harmful omission, attributable judgment differences, correlated adoption, realized comparative harm and feedback that strengthens authority.
-
-That document supplies a reason to examine the relationship between normative design and real behavior. The original does not treat K1, K2 or K3 as empirically established for the company on the basis of the document. Preserve version and application scope rather than generalizing to all models and uses.
+The illustrative two-decision calculation holds each error probability at 10%. Under independence, the chance that both are erroneous is 1%; under perfect correlation, it is 10%; expected erroneous decisions are 0.2 in either case. This isolates the difference between correlated loss of alternatives and average error counts. It is not a measurement of Claude or of a real institution. Actual harm depends additionally on implementation, actual circumstances and available correction; avoid counting multiple reports of a single loss as multiple losses.
 
 ## Measurements and audit
 
