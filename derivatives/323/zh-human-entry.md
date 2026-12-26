@@ -8,7 +8,7 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/
 - Parent Post ID: 5238
 - Parent NCL-ID: NCL-α-20261226-e7620d
-- Parent Diff-ID: DIFF-20261226-0002
+- Parent Diff-ID: DIFF-20261226-0003
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
