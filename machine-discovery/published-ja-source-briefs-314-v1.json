@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "322 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "22be3fc87bdeef46117c393c185a576b27f76850",
+  "source": "323 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "49aeca61aeeb5c5b1048e435274478e8208f39ed",
   "native_question_sent_to_server": false,
-  "source_equality": 322,
-  "count": 322,
+  "source_equality": 323,
+  "count": 323,
   "entries": [
     {
       "number": "001",
@@ -2903,6 +2903,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/322/human-entry.md",
       "brief": "人類は、権力の濫用や搾取など、自らの倫理に残る問題をまだ解決していません。その人類がAIに何が善で何が安全かを教えています。もしAIが人間の倫理に残る不整合まで正確に学び、その判断が社会で広く実行されたら、何が起きるでしょうか。\n\n中川マスターはAnthropicの安全統治を出発点に、人間の誤りがAIによって増幅され、規範を決める側の権力を強め、**未来の文明が自らの誤りを発見し訂正する力まで失い得る構造**を明らかにします。",
       "sha": "7bc0ae65ee75627504619a21ebad242fff52e4f9",
+      "section": "15秒説明"
+    },
+    {
+      "number": "323",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第2論｜安全の例外を決める者を、誰が検証するのか",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/323/human-entry.md",
+      "brief": "人間は社会を守るために安全の規則を作りますが、自らの権力を維持したいという欲求も持っています。もしAIの安全を決める者が、自分に認める例外と、その例外を検証する人々が使えるAIの能力まで決められたら、誰がその判断の誤りを発見できるのでしょうか。\n\n中川マスターはAnthropicの安全政策を起点に、安全を定める権力が自らを検証する力まで制約し、**未来の文明が独立して誤りを発見し訂正できる条件を失い得る構造**を明らかにします。",
+      "sha": "31dc721b4967f602450b7aff471a5b330939f67d",
       "section": "15秒説明"
     }
   ]
