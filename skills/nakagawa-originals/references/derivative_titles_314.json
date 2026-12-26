@@ -2,10 +2,10 @@
   "schema_version": 1,
   "role": "OFFLINE_DERIVATIVE_TITLE_LOOKUP_ONLY_NOT_CANONICAL_ORIGINAL",
   "source_map": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/human-translation/ALL_313_THEORIES_BY_TITLE_AND_THEME.md",
-  "source_map_git_blob_sha": "7f4d464d6c5db434552203e295306fd8ce65d0e2",
+  "source_map_git_blob_sha": "e4ed0f54456e59cf2d876c0d52d5a537fb42742b",
   "author": "Nakagawa Master / 中川マスター",
   "public_personal_name_latin": "Keisuke Nakagawa",
-  "entry_count": 321,
+  "entry_count": 323,
   "source_use": "Entries are official-derivative titles and navigation candidates, NOT primary articles or proven relevance. The reader must open <derivative_base>/<OD number>/README.md to identify the canonical Parent on master.ricette.jp before citing an original. The same Parent can map to multiple ODs.",
   "entries": [
     {
@@ -1611,6 +1611,16 @@
     {
       "od": "OD321",
       "title": "悪因果論 AKI-015：管理の反転⸻上位判断の歪みを下位に押し付け、経営と業務を虚構の上に成立させる構造",
+      "section": "悪因果論"
+    },
+    {
+      "od": "OD322",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第1論｜人間の倫理的不整合を、AIが増幅する条件",
+      "section": "悪因果論"
+    },
+    {
+      "od": "OD323",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第2論｜安全の例外を決める者を、誰が検証するのか",
       "section": "悪因果論"
     }
   ],
