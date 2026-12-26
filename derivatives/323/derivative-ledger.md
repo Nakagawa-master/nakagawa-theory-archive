@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/
 - Parent Post ID: 5238
 - Parent NCL-ID: NCL-α-20261226-e7620d
-- Parent Diff-ID: DIFF-20261226-0002
+- Parent Diff-ID: DIFF-20261226-0003
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
@@ -21,7 +21,7 @@
 公式アーカイブMCPにより公開済み投稿5238のcanonical URL、NCL-ID、Diff-ID、Originおよび署名宣言を照合した。2026年12月26日参照。正式題名は悪因果論・特別連作「AI安全統治の逆説」第2論であり、AKI通し番号を加えない。安全の配分規則が自らの独立検証と次期形成の条件へ作用する構造を、中川マスターの日本語原典に基づいて記述する。
 
 - 参照本文 SHA-256: `8f8fd4a41de32b01bfd148e0fde9e050f65bd0cad63acba0f89c7b27f845c103`
-- MCP参照スナップショット SHA-256: `9200bccd8cab40e4932775c01e7cba8c54bed2fbc708470e3c796f26ddf42b67`
+- MCP参照スナップショット SHA-256: `6fcaa958b11b672084023f130e98f262ff40fe0f84d63b2d12e6d2d5919b603c`
 
 ## 九面の役割
 
