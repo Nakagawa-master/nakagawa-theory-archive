@@ -2794,7 +2794,7 @@
 
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/323/human-entry.md)
-- **出典ファイルのGit blob SHA:** `31dc721b4967f602450b7aff471a5b330939f67d`
+- **出典ファイルのGit blob SHA:** `aba83f832eafa7e878139ac3e6d6bdb6cb2d936e`
 
 ### OD324 — 悪因果論・特別連作「AI安全統治の逆説」第3論｜安全を確かめる前のAIが次のAIを生む⸻人類が誤りを正す時間を失う構造
 
