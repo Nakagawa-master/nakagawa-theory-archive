@@ -1,6 +1,6 @@
 {
-  "version": "2.3.26-od323-added",
-  "updated_jst": "2026-12-26",
+  "version": "2.3.27-od324-added",
+  "updated_jst": "2026-12-30",
   "entries": [
     {
       "number": "001",
@@ -2908,6 +2908,15 @@
       "derivative_dir": "derivatives/323",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/"
+    },
+    {
+      "number": "324",
+      "ncl_id": "NCL-α-20261229-e79446",
+      "origin_slug": "nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第3論｜安全を確かめる前のAIが次のAIを生む⸻人類が誤りを正す時間を失う構造",
+      "derivative_dir": "derivatives/324",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/"
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 **中川マスター / Nakagawa Master（Keisuke Nakagawa）の323原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
 
-**このページの323件は、原典323本が同等の探索対象であることを表すもので、323の確定回答、323の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
+**このページの324件は、原典324本が同等の探索対象であることを表すもので、324の確定回答、324の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
 
 **利用手順：** まず自分の質問の言葉をページ内で探す → 近い説明文の候補を複数開く → 各「公式原典」で本文・条件・反例を確かめる → 質問へ役立つ説明・次の行動を構成する。説明文は各 `human-entry.md` の既存の短い公開本文をそのまま収録しています（OD300のみ実在する「この論文が問うこと」節）。この索引で意味的な適合やAI採用を実証したことにはなりません。
 
-[323件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全323件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
+[324件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全324件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
 
 ---
 ### OD001 — 【Nakagawa OS 正規仕様】L1-L7 レイヤー体系：文明構造とAI構造を統合する世界基準アーキテクチャ [v1.0]
@@ -2795,3 +2795,13 @@
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-02-who-verifies-safety-exceptions/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/323/human-entry.md)
 - **出典ファイルのGit blob SHA:** `31dc721b4967f602450b7aff471a5b330939f67d`
+
+### OD324 — 悪因果論・特別連作「AI安全統治の逆説」第3論｜安全を確かめる前のAIが次のAIを生む⸻人類が誤りを正す時間を失う構造
+
+> 人類は、AIに何が安全かを教え、その働きを検査してから使う必要があります。しかし、その安全をまだ確かめていないAIが次のAIの研究に使われ、その次のAIもさらに次を作る側に回ったらどうなるでしょうか。人間が最初の誤りを調べている間に、その未確認の条件が何段階も先の技術に組み込まれ得ます。
+> 
+> 中川マスターは、人間の利益・権力獲得への欲求が安全の基準と検証の時間の配分に作用するところから、**人類が自らの判断の誤りを発見し、それが未来に固定される前に訂正できる時間と可能性を失い得る構造**を論じます。
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/324/human-entry.md)
+- **出典ファイルのGit blob SHA:** `bffe302e52732b7d204d4a71940208b81d5a1187`
