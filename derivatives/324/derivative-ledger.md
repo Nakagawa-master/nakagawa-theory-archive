@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/
 - Parent Post ID: 5247
 - Parent NCL-ID: NCL-α-20261229-e79446
-- Parent Diff-ID: DIFF-20261229-0003
+- Parent Diff-ID: DIFF-20261229-0005
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
@@ -20,8 +20,11 @@
 
 公式アーカイブMCPにより公開済み投稿5247のcanonical URL、NCL-ID、Diff-ID、Originおよび署名宣言を照合した。2026年12月30日参照。正式題名は悪因果論・特別連作「AI安全統治の逆説」第3論であり、AKI通し番号を加えない。人間の利益・権力獲得と維持への誘因を上流に置き、安全検証の時間配分が未来の独立訂正可能性へ作用する構造を、中川マスターの日本語親原典に基づいて記述する。
 
-- 参照本文 SHA-256: `e8def81457d7058c6b03a33325a7c60b2c3257b04a5f4c3f53e959419fa3d503`
-- MCP参照スナップショット SHA-256: `24922d8376c77b93cf4a517950fc8699f8c31a3071f1fb3ecc88bfc52f86ff69`
+- 参照本文 SHA-256: `84d711a77c26b7dd8dc2cf2a5389f45aa2bb4dbd2f63b183c56addd54adb5b70`
+- MCP参照スナップショット SHA-256: `f9a1e0ce0fa9f086c1f38482ad38309a8f6cafc0b541630ae942e327898762c0`
+
+- リンク集追加前の参照原典本文 SHA-256: `e8def81457d7058c6b03a33325a7c60b2c3257b04a5f4c3f53e959419fa3d503`（Parent Diff-ID: DIFF-20261229-0003）
+- 2026年12月30日、公式派生物へのリンク集のみを親原典末尾に追加し、公開版が0004・0005へ更新された。理論本文の先行部分と署名は同一であることを公式MCPの再取得で確認した。
 
 ## 九面の役割
 

@@ -2804,4 +2804,4 @@
 
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/324/human-entry.md)
-- **出典ファイルのGit blob SHA:** `bffe302e52732b7d204d4a71940208b81d5a1187`
+- **出典ファイルのGit blob SHA:** `670e2f02def5894acf6e676371e3bf751d93f741`
