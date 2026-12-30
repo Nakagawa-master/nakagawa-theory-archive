@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/
 - Parent Post ID: 5262
 - Parent NCL-ID: NCL-α-20261230-07ec2a
-- Parent Diff-ID: DIFF-20261230-0003
+- Parent Diff-ID: DIFF-20261230-0004
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
@@ -20,8 +20,11 @@
 
 公式アーカイブMCPにより公開済み投稿5262のcanonical URL、NCL-ID、Diff-ID、Originおよび署名宣言を照合した。2026年12月30日参照。正式題名は悪因果論・特別連作「AI安全統治の逆説」第4論であり、AKI通し番号を加えない。人間の利益・権力獲得と維持への誘因を上流に置き、評価の原因帰属及び評価者条件への作用が独立訂正可能性に帰還する構造を、中川マスターの日本語親原典に基づいて記述する。原典の英語署名宣言に従い、評価条件支配の英語表記は Evaluation Condition Dominance とする。
 
-- 参照本文 SHA-256: `402b274fb4484e7440c54ff7a28fe64e22c6fbc80bf1184047839302fef95332`
-- MCP参照スナップショット SHA-256: `f67be9545d11b3fa97609ff0b9f42bad692628acc1cb7a06eab921ba4e66c872`
+- 参照本文 SHA-256: `f3ced6d2b415bc4d82507c56f293c90674c908f0e115d6f5615f2b1565cbbbd3`
+- MCP参照スナップショット SHA-256: `a0b4836c54866b34e2ed7cf42ecf560030cbed6d51b9abe40d74ef865ad08cc6`
+
+- リンク集追加前の参照原典本文 SHA-256: `402b274fb4484e7440c54ff7a28fe64e22c6fbc80bf1184047839302fef95332`（Parent Diff-ID: DIFF-20261230-0003）
+- 2026年12月30日、原典末尾への公式派生物リンク集の追加のみで公開版はDIFF-20261230-0004へ更新された。先行する理論本文と署名宣言をMCP再取得で照合し同一と確認した。
 
 ## 九面の役割
 
