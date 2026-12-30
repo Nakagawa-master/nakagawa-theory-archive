@@ -1,5 +1,5 @@
 {
-  "version": "2.3.27-od324-added",
+  "version": "2.3.28-od325-added",
   "updated_jst": "2026-12-30",
   "entries": [
     {
@@ -2917,6 +2917,15 @@
       "derivative_dir": "derivatives/324",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/"
+    },
+    {
+      "number": "325",
+      "ncl_id": "NCL-α-20261230-07ec2a",
+      "origin_slug": "nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第4論｜AIを評価する人間の判断条件を、AIを提供する企業が握るとき⸻人類が独立した評価を失う構造",
+      "derivative_dir": "derivatives/325",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/"
     }
   ]
 }

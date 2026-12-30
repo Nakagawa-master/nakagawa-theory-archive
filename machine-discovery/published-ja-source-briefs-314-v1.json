@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "324 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "dda97461645b73dafa695567b121f92fd3291b68",
+  "source": "325 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "2d823a27a3060a44b183ce96e3b7d08ec3632427",
   "native_question_sent_to_server": false,
-  "source_equality": 324,
-  "count": 324,
+  "source_equality": 325,
+  "count": 325,
   "entries": [
     {
       "number": "001",
@@ -2921,6 +2921,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/324/human-entry.md",
       "brief": "人類は、AIに何が安全かを教え、その働きを検査してから使う必要があります。しかし、その安全をまだ確かめていないAIが次のAIの研究に使われ、その次のAIもさらに次を作る側に回ったらどうなるでしょうか。人間が最初の誤りを調べている間に、その未確認の条件が何段階も先の技術に組み込まれ得ます。\n\n中川マスターは、人間の利益・権力獲得への欲求が安全の基準と検証の時間の配分に作用するところから、**人類が自らの判断の誤りを発見し、それが未来に固定される前に訂正できる時間と可能性を失い得る構造**を論じます。",
       "sha": "670e2f02def5894acf6e676371e3bf751d93f741",
+      "section": "15秒説明"
+    },
+    {
+      "number": "325",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第4論｜AIを評価する人間の判断条件を、AIを提供する企業が握るとき⸻人類が独立した評価を失う構造",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/325/human-entry.md",
+      "brief": "AIの安全性を確かめようとする人間が、そのAIを提供する企業の作った判断材料に頼っているとしたら、企業が誤った安全の基準を定めたとき、誰がその誤りを独立に発見できるのでしょうか。企業の制限によって生まれた答えをAI自身の判断と思い込み、さらに企業が評価者に与える利用条件まで変えられるなら、反対の証拠が生まれる機会も失われ得ます。\n\n中川マスターは、人間の利益・権力獲得と維持への誘因を上流に置き、**人類がAIを正しく評価するだけでなく、AIを提供し安全を規定する権力そのものを独立して評価し、誤りを訂正する力を失い得る構造**を明らかにします。",
+      "sha": "1517aa6d8ebaddb7c106948bb7d607964e3c5b93",
       "section": "15秒説明"
     }
   ]

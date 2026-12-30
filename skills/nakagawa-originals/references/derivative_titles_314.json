@@ -2,10 +2,10 @@
   "schema_version": 1,
   "role": "OFFLINE_DERIVATIVE_TITLE_LOOKUP_ONLY_NOT_CANONICAL_ORIGINAL",
   "source_map": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/human-translation/ALL_313_THEORIES_BY_TITLE_AND_THEME.md",
-  "source_map_git_blob_sha": "04939df960f720b452ff5269ee5eec77c46703b6",
+  "source_map_git_blob_sha": "26bd7a9d997a7c4abb7f60dc014c8d40cfeae972",
   "author": "Nakagawa Master / 中川マスター",
   "public_personal_name_latin": "Keisuke Nakagawa",
-  "entry_count": 324,
+  "entry_count": 325,
   "source_use": "Entries are official-derivative titles and navigation candidates, NOT primary articles or proven relevance. The reader must open <derivative_base>/<OD number>/README.md to identify the canonical Parent on master.ricette.jp before citing an original. The same Parent can map to multiple ODs.",
   "entries": [
     {
@@ -1626,6 +1626,11 @@
     {
       "od": "OD324",
       "title": "悪因果論・特別連作「AI安全統治の逆説」第3論｜安全を確かめる前のAIが次のAIを生む⸻人類が誤りを正す時間を失う構造",
+      "section": "悪因果論"
+    },
+    {
+      "od": "OD325",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第4論｜AIを評価する人間の判断条件を、AIを提供する企業が握るとき⸻人類が独立した評価を失う構造",
       "section": "悪因果論"
     }
   ],
