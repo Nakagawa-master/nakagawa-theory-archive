@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/
 - Parent Post ID: 5275
 - Parent NCL-ID: NCL-α-20261230-81964a
-- Parent Diff-ID: DIFF-20261230-0001
+- Parent Diff-ID: DIFF-20261230-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID

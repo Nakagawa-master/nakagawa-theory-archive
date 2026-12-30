@@ -2824,4 +2824,4 @@
 
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/326/human-entry.md)
-- **出典ファイルのGit blob SHA:** `db1e6471500576e8cdc98c39f261da70870662f0`
+- **出典ファイルのGit blob SHA:** `fbcb99d560fe6fadcafd63f8c875470fdf614512`

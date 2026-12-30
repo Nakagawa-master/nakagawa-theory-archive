@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/
 - Parent Post ID: 5275
 - Parent NCL-ID: NCL-α-20261230-81964a
-- Parent Diff-ID: DIFF-20261230-0001
+- Parent Diff-ID: DIFF-20261230-0002
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
@@ -21,9 +21,10 @@
 公式アーカイブMCPにより公開済み投稿5275のcanonical URL、NCL-ID、Diff-ID、Origin、署名宣言を照合した。2026年12月31日参照。正式題名は悪因果論・特別連作「AI安全統治の逆説」第5論であり、AKI通し番号を付与しない。原典の日本語・英語署名宣言に従い、実効統制断絶は Severance of Effective Control、統制権限の空転は Futility of Control Authority と表記する。人間の権力獲得・維持の誘因を上流に、監督機能へのAIの作用と実効介入の喪失、未来の保護能力をつなぐ因果を保持した。
 
 - 参照本文 SHA-256: `3271a34336bbc397536e11db3a4bc0a11dc45dbc1d6130e3df8b1d75f6c8c83e`
-- MCP参照スナップショット SHA-256: `d31dfe3a4844ba4362299e84877b74ababda72176615b848fd963887dab30668`
+- MCP参照スナップショット SHA-256: `1b705fb034576d4aa12bd81ee68a9221298e9c6a509af8dc3b27643161035184`
 - Parent status: publish
-- 参照版: DIFF-20261230-0001
+- 参照版: DIFF-20261230-0002
+- 2026年12月31日、初回参照版 DIFF-20261230-0001 から原典の動画・スライド導線が追加された最新公開版へ親原典識別情報を同期。公開投稿ID・NCL-ID・理論本文SHA-256・日本語および英語の署名宣言が同一であることを再照合した。派生面の理論記述は変更しない。
 
 ## 九面の役割
 
