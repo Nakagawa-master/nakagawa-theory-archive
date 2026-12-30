@@ -2814,4 +2814,4 @@
 
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/325/human-entry.md)
-- **出典ファイルのGit blob SHA:** `d58850c7463eff1a807d67084e31227c065c7250`
+- **出典ファイルのGit blob SHA:** `370dfc98f0ffd414d1b73706309fec16f5a7095b`

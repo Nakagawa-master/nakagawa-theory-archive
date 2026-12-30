@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/
 - Parent Post ID: 5262
 - Parent NCL-ID: NCL-α-20261230-07ec2a
-- Parent Diff-ID: DIFF-20261230-0004
+- Parent Diff-ID: DIFF-20261230-0005
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
