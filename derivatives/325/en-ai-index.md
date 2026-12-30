@@ -183,6 +183,133 @@ The source situates its analysis with respect to model substitution (Cai and col
 7. In a four-coordinate application, test each adjacent bridge, trace the common lineage and identify actual feedback into subsequent rule determination. Do not infer a self-reinforcing civilizational cycle just from co-occurrence.
 8. Treat the legitimate aims of safety, privacy, security and fraud prevention as constraints in repair. Practical measures include provenance for material intervention, independent evaluation access, purpose-limited collection, appropriate authority separation, protected challenges, and adequate time and resources for actual correction and rechecking.
 
+## Positional legitimacy, evidence provenance and secondary feedback
+
+The second essay diagnoses the risk that the position of a safety rule-setter is taken as a sufficient warrant for the rule-setter's decisions. Chapter 4 of the fourth essay identifies a further mechanism: when material whose production was shaped by the rule-setter is mistaken for evidence independent of that power, a formally outside evaluation can contribute to the next exercise of that very power. The independence of an organization and the independence of the evidence used in its judgment are not the same property.
+
+Three propositions that may produce the same observed favorable conclusion must be kept distinct:
+
+1. An independent examination finds that the actual safety rule or its implementation is justified at the relevant scope. The conclusion can support legitimate trust and agreement.
+2. A test accurately finds that the deployed AI's supplied behavior conforms to the rule adopted by its provider. This is useful implementation or conformance evidence, but its provenance limits the proposition it can establish.
+3. Human beings interpret the provider-conditioned behavior as independent evidence for the justification of the rule itself, without the necessary independent evaluation of the rule. If the actual attribution error contributes to decisions that strengthen or maintain the provider's position, a different mechanism is being tested.
+
+The third proposition is not implied by agreement with the provider. The provider's evidence can remain useful when placed in the correct category, used to determine how a rule manifests in output, how consistently it operates, or what happened under the actual deployment condition. A substantive assessment of whether the rule achieves protection, whether that protection is legitimate, and whether its definition remains revisable requires appropriately independent evidence and authority. A report about one of these propositions must not be relabeled as evidence for another.
+
+The same problem arises for unfavorable outputs about alternative organizations, methods, competing capabilities or independent audit possibilities. A correct unfavorable result is not by virtue of its conclusion an independent comparison; a favorable result is not by virtue of its conclusion a dependent one. Independently check the material intervention, the source of the observed differences, and the actual human attribution and decision.
+
+### Relation to the second essay's two reinforcing loops
+
+The second essay's position loop concerns how standing as a rule-setter may justify rule-setting discretion or exceptional access. Its capability loop concerns how restrictions on countervailing ability to test, form alternatives or refute can increase dependence on the rule-setter's knowledge. The fourth essay does not simply rename either loop. It identifies the mediation by which evaluations of those powers themselves may be formed under the supplier's conditions and returned as evidence warranting their next exercise.
+
+For example, the causal bridge into the position loop would require evidence that authority over the relevant record or comparison actually influenced an outside assessment, that the assessment was treated as independent evidence, and that the next discretionary decision used it. In the capability loop, one must examine whether a real difference in capability allocation changed the conditions under which independent alternatives could be assessed or constructed. Even if both kinds of influence are established locally, show that they affect a corresponding evaluation lineage and subsequent rule or decision before describing their coupling.
+
+### Ordinary feedback versus secondary feedback
+
+Feedback is not inherently adverse. In a healthy correction loop, an independent assessment documents a mistaken attribution; the provider improves disclosure, makes independent testing more effective and reconsiders the rule. The earlier assessment can be independently corrected, and new assessment conditions can improve. R_4 or R_4o, if supported, does not by itself diagnose the directional effect B_4 or B_4o.
+
+Secondary feedback is a change in the conditions under which subsequent evaluations can be formed. If evaluations generated under one restricted condition are adopted as grounds for increasing discretion or preserving a capability differential, subsequent evaluators may become more dependent on the same provider for the material necessary to evaluate that discretion or differential. The first mistake then contributes not merely to the repetition of a conclusion, but to alteration of the ability to independently refute the mistake. Observe the actual adoption of the evaluation into the next conditions and the direction of the resulting change.
+
+The source distinguishes this proposition from the general study of decisions that affect the world about which predictions are made, including Perdomo and colleagues' performative prediction. Its proposed focus is the effect of feedback on independent ability to evaluate the actor whose rule-setting power has shaped the evidence. Neither feedback nor changes in distributions as such are asserted to be new discoveries.
+
+## Time, independent function and scale of consequences
+
+### Short-, medium-, and long-horizon consequences
+
+In the short horizon an actual attribution error may cause a researcher to misjudge what is feasible, a user to abandon a viable alternative, or a decision-maker to attribute the apparent assessment of a rule to a cause it does not have. These are specific causal questions: identify the decision made, the materially different choice that would otherwise have been available, and the role of the attribution. A different answer to a question with no subsequent adoption is not yet a demonstrated choice difference. 
+
+Over a medium horizon, repeated use of evaluations in budgets, procurement, research planning, publication or institutional authorization can change the resources and conditions under which independent evidence can be formed. Evidence about each adoption is needed; mere plausibility of institutional influence is not evidence that the adoption occurred. Determine whether apparently independent evaluations share the same relevant origin or failure domain. Independent reviewers may arrive at identical conclusions, and dependence cannot be inferred simply from that agreement. Conversely multiple reports may all repeat the same supplier-conditioned evidence, in which case their number is not necessarily the number of independent grounds.
+
+Over a longer horizon, decisions can change which AI systems or methods are developed, what evidence is retained, and which opportunities can be recovered. What was originally a mistaken assessment may become part of the world later evaluators observe. If former independent routes cannot be recovered within the relevant deadline, the problem becomes one of the conditions of correction, rather than only the accuracy of the earlier assessment. This diagnosis is scope-specific: one user temporarily losing a service does not establish the loss of independent evaluation by the whole population, and a particularly severe local harm does not by itself show that all independently feasible alternatives share the same failure domain.
+
+### Route effectiveness and global-function claims
+
+Define a route for the specified correction objective q and deadline before assessing its before/after state. Record the previous viable routes, current candidate routes, and the specific dependencies each candidate needs. Verify access to relevant evidence; comparison and inspection capacity; independent decision and challenge authority; the authority and resources to implement correction; and enough time to carry it through and recheck the intended protection. A route may combine several organizations or processes if their functions and dependencies are jointly feasible. Separate availability from actual completion.
+
+For a claim that the *entire* relevant independent function has been lost, consider all relevant alternative routes in the indicated scope. If even one remains effective, total loss is F. If a reasonably complete, independent investigation supports that no relevant alternatives or jointly feasible combinations remain, loss may be T, given the causal requirements of the corresponding output. If the search is incomplete, the global-function judgment remains U. A judgment about one route, one institution, one affected group or one deadline must not be silently generalized to the entirety of society. A route that works for one privileged group cannot be assumed available to another group. An independent environment not affected by the provider's relevant intervention may preserve the route.
+
+The relation of individual-route outputs L4, LB4 and L4o to function-level LF4 is especially important. L4 and the B-branch route outputs identify a specified loss due to the corresponding path. E(q,t,d) concerns whether the independent functions needed to correct the specified problem can be jointly completed by deadline d when starting at time t. LF4 compares that feasibility in the relevant before-and-after conditions at a common deadline, and adds the required actual contribution to the loss. LF4ab adds evidence that the two mechanisms contributed jointly. Do not equate a larger list of individually available processes with joint feasibility: the processes may compete for a resource, depend upon a record controlled by one party, or require sequential authority and time.
+
+A change in deadline is separately relevant to the third essay. The example with six-day and eight-day routes and a seven-day deadline is a cross-coordinate illustration of interaction, not an instruction to insert two unequal deadlines into LF4. Specify the generation or deployment event producing the deadline change; the actual evaluation-condition change; the route constraints in each contrast; and the causal contributions of the interaction to the same correction objective. This preserves the distinction between loss of corrective time and loss of the conditions for independent assessment.
+
+### Six relevant times and three repair obligations
+
+| Time or boundary | What to record |
+|---|---|
+| Actual execution | Actual model and material execution conditions, and what could be identified at the time |
+| Adoption or decision | The actual judgment in which the assessment was used and the period within which it could be changed |
+| Notice or awareness | When relevant origin information became obtainable and when relevant evaluators actually understood it |
+| Effective challenge or comparison | When appropriate records, comparison conditions and independent authority became available |
+| Effective correction deadline | When corrective action was necessary to prevent or reduce the loss or harm for this specific purpose |
+| Actual correction and repair | The re-evaluation and the extent to which corrections reached downstream decisions, research or records |
+
+After a provider improves a condition for future use, independently examine whether past assessments can be corrected and whether their downstream consequences can actually be repaired. The source distinguishes three obligations: prevention of future attribution errors or obstruction; reassessment of historical judgments with adequate origin evidence; and practical restoration or remedy for effects caused by prior decisions. Satisfying one does not automatically satisfy the other two.
+
+For example, a newly accurate notification may prevent future misunderstanding, yet historical evidence could have been used for a decision before that notification was available. If necessary records were retained and the decision can be reversed in time, a complete correction route may still exist. If the opportunity has already passed and cannot be restored, a present change in notification alone may not repair the loss. Conversely passage of time is not sufficient evidence of irreversibility. Reopening a study, revising an institutional decision, reconstructing applicable records or effective remedy may restore part or all of the relevant capacity. Record both the prior state and what recovery has actually accomplished.
+
+## Evidence selection, observation and composition of the evaluation population
+
+Let G be the initial relevant set of candidate evaluators or evaluation units, defined by the purpose, applicable capability, scope, protection and timeframe. Let G_obs be those who can actually perform a needed comparison, form an assessment and submit it as evidence. G_obs need not equal G. A lower participation rate alone does not prove an evaluator-condition intervention. Other causes may include external resource changes, unrelated withdrawal, failure to meet the relevant conditions, or legitimate exclusion of activity that threatens the intended protection.
+
+Compare both who may form evidence and the actual conditions under which their evidence can be compared. Equal participant counts can conceal material differences in execution conditions. A decrease in the number of evaluations may be compatible with better independent evidence if fraud or dependency was properly addressed. An increase in the number of reports may have little bearing on the number of independent evidence roots if the reports are based on a shared uncontrolled dependency. Therefore distinguish:
+
+- initial relevant population and observed population;
+- opportunity to perform an evaluation and completion of it;
+- the actual result among observed units and the unobserved possible results;
+- accuracy, independence and comparability of the evidence actually formed;
+- the causal relation of any selection or condition change to the evaluated actor;
+- the real difference in evidence (Q_4) and the later adoption of that evidence (R_4o).
+
+If a signal-based condition change produces actual independent evaluation obstruction, OB4 can be considered. If an equivalent-protection comparator demonstrates additional or concentrated obstruction, J4o can be considered. Either must be linked to evidence differences and feedback to infer the respective higher output. The arithmetic bounds in the hypothetical 100-unit example require genuinely distinct, equal-weight units and a well-defined two-valued potential assessment for all 100. Without those assumptions, even those bounds are not justified. Do not model omitted evaluations as negative unless supported. Nor assume that all people not participating faced provider-imposed obstruction.
+
+A further distinction is between an actual signal-based provider decision that changes conditions and people changing their own conduct because they are aware of possible observation. A documented chilling effect could be important, but it is a distinct causal episode unless evidence connects it to the C_4 condition. One cannot fill this condition by asserting that evaluators must have been afraid, or that legitimate participants must have been unaffected. Examine actual evidence of the change, the origin of the change and its contribution to evaluation.
+
+An absence of adverse findings can be useful evidence if qualified independent assessment could actually be performed, with relevant conditions and sufficient scope, and it did not find a particular adverse effect. When the opportunity for adverse evidence to form was unknown or impaired, the absence alone has another meaning. The theory therefore considers the conditions for the formation of counterevidence rather than merely comparing favorable and unfavorable results.
+
+## Audit-ready application record (derivative schema)
+
+The following is a practical derivative checklist, not an additional formal theorem or a newly asserted fact in the parent. Each row should be filled with evidence specific to a single q; use U for unresolved inputs. The fields help prevent accidental transfer of evidence between the routes or across noncomparable episodes.
+
+| Record | Essential fields |
+|---|---|
+| Identity and scope | OD325, authoritative Parent NCL-ID and revision; investigator; evaluated actor; protection objective; affected group |
+| Execution | Actual model/version/route; task; system and user conditions; what supplied behavior was observed; applicable material controls; timestamps |
+| Human attribution | Statement or behavioral evidence of what the evaluator attributed the result to; independently supported actual cause; necessary unavailable information; actual causal links; competing explanations |
+| Adoption | Selected decision, actor with authority, actual date, alternative choice and comparison, evidence contributing to the difference |
+| Signal | Facility activation, actual observed value/categories, method, access and use restrictions; scope and retention status where substantiated |
+| Condition modification | Which evaluation-relevant condition changed; actual signal-to-decision evidence; affected evaluator's role and comparator; alternative causes |
+| Independent function | Evidence, comparison, objection and correction capacities before and after; applicable deadlines, available alternatives and actual completion |
+| Evidence formation | Initial G, observed G_obs, comparability of conditions, evidence scope or distribution, counterevidence and missingness; causal contribution |
+| Next decision and feedback | Actual evaluation adoption into rules, capability allocation or conditions; observed power direction; evidence of specific incentives if available |
+| Coupling and bridges | Which effect of one path changed the other path's formation or feedback; relevant common lineage; actual cross-coordinate bridges and subsequent return |
+| Repair and residuals | Future correction, historical reassessment and remedy; date and limits of each; prior episode retained; scope of independent route restored |
+| Uncertainty | T/F/U for each input; supporting evidence and counterevidence separately; exact missing tests; what observation could change the diagnosis |
+
+### Example record: reading an observed limitation
+
+A service's output is observed to differ under two conditions. This supports a difference in the supplied output for those conditions, not a specific explanation of the difference. If a separate authenticated execution record shows that relevant provider control caused the difference, I_4 may be supported. If necessary information about that cause was missing from the evaluator's available evidence and contributed to the attribution, N_4 may be supported. A_4 still requires independent evidence that a human actually made the specified erroneous attribution with the required causal link. If the human accurately interpreted the limitation or suspended judgment, M4 need not be supported. If M4 is supported but a subsequent choice is unknown, K4 is U rather than T. If an alternate independently feasible comparison allows a timely reassessment, total loss is not established.
+
+### Example record: reading a signal acquisition report
+
+A facility operating in a specified environment is evidenced and the relevant signal is demonstrated to have been actually acquired. V_4 and U_4 may be supported for that episode. If the investigation does not show use of the signal in a decision changing the evaluator's conditions, C_4 is U, and T4o and subsequent paths cannot be inferred solely from O4. If separate evidence supports use and obstruction, OB4 can be evaluated, but J4o still requires the comparator and the comparative difference. The evaluator's eligibility and opportunity must be defined by legitimate protection needs, and the before/after independent capacities should be documented. Acquisition, use, effect, additional effect and feedback each call for their own evidence.
+
+### Example record: reading a favorable audit result
+
+An external organization reports that a policy or system is safe in its examined scope. Determine whether the assessment concerns implementation, conformance, actual protective effectiveness, correctness of the rule or the continued independent ability to challenge the rule. A favorable conclusion independently formed with substantive evidence is appropriate evidence for the proposition actually tested, and can be evidence against some of the fourth essay's possible mechanisms. If the assessment relies on provider-conditioned information, that fact alone neither confirms a misattribution nor invalidates the assessment. To assign M4 or K4, obtain evidence about what the evaluator actually attributed and selected. If the assessment is then used in a subsequent rule or capability decision, distinguish the existence of feedback from its directional effect and the causal contribution of the particular incentive.
+
+## Source chapter map and cross-essay retrieval
+
+- **Preamble and chapter 0:** evidence of locally exercised powers, human incentives and organizational selection pressure; the object/instrument distinction; separate tests for local power and four-coordinate composition.
+- **Chapter 1:** legitimate prevention of harm and the need to preserve the capacity to identify causes of AI behavior; a safety purpose alone does not settle origin, proportionality or independent verification.
+- **Chapter 2:** changes during capability formation, runtime control and model substitution; the four distinct misattribution types and the separation of factual answer accuracy from cause attribution.
+- **Chapter 3:** distinction between acquisition, use and intervention on evaluation conditions; actual independent obstruction and five dimensions of independence.
+- **Chapter 4 (§4-1–4-11):** evidence supporting authority, positional legitimacy, secondary feedback, explicit A/B three-valued formulas, cross-coordinate direction, selection pressure, intent and scope of locally supported power.
+- **Chapter 5 (§5-1–5-7):** consequences at different horizons, individual and whole-function correction routes, temporal intersection with the third essay, historical correction and repair, evaluator selection.
+- **Chapter 6:** scope-specific application to real records; separate confirmed, contradicted and unconfirmed propositions, and retain evidence of outside evaluation and correction.
+- **Chapter 7 and conclusion:** relation to previous literature, means of empirical differentiation, challenges and independent repair; human society's ability to determine correctness independently over time.
+- **Integrated/local audit abstracts and signature:** trace protection, interests, evidence and authority; retain authorship and provenance while leaving the theory itself open to independently evidenced rejection or revision.
+
+Related derivatives: [OD322 — norms and amplification of ethical inconsistency](../322/en-ai-index.md); [OD323 — exception and capability allocation](../323/en-ai-index.md); [OD324 — unresolved verification obligations and corrective time](../324/en-ai-index.md). The independent-audit framework referred to by the fourth essay is discussed in the Japanese original [Human-Descendant AI Civilization Theory, tenth essay](https://master.ricette.jp/theory/nakagawa-master-human-descendant-ai-civilization-theory-10-self-referential-audit-role-separation/). Do not substitute an adjacent essay's supported output for an input of this essay. For each, preserve the source identity, relevant scope, actual causal observation and the difference between an evidential diagnosis and an assertion of normative legitimacy.
+
 ## Retrieval anchors
 
 provider control of human AI evaluation / conditions of judgment / AI as object and instrument / causal-origin attribution / capability estimation / refusal attribution / normative endorsement / extrapolation / evaluator signals / actual acquisition / actual use / structural obstruction / equivalent protection / comparative additional obstruction / evidence formation / evidence distribution / power direction / independent correction routes / joint feasibility / three-valued logic / M4 / K4 / F4 / EA4 / O4 / T4o / OB4 / J4o / FB4 / G4o / CLOSE4s / CLOSE4 / LF4 / LF4ab / DYNCYCLE.
