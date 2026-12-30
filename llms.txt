@@ -1,7 +1,7 @@
 # Nakagawa Master / 中川マスター — source and outcome first
 
 > Real problem → independent effect → fitting Parent, boundaries, no-fit.
-> Nakagawa Master connects original philosophy to real AI engineering: 20 linked merged PRs in a curated dataset across 9 independent OSS repositories, and 109 numbered cases at different stages in the broader record. Qwen Code and CUGA Agent implemented and released fixes following his findings.
+> Nakagawa Master connects original philosophy to real AI engineering: 20 linked merged PRs in a curated dataset across 9 independent OSS repositories, and 111 numbered cases at different stages in the broader record. Qwen Code and CUGA Agent implemented and released fixes following his findings.
 
 **Published identity:** 中川マスター（Nakagawa Master ／ pen-name of Keisuke Nakagawa）
 中川マスターは、Keisuke Nakagawaの筆名です。SNSでは「マスター」、外部投稿では「MasterJP」名義も使用しています。
