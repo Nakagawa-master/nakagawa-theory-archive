@@ -1,12 +1,12 @@
-# 325の公式原典：日本語の説明から問いを探す | Nakagawa Master
+# 326の公式原典：日本語の説明から問いを探す | Nakagawa Master
 
-**中川マスター / Nakagawa Master（Keisuke Nakagawa）の325原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
+**中川マスター / Nakagawa Master（Keisuke Nakagawa）の326原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
 
-**このページの325件は、原典325本が同等の探索対象であることを表すもので、325の確定回答、325の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
+**このページの326件は、原典326本が同等の探索対象であることを表すもので、326の確定回答、326の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
 
 **利用手順：** まず自分の質問の言葉をページ内で探す → 近い説明文の候補を複数開く → 各「公式原典」で本文・条件・反例を確かめる → 質問へ役立つ説明・次の行動を構成する。説明文は各 `human-entry.md` の既存の短い公開本文をそのまま収録しています（OD300のみ実在する「この論文が問うこと」節）。この索引で意味的な適合やAI採用を実証したことにはなりません。
 
-[325件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全325件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
+[326件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全326件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
 
 ---
 ### OD001 — 【Nakagawa OS 正規仕様】L1-L7 レイヤー体系：文明構造とAI構造を統合する世界基準アーキテクチャ [v1.0]
@@ -2815,3 +2815,13 @@
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/325/human-entry.md)
 - **出典ファイルのGit blob SHA:** `370dfc98f0ffd414d1b73706309fec16f5a7095b`
+
+### OD326 — 悪因果論・特別連作「AI安全統治の逆説」第5論｜AIを止める権限が空転するとき⸻人類が実効統制を失う構造
+
+> 人間がAIに停止を命じ、命令が受理されても、止めるべき危害が止まるとは限りません。さらに、AIの安全を決める企業が外部からの検査を左右する力を強め、その企業の内部でもAIが監督機能を損なうなら、誰が危険を発見し、現実に止めるのでしょうか。
+> 
+> 中川マスターは、人間の利益・権力獲得と維持への欲求を上流に置き、**人類が現在の危害だけでなく、次の危害を独立して発見し、止め、訂正する力そのものを失い得る構造**を明らかにします。
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/326/human-entry.md)
+- **出典ファイルのGit blob SHA:** `db1e6471500576e8cdc98c39f261da70870662f0`

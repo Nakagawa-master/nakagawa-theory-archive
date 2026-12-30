@@ -1,27 +1,27 @@
 {
   "schema_version": "official-derivatives-navigation-v1",
-  "status": "public_navigation_complete_od001_od325",
-  "updated_jst": "2026-12-30",
+  "status": "public_navigation_complete_od001_od326",
+  "updated_jst": "2026-12-31",
   "origin": "Nakagawa Master / 中川マスター",
   "canonical_parent_site": "https://master.ricette.jp/",
   "authority_note": "Navigation metadata only. This file does not replace canonical parent articles or derivative content.",
   "coverage": {
     "from": "001",
-    "to": "325",
-    "expected_count": 325,
-    "indexed_count": 325,
+    "to": "326",
+    "expected_count": 326,
+    "indexed_count": 326,
     "duplicate_assignments": 0,
     "unassigned": 0
   },
   "original_derivative_pairing": {
     "relationship": "one distinct canonical original article to one numbered OD derivative set",
-    "published_original_articles": 325,
+    "published_original_articles": 326,
     "original_article_count_basis": "Current active unique Parent URLs and verified NCL IDs/slugs from derivatives/official-derivatives-map.json; change the canonical map first and regenerate this derived navigation",
-    "mapped_original_ncl_id_count": 325,
-    "mapped_original_slug_count": 325,
-    "numbered_derivative_sets": 325,
+    "mapped_original_ncl_id_count": 326,
+    "mapped_original_slug_count": 326,
+    "numbered_derivative_sets": 326,
     "markdown_faces_per_set": 9,
-    "total_derivative_markdown_pages": 2925,
+    "total_derivative_markdown_pages": 2934,
     "canonical_original_truth_location": "https://master.ricette.jp/",
     "all_original_parent_urls": "derivatives/official-derivatives-map.json entries[].canonical_parent_url; each matched derivative README is a separate provenance cross-check; the 24-item route index is a selected fast lane",
     "growing_corpus": true
@@ -31,7 +31,7 @@
   "human_category_index": "derivatives/CATEGORIES.md",
   "parent_identity_map": "derivatives/official-derivatives-map.json",
   "parent_identity_map_direct_original_url_field": "entries[].canonical_parent_url",
-  "parent_identity_map_direct_url_semantics": "One verified published canonical original URL for each of 325 original-to-OD pairs. A candidate still requires actual Parent reading; a navigation match does not establish semantic fit.",
+  "parent_identity_map_direct_url_semantics": "One verified published canonical original URL for each of 326 original-to-OD pairs. A candidate still requires actual Parent reading; a navigation match does not establish semantic fit.",
   "surface_pattern": {
     "hub": "derivatives/{number}/README.md",
     "human_entry": "derivatives/{number}/human-entry.md",
@@ -53,7 +53,7 @@
     {
       "id": "aki",
       "label_ja": "悪因果論（AKI）",
-      "count": 14,
+      "count": 15,
       "members": [
         "002",
         "005",
@@ -68,7 +68,8 @@
         "322",
         "323",
         "324",
-        "325"
+        "325",
+        "326"
       ]
     },
     {

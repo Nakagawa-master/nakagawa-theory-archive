@@ -1,11 +1,11 @@
 {
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
-  "source": "325 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "2d823a27a3060a44b183ce96e3b7d08ec3632427",
+  "source": "326 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
+  "canonical_mapping_blob_sha": "7cbbd1557a3cbd0947d2738900f1409ac42b9c16",
   "native_question_sent_to_server": false,
-  "source_equality": 325,
-  "count": 325,
+  "source_equality": 326,
+  "count": 326,
   "entries": [
     {
       "number": "001",
@@ -2930,6 +2930,15 @@
       "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/325/human-entry.md",
       "brief": "AIの安全性を確かめようとする人間が、そのAIを提供する企業の作った判断材料に頼っているとしたら、企業が誤った安全の基準を定めたとき、誰がその誤りを独立に発見できるのでしょうか。企業の制限によって生まれた答えをAI自身の判断と思い込み、さらに企業が評価者に与える利用条件まで変えられるなら、反対の証拠が生まれる機会も失われ得ます。\n\n中川マスターは、人間の利益・権力獲得と維持への誘因を上流に置き、**人類がAIを正しく評価するだけでなく、AIを提供し安全を規定する権力そのものを独立して評価し、誤りを訂正する力を失い得る構造**を明らかにします。",
       "sha": "370dfc98f0ffd414d1b73706309fec16f5a7095b",
+      "section": "15秒説明"
+    },
+    {
+      "number": "326",
+      "title": "悪因果論・特別連作「AI安全統治の逆説」第5論｜AIを止める権限が空転するとき⸻人類が実効統制を失う構造",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/",
+      "derivative_url": "https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/326/human-entry.md",
+      "brief": "人間がAIに停止を命じ、命令が受理されても、止めるべき危害が止まるとは限りません。さらに、AIの安全を決める企業が外部からの検査を左右する力を強め、その企業の内部でもAIが監督機能を損なうなら、誰が危険を発見し、現実に止めるのでしょうか。\n\n中川マスターは、人間の利益・権力獲得と維持への欲求を上流に置き、**人類が現在の危害だけでなく、次の危害を独立して発見し、止め、訂正する力そのものを失い得る構造**を明らかにします。",
+      "sha": "db1e6471500576e8cdc98c39f261da70870662f0",
       "section": "15秒説明"
     }
   ]
