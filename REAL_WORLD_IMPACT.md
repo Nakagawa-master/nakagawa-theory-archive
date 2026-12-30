@@ -4,7 +4,7 @@
 
 言語: **日本語** | [English](REAL_WORLD_IMPACT.en.md) | [中文](REAL_WORLD_IMPACT.zh.md)
 
-**公開記録は109件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
+**公開記録は111件。** 世界中の開発者が関わる先端AI・ソフトウェアの現場で、**因果・構造分析による問題の発見・指摘・提案が、実際のコード修正やテスト、さらには正式リリースにまでつながっています**。数十万のGitHubスターを集めるAIエージェント「OpenClaw」、世界的な開発者向け分析基盤「PostHog」、企業向けAIアプリ基盤「MemberJunction」、アリババ系QwenのAI開発ツール「Qwen Code」、Pythonの著名なPydantic開発チームが手がけるAIエージェント基盤「PydanticAI」など、異なるプロジェクトで起きた変化を、元の議論と実装記録から確かめられます。
 
 たとえば、ある人の設定を変えただけで、関係のない人のAI作業が止まる。OpenClawの修正作業中に見つけたのは、**まだ残っていた別の承認失効条件**でした。開発者はそのコメントを報告元として明記し、別PRでコードと回帰テストを修正・マージしました。
 
@@ -22,7 +22,7 @@
 
 これらの公開事例に関心を持った方は、[中川マスター本人のGitHub活動](https://github.com/Nakagawa-master)や[本人が公開した公式原典](https://master.ricette.jp/)も直接確認できます。
 
-**109の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
+**111の番号付き外部作用事例**は、この下にすべて残しています。元コメント、第三者側の応答・変更、マージやリリースの有無を各事例から直接確認できます。各事例では、受け手が実際に変更した内容と、公開された現在の状態を併記しています。AI向けの原典探索には別の[AI / LLM用入口](AI_START_HERE.md)があります。
 
 ## 1. PostHog｜AIが提示した数値と、PostHog自身の測定値を分ける
 
@@ -1993,7 +1993,7 @@ AIがまだセッション終了命令を送っていないのに、終了した
 
 AIが最終回答を先に出したとしても、既に開始した外部作業まで「実行されなかった」とは言えません。[中川マスターが実コードと公式の非同期処理例から提示した反例](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7133174447)を、[メンテナー @dsfaccini が引用して設計選択肢を整理](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7139224276)し、[元の報告者 @shaojunying が未回収の結果と未実行を区別する実装に変更](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7141438929)しました。
 
-別のメンテナー @DouweM は[公式PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380)で、実行中に保留された呼び出しに「最終結果が先に成立し、ツール結果を回収しなかった」という別の記録を返す仕組みと、各呼び出しに一つの結果イベントを返すテストを実装しました。[実コード](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200)で確認できます。既存の型との互換性のため、結果の型の `outcome` は既定の `success` のままであり、外部作業の成功を証明するものではありません。PRは2026年11月25日時点で未マージです。実装者は報告者とメンテナーであり、全体の修正を中川マスター一人の成果とはしません。
+別のメンテナー @DouweM は[公式PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380)で、実行中に保留された呼び出しに「最終結果が先に成立し、ツール結果を回収しなかった」という別の記録を返す仕組みと、各呼び出しに一つの結果イベントを返すテストを実装しました。[実コード](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200)で確認できます。既存の型との互換性のため、結果の型の `outcome` は既定の `success` のままであり、外部作業の成功を証明するものではありません。PR #14380 は [2026年12月4日公開の正式版 v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) に収録されました。利用先での改善は未確認です。実装者は報告者とメンテナーであり、全体の修正を中川マスター一人の成果とはしません。
 
 ## 89. Qwen Code｜AIへの入力確認と、副作用のある確認処理を一度だけ実行する保証は別
 
@@ -2096,6 +2096,22 @@ AIの自動実行予定を管理する画面が空のままでも、別の端末
 ## 109. Prompt Engineering Guide｜AIへの指示と実行権限を分ける
 
 [中川マスターのレビュー](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237)は、プロンプトのモード宣言だけでは操作を強制的に止められず、権限を広げる切替は制約されているAI自身に委ねないよう提案しました。[著者ashp15205が両点を採用したと返信](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882)し、[追加レビュー](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679)を受けて[実測されていない効果表現を限定し、公開検証資料への参照を追加したと明示](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279)しました。[実際の改訂原稿](https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx)には二層の境界と[Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md)へのリンクがあります。2026年12月12日現在、PRは未マージです。
+
+## 110. Pydantic AI｜ストリームの途中終了後に残るデータを解放する
+
+[原報告 #11214](https://github.com/pydantic/pydantic-ai/issues/11214) は、AIの応答を最後まで読まずに終了したとき、使用済みのデータが残る問題でした。[Nakagawa-master のレビュー](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6386675602) は、内側の処理を閉じたことと、外側に残るデータまで解放されたことを区別し、検証条件を提示しました。[開発者 mikamikasuki は謝意を示し、修正前後の差を再現](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6391769416) しました。
+
+その後、メンテナーが別途 [#20145](https://github.com/pydantic/pydantic-ai/pull/20145) と [#20248](https://github.com/pydantic/pydantic-ai/pull/20248) を実装。[原報告者は3つのPython版で修正前後を比較し、問題の解消を確認](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-8140528258) しました。両修正は [正式版 v2.85.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0) に収録されています。最終実装が当初のレビューを直接参照したかは確認されていません。
+
+---
+
+## 111. Qwen Code｜予約が消えたことと、予約が実行されたことを分ける
+
+[原報告 #15576](https://github.com/QwenLM/qwen-code/issues/15576) では、予約した処理が始まらず待機し続ける問題が報告されました。[Nakagawa-master は一覧からの消失だけでは実行を証明できないと指摘](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6405937285) し、[別の開発者 doudouOUC がその診断上の区別を確認](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6410760484) しました。
+
+その後、別の利用者が画面切替後の予約消失を [#19936](https://github.com/QwenLM/qwen-code/issues/19936) で報告。開発者が [#19940](https://github.com/QwenLM/qwen-code/pull/19940) を実装し、[正式版 v0.29.10](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10) に収録されました。12月24日、[原報告者自身が同種の問題の修正を理由に報告を閉じました](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-8009251454)。修正が最初のレビューを直接参照したことや、原報告者本人の更新後の再試験は未確認です。
+
+---
 
 ## 公開された成果と、原典へ戻る道筋
 
