@@ -6694,6 +6694,72 @@
         "runtime enforcement",
         "paid use"
       ]
+    },
+    {
+      "case_id": "pydantic-ai-11214-stream-data-release",
+      "topic": "Distinguish stream closure from release of retained data",
+      "external_repository": "pydantic/pydantic-ai",
+      "origin_action": {
+        "type": "public_review",
+        "url": "https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6386675602",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "actor": "mikamikasuki",
+        "url": "https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6391769416",
+        "relationship": "Developer acknowledged the review and reported a before/after local regression."
+      },
+      "implementation": {
+        "url": "https://github.com/pydantic/pydantic-ai/pull/20145",
+        "related": "https://github.com/pydantic/pydantic-ai/pull/20248",
+        "reporter_retest": "https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-8140528258",
+        "release": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0"
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-30",
+        "upstream": "RELEASED",
+        "delivery_kind": "Stable release; original reporter confirmed resolution on main. Direct causation from review not established."
+      },
+      "human_numbered_case": 110,
+      "not_claimed": [
+        "direct reliance on review by final implementer",
+        "installed-user outcomes",
+        "independent theory adoption"
+      ]
+    },
+    {
+      "case_id": "qwen-code-15576-scheduled-item-execution",
+      "topic": "Distinguish disappearing scheduled item from execution",
+      "external_repository": "QwenLM/qwen-code",
+      "origin_action": {
+        "type": "public_review",
+        "url": "https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6405937285",
+        "origin": "Nakagawa Master"
+      },
+      "third_party_response": {
+        "actor": "doudouOUC",
+        "url": "https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6410760484",
+        "relationship": "Independent developer confirmed the diagnostic distinction."
+      },
+      "implementation": {
+        "url": "https://github.com/QwenLM/qwen-code/pull/19940",
+        "related_report": "https://github.com/QwenLM/qwen-code/issues/19936",
+        "reporter_closure": "https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-8009251454",
+        "release": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10"
+      },
+      "current_stage": "release_deployment_or_verified_use",
+      "status": {
+        "checked_utc_date": "2026-12-30",
+        "upstream": "RELEASED",
+        "delivery_kind": "Related fix released; original reporter closed as fixed, without documented post-update retest."
+      },
+      "human_numbered_case": 111,
+      "not_claimed": [
+        "direct reliance on original review by final implementer",
+        "original reporter post-update retest",
+        "independent theory adoption"
+      ]
     }
   ],
   "update_policy": "Only advance a case to a stronger evidence stage when a fresh public source directly supports that stage. Do not infer release from merge, implementation from intent, or endorsement of an entire theory from a bounded case.",

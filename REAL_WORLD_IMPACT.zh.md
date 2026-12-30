@@ -4,7 +4,7 @@
 
 **原作者的具体审查意见促成了其他开发者修改代码、编写测试，并正式合并修复。** 读者可以直接核对原始评论、接收方开发者的提交、测试和正式发布记录。
 
-**公开记录共109例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
+**公开记录共111例**，涵盖不同项目中开发者独立完成的代码修改、测试、合并、正式发布文档及有限范围部署。其中既有已发布的修复，也有仍在开发或已被拒绝的提案，各自附有接收方的当前状态和原始链接。
 
 还可以分别查看[原作者本人的 GitHub 活动](https://github.com/Nakagawa-master)以及[作者公开的理论原典](https://master.ricette.jp/)，并与上述第三方可核验的实施记录对照阅读。
 
@@ -1848,7 +1848,7 @@ AI对话从T1进入T2之后，针对T1的停止请求可能才返回失败。此
 
 AI先给出最终答案时，外部后台任务可能已经开始。[中川大师根据项目实际代码及官方延迟工具示例提出反例](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7133174447)，[维护者 @dsfaccini 引用该评论并整理三种设计选择](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7139224276)，[原报告者 @shaojunying 修改分支](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7141438929)，区分未收集结果与从未执行。
 
-另一位维护者 @DouweM 独立编写[上游PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380)，[为运行中延迟的调用增加独立的结束记录及每个调用一个结果事件](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200)和回归测试。为保持兼容性，现有类型字段 `outcome` 仍为默认的 `success`，这不是外部任务成功的证据。截至2026年11月25日，PR尚未合并。具体代码和整体修复由报告者及维护者完成。
+另一位维护者 @DouweM 独立编写[上游PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380)，[为运行中延迟的调用增加独立的结束记录及每个调用一个结果事件](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200)和回归测试。为保持兼容性，现有类型字段 `outcome` 仍为默认的 `success`，这不是外部任务成功的证据。PR #14380 已收录于[2026年12月4日发布的正式版 v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0)。尚未确认下游用户实际使用效果。具体代码和整体修复由报告者及维护者完成。
 
 ## 89. Qwen Code｜一次输入确认决定，不等于带副作用的确认操作恰好执行一次
 
@@ -1951,6 +1951,22 @@ AI先给出最终答案时，外部后台任务可能已经开始。[中川大�
 ## 109. Prompt Engineering Guide｜区分提示指令与执行授权
 
 [中川大师的审查](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237)区分了仅靠提示声明的模式与运行时强制边界，并提出权限扩大必须由外部授权，而不是受约束的Agent自行批准。[作者ashp15205明确接受两项建议](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882)。收到[后续审查](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679)后，[作者确认限定了效果表述并补充相关参考资料](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279)。[实际修订稿](https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx)包含两项区分和[Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md)链接。截至2026年12月12日，PR仍未合并。
+
+## 110. Pydantic AI｜提前结束AI响应流后释放残留数据
+
+[原报告 #11214](https://github.com/pydantic/pydantic-ai/issues/11214) 指出提前结束响应流后仍有数据被保留的问题。[Nakagawa-master 的审查意见](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6386675602) 区分了关闭内部处理与释放外部处理所持有的数据，并提出验证条件。[开发者 mikamikasuki 致谢并复现了修正前后的差异](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6391769416)。
+
+随后，维护者另行实现了 [#20145](https://github.com/pydantic/pydantic-ai/pull/20145) 和 [#20248](https://github.com/pydantic/pydantic-ai/pull/20248)。[原报告者在三个Python版本上比较修正前后并确认问题已解决](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-8140528258)。两项修正均收录于[正式版 v2.85.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0)。尚未确认最终实现是否直接参考了早期审查。
+
+---
+
+## 111. Qwen Code｜定时任务从列表消失，并不证明已执行
+
+[原报告 #15576](https://github.com/QwenLM/qwen-code/issues/15576) 描述了定时任务未启动、会话持续等待的问题。[Nakagawa-master 指出列表中的任务消失并不证明已执行](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6405937285)，[另一位开发者 doudouOUC 独立确认了这一诊断区别](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6410760484)。
+
+此后，另一位用户在 [#19936](https://github.com/QwenLM/qwen-code/issues/19936) 中报告切换界面后定时任务消失。开发者实现 [#19940](https://github.com/QwenLM/qwen-code/pull/19940)，并收录于[正式版 v0.29.10](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10)。[原报告者以同类问题已修正为由关闭 #15576](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-8009251454)。尚未确认最终实现是否直接参考了最初的审查，以及原报告者是否在更新后重新测试。
+
+---
 
 ## 本页可以支持什么结论，以及不能支持什么结论
 

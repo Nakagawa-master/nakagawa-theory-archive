@@ -4,7 +4,7 @@ Language: [日本語](REAL_WORLD_IMPACT.md) | **English** | [中文](REAL_WORLD_
 
 **The author's specific findings led other developers to change code, write tests, and merge fixes.** The original review discussions, receiving developers' commits, tests and release records are all linked for direct inspection.
 
-**109 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
+**111 publicly documented, source-linked cases** include independent developers' code changes, tests, merges, release documentation, and bounded deployments across unrelated projects. The collection includes cases at different stages, including ongoing work and declined proposals, with their recorded states. The code authors remain the receiving developers.
 
 You can also explore [the author's own GitHub activity](https://github.com/Nakagawa-master) and [the author's original theory archive](https://master.ricette.jp/) separately from these independently verifiable implementation records.
 
@@ -1841,7 +1841,7 @@ For a separate permission-path problem found by other reviewers, [Nakagawa Maste
 
 An AI run can end with a final answer while an external worker has already started. [Nakagawa Master's review](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7133174447) used the project's actual deferred-tool example to show why a static “Tool not executed” result would misdescribe this situation. [Maintainer @dsfaccini cited that review while comparing three design options](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7139224276); [reporter @shaojunying changed the branch to distinguish an uncollected result from a never-executed call](https://github.com/pydantic/pydantic-ai/issues/14322#issuecomment-7141438929).
 
-Maintainer @DouweM then independently authored [upstream PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380), with [a distinct closure result and one result event per runtime-deferred call](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200) and regression tests. The existing typed `outcome` remains its default `success` for compatibility, not evidence of external work succeeding. As of November 25, 2026, the PR is open and not merged. The reporter and maintainers own the implementation and broader fix.
+Maintainer @DouweM then independently authored [upstream PR #14380](https://github.com/pydantic/pydantic-ai/pull/14380), with [a distinct closure result and one result event per runtime-deferred call](https://github.com/pydantic/pydantic-ai/blob/85530ffd5ad55a03f4b4f61ed24dc4612cac277b/pydantic_ai_slim/pydantic_ai/_tool_execution.py#L1168-L1200) and regression tests. The existing typed `outcome` remains its default `success` for compatibility, not evidence of external work succeeding. PR #14380 was included in [stable release v2.79.0, published December 4, 2026](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0). Downstream user outcomes remain unconfirmed. The reporter and maintainers own the implementation and broader fix.
 
 ## 89. Qwen Code | One prompt-check decision does not guarantee exactly-once side effects
 
@@ -1944,6 +1944,22 @@ Three outlets repeating one company announcement do not supply three independent
 ## 109. Prompt Engineering Guide | Separate prompt instructions from execution authority
 
 [Nakagawa Master's review](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-5279804237) distinguished a prompt-only mode declaration from a runtime-enforced gate and proposed that permission-increasing mode transitions be authorized externally, not by the constrained agent itself. [Author ashp15205 explicitly accepted both points](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7612595882). After [a follow-up review](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#pullrequestreview-6297785679), [the author confirmed a more precise efficacy claim and the addition of a related reference](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/778#issuecomment-7622981279). The [revised contributor draft](https://github.com/ashp15205/Prompt-Engineering-Guide/blob/3834a4eaa6148303b1542ca09527c8f8a410227b/pages/techniques/operating_modes.en.mdx) contains both distinctions and links to the [Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md). As of December 12, 2026, the PR remains open and unmerged.
+
+## 110. Pydantic AI | Release retained data when an AI stream ends early
+
+[Report #11214](https://github.com/pydantic/pydantic-ai/issues/11214) described data retained after a response stream was left early. [Nakagawa Master's review](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6386675602) distinguished closing the inner operation from releasing data retained by the outer operation and proposed verification criteria. [Developer mikamikasuki acknowledged the advice and reproduced the before-and-after difference](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-6391769416).
+
+A maintainer later implemented [#20145](https://github.com/pydantic/pydantic-ai/pull/20145) and [#20248](https://github.com/pydantic/pydantic-ai/pull/20248) separately. [The original reporter confirmed the resolution through comparisons on three Python versions](https://github.com/pydantic/pydantic-ai/issues/11214#issuecomment-8140528258). Both fixes appear in [stable release v2.85.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0). Direct reliance on the earlier review in the final implementation remains unconfirmed.
+
+---
+
+## 111. Qwen Code | A missing scheduled item is not proof that it ran
+
+[Report #15576](https://github.com/QwenLM/qwen-code/issues/15576) described a scheduled operation that never began. [Nakagawa Master noted that disappearance from the list was not proof of execution](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6405937285), and [developer doudouOUC independently confirmed that diagnostic distinction](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-6410760484).
+
+A different user later reported a disappearing scheduled operation after switching views in [#19936](https://github.com/QwenLM/qwen-code/issues/19936). A developer implemented [#19940](https://github.com/QwenLM/qwen-code/pull/19940), included in [stable release v0.29.10](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10). [The original reporter closed #15576 as fixed, citing the same failure class](https://github.com/QwenLM/qwen-code/issues/15576#issuecomment-8009251454). Direct reliance on the initial review by the final implementer and a post-update retest by the original reporter remain unconfirmed.
+
+---
 
 ## What the public source record reveals
 
