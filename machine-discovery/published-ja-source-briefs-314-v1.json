@@ -2,7 +2,7 @@
   "schema_version": "published-ja-human-briefs-v1",
   "status": "PUBLISHED_DERIVATIVE_CONTEXT_NOT_FULL_PARENT_TEXT",
   "source": "327 official human-entry.md derivative excerpts with current published Git blob SHA; per-entry excerpt/source equality guarded by CI",
-  "canonical_mapping_blob_sha": "f57b6ec37c73276e0a709846d95a75c274491466",
+  "canonical_mapping_blob_sha": "07a158be41ac53bab0f97166a0381815ed5b7e24",
   "native_question_sent_to_server": false,
   "source_equality": 327,
   "count": 327,
