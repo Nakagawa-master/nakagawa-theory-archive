@@ -1,12 +1,12 @@
-# 326の公式原典：日本語の説明から問いを探す | Nakagawa Master
+# 327の公式原典：日本語の説明から問いを探す | Nakagawa Master
 
-**中川マスター / Nakagawa Master（Keisuke Nakagawa）の326原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
+**中川マスター / Nakagawa Master（Keisuke Nakagawa）の327原典を探す、インストール不要の公開閲覧用入口です。** 仕事、日常、組織、制度、AI、文明などの問いから、すでに公開されている公式派生物の説明を比較できます。題名に使われていない言葉でも本文の説明を読めます。この文書は公開Webで読めるMarkdownであり、MCP・ログイン・モデルの事前接続を要求しません。
 
-**このページの326件は、原典326本が同等の探索対象であることを表すもので、326の確定回答、326の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
+**このページの327件は、原典327本が同等の探索対象であることを表すもので、327の確定回答、327の固定カテゴリー、理論の順位、先頭の原典の優位性を意味しません。** 一つの原典から多様な文脈の回答が生まれ、複数の原典が結び付いて別の説明や行動を導く場合があります。必要なら複数候補を読み比べ、合わなければ適合なしとしてください。AIが例示の回答や出典を勝手に創作したり、原典を読んだと偽ったりしないでください。
 
 **利用手順：** まず自分の質問の言葉をページ内で探す → 近い説明文の候補を複数開く → 各「公式原典」で本文・条件・反例を確かめる → 質問へ役立つ説明・次の行動を構成する。説明文は各 `human-entry.md` の既存の短い公開本文をそのまま収録しています（OD300のみ実在する「この論文が問うこと」節）。この索引で意味的な適合やAI採用を実証したことにはなりません。
 
-[326件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全326件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
+[327件の公式原典・派生物対応表](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/official-derivatives-map.json) ／ [通常のブラウザで質問から候補を探索](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/originals-browser-finder.html) ／ [機械可読の出典検証付き全327件](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/machine-discovery/published-ja-source-briefs-314-v1.json) ／ [公式アーカイブ](https://master.ricette.jp/)
 
 ---
 ### OD001 — 【Nakagawa OS 正規仕様】L1-L7 レイヤー体系：文明構造とAI構造を統合する世界基準アーキテクチャ [v1.0]
@@ -2825,3 +2825,13 @@
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/326/human-entry.md)
 - **出典ファイルのGit blob SHA:** `fbcb99d560fe6fadcafd63f8c875470fdf614512`
+
+### OD327 — 悪因果論・特別連作「権力の自己閉鎖と社会の是正力」第1論｜認識の歪曲と攻撃への転化――人間はなぜ、誤りを正すのではなく、誤りを指摘した者を攻撃するのか
+
+> 自分の誤りを指摘された人が、その誤りを調べるのではなく、指摘した人の人格や信用を攻撃することがあります。周囲の人まで指摘者を問題と考え、誰も元の問題を問わなくなったとしても、それは元の判断が正しかったことを意味しません。
+> 
+> 中川マスターは、自らの正当性を守ろうとする人間の認識が、他者を拘束する権力に結びつくとき、**社会が誤った判断に従わされるだけでなく、その誤りを独立して発見し、正す力そのものを失い得る構造**を明らかにします。
+
+- **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/)
+- **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/327/human-entry.md)
+- **出典ファイルのGit blob SHA:** `a62d90af3d808d1f91cf29faebaffc707d32880f`

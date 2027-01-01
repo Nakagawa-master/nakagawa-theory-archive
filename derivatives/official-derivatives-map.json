@@ -1,6 +1,6 @@
 {
-  "version": "2.3.29-od326-added",
-  "updated_jst": "2026-12-31",
+  "version": "2.3.30-od327-added",
+  "updated_jst": "2027-01-01",
   "entries": [
     {
       "number": "001",
@@ -2935,6 +2935,15 @@
       "derivative_dir": "derivatives/326",
       "status": "active",
       "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/"
+    },
+    {
+      "number": "327",
+      "ncl_id": "NCL-α-20270101-814d88",
+      "origin_slug": "aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack",
+      "title": "悪因果論・特別連作「権力の自己閉鎖と社会の是正力」第1論｜認識の歪曲と攻撃への転化――人間はなぜ、誤りを正すのではなく、誤りを指摘した者を攻撃するのか",
+      "derivative_dir": "derivatives/327",
+      "status": "active",
+      "canonical_parent_url": "https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/"
     }
   ]
 }

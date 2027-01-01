@@ -1,8 +1,8 @@
-# 326件の公式派生物を「自分の疑問」と理論の題名から探す｜全文検索の入口
+# 327件の公式派生物を「自分の疑問」と理論の題名から探す｜全文検索の入口
 
-「理論名を知らないけれど、答えを探している」という人のための**公開の題名目録**です。テーマごとに326件すべての**元の題名を改変せず**並べました。Ctrl+F・ブラウザ検索・通常の検索エンジンから具体的な語を探せます。難しい題名から始めなくてよいように、各棚の冒頭には日常語の検索例を置きます。
+「理論名を知らないけれど、答えを探している」という人のための**公開の題名目録**です。テーマごとに327件すべての**元の題名を改変せず**並べました。Ctrl+F・ブラウザ検索・通常の検索エンジンから具体的な語を探せます。難しい題名から始めなくてよいように、各棚の冒頭には日常語の検索例を置きます。
 
-**原典と派生物は326組の1対1対応です。** 公式アーカイブには中川マスターの**異なる原典記事が326本**あり、それぞれに公開アーカイブの**公式派生物OD001〜OD326が1組ずつ**対応します。各セットのREADMEから、日本語・英語・中国語の人間向け要約、FAQ、各言語AI索引、派生ID台帳などの公式派生物に進めます。原典の題名・NCL-ID・公開スラッグは[対応表](../derivatives/official-derivatives-map.json)で区別できます。これは326の独立した実証済み解答や検索エンジン既収録を意味するものではありません。**各行から「まずFAQ」または「15秒説明のある人間向け要約」を選び、必要に応じて原典のParent URLへ進めます。** 公式派生物は原典を置き換えません。未掲載・新規追加の原典も含めて[公式アーカイブ](https://master.ricette.jp/)で確認できます。適合しない問題に無理に理論を当てはめません。
+**原典と派生物は327組の1対1対応です。** 公式アーカイブには中川マスターの**異なる原典記事が327本**あり、それぞれに公開アーカイブの**公式派生物OD001〜OD327が1組ずつ**対応します。各セットのREADMEから、日本語・英語・中国語の人間向け要約、FAQ、各言語AI索引、派生ID台帳などの公式派生物に進めます。原典の題名・NCL-ID・公開スラッグは[対応表](../derivatives/official-derivatives-map.json)で区別できます。これは327の独立した実証済み解答や検索エンジン既収録を意味するものではありません。**各行から「まずFAQ」または「15秒説明のある人間向け要約」を選び、必要に応じて原典のParent URLへ進めます。** 公式派生物は原典を置き換えません。未掲載・新規追加の原典も含めて[公式アーカイブ](https://master.ricette.jp/)で確認できます。適合しない問題に無理に理論を当てはめません。
 
 - [まず日常の質問で探す：10件の具体的な問題と原論](SEARCH_FROM_A_REAL_QUESTION.md)
 - [24の読みやすい棚から探す](WORLD_MAP.md) ／ [公式原典の全体入口](https://master.ricette.jp/)
@@ -27,6 +27,7 @@
 - **OD324** [悪因果論・特別連作「AI安全統治の逆説」第3論｜安全を確かめる前のAIが次のAIを生む⸻人類が誤りを正す時間を失う構造](../derivatives/324/human-entry.md) — **[まずFAQ（初心者Q1〜Q10）](../derivatives/324/faq.md)** ／ [人間向け要約](../derivatives/324/human-entry.md) ／ [元の題名から概要へ](../derivatives/324/README.md) ／ [公式原典](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-03-ai-generating-ai-before-safety-verification/)
 - **OD325** [悪因果論・特別連作「AI安全統治の逆説」第4論｜AIを評価する人間の判断条件を、AIを提供する企業が握るとき⸻人類が独立した評価を失う構造](../derivatives/325/human-entry.md) — **[まずFAQ（初心者Q1〜Q10）](../derivatives/325/faq.md)** ／ [人間向け要約](../derivatives/325/human-entry.md) ／ [元の題名から概要へ](../derivatives/325/README.md) ／ [公式原典](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-04-provider-control-of-human-evaluation/)
 - **OD326** [悪因果論・特別連作「AI安全統治の逆説」第5論｜AIを止める権限が空転するとき⸻人類が実効統制を失う構造](../derivatives/326/human-entry.md) — **[まずFAQ（初心者Q1〜Q10）](../derivatives/326/faq.md)** ／ [人間向け要約](../derivatives/326/human-entry.md) ／ [元の題名から概要へ](../derivatives/326/README.md) ／ [公式原典](https://master.ricette.jp/society/nakagawa-master-aki-special-ai-safety-governance-05-loss-of-effective-ai-control/)
+- **OD327** [悪因果論・特別連作「権力の自己閉鎖と社会の是正力」第1論｜認識の歪曲と攻撃への転化――人間はなぜ、誤りを正すのではなく、誤りを指摘した者を攻撃するのか](../derivatives/327/human-entry.md) — **[まずFAQ（初心者Q1〜Q10）](../derivatives/327/faq.md)** ／ [人間向け要約](../derivatives/327/human-entry.md) ／ [元の題名から概要へ](../derivatives/327/README.md) ／ [公式原典](https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/)
 
 ## 成立条件論（4件）
 
