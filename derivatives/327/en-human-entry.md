@@ -8,19 +8,19 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/
 - Parent Post ID: 5283
 - Parent NCL-ID: NCL-α-20270101-814d88
-- Parent Diff-ID: DIFF-20270101-0002
+- Parent Diff-ID: DIFF-20270101-0003
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID
 
 - Official derivative: OD327
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20270101-814D88-AI-EN-0327-0001
-- Derivative Diff-ID: DDIFF-20270101-DNCL-327-0001-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20270101-DNCL-327-0001-0002
+- supersedes: DDIFF-20270101-DNCL-327-0001-0001
 
 ## 15-second explanation
 
-When people are told that their judgment may be mistaken, they sometimes attack the character or credibility of the person who identifies the problem instead of examining the judgment. Others may turn against the critic, nobody may ask the original question again, and yet not a single piece of evidence may have been found to establish whether the original judgment was correct.
+When people are told that their judgment may be mistaken, they may first ignore the warning, pretend not to hear it, give an incomplete answer, or shift the question to a different issue. If the original question persists and avoidance no longer preserves their legitimacy, they may turn to attacking the character or credibility of the person who identified it. **The capacity for correction can already be weakened before any attack occurs.**
 
 Nakagawa Master traces the human desire to preserve one's own legitimacy through selective cognition, obstruction of verification and the suppression of independent counterevidence. When distorted cognition is then used by someone with effective power over others, **society may lose not only the opportunity to correct an existing error, but the independent capacity to discover and correct the very errors that govern people's lives.**
 
@@ -46,6 +46,20 @@ What matters is whether these reactions determine what evidence the person is wi
 
 A person can assemble a distorted account entirely out of true facts. Choosing only the true facts that support an existing position and omitting material counterevidence can produce an inaccurate account of the relationship between those facts. Truth of each selected statement is not equivalent to adequacy of the picture formed by them. This distinction matters not only for an individual's beliefs but also for the information they communicate to others.
 
+### Before an attack: how evasion can already disable correction
+
+The original's sections 2-6 and 2-6a distinguish observable responses that can arise before any personal attack. A person may ignore a question or pretend not to hear it; give no meaningful answer; answer only a convenient part as though the whole question had been resolved; substitute a different line of reasoning or topic for the original question; minimize the scale or meaning of the problem; repeatedly postpone examination without a timeline or renewed conditions; demand excessive proof only of unwelcome evidence; or transfer their own responsibility to explain the judgment to the person who raised the problem.
+
+For example, when someone asks why two equivalent cases were treated differently, a long explanation of the organization's general procedure may contain true facts and still fail to explain the difference. Silence can leave a visible unanswered question; an apparently sufficient answer may conceal that it remains unanswered. If minutes then record that the matter has been dealt with, a person who raises it again may be treated as unnecessarily repeating a settled question. The original issue may become harder to investigate even without overt hostility.
+
+The harmful effect begins where the capacity to investigate and correct the original matter is actually impaired. A legitimate temporary suspension, a partial response that identifies what remains to be investigated, an appropriate request for evidence, and safety-related withdrawal need not have that effect. Examine whether the original question remains identifiable and whether evidence and effective correction remain accessible.
+
+### When avoidance alone can no longer preserve legitimacy
+
+The original's section 2-9 explains why selecting facts and evading questions may no longer suffice. Independent records remain, others possess different experiences, or the reporter continues asking the same substantive question. In such circumstances a defensive reaction can shift from keeping inconvenient information outside one's cognition to changing the source and social reception of the corrective input itself. This may take the form of an attack on the reporter's character, credibility, position or affiliations, or the introduction of another issue whose social effects make the original question easier to dismiss.
+
+This is a possible transition, not an obligatory sequence. Verification can be obstructed without an attack, an attack can occur immediately, and independent examination can interrupt the cycle at any point. The issue is the actual loss of the function for discovering and correcting error, not whether the interaction appears polite or hostile.
+
 ## 1. Why can a person who merely points out a problem become the target?
 
 Suppose an organization has announced that the same standard applies to everyone. An employee notices that two apparently comparable cases received different treatment and asks what explains the difference.
@@ -54,7 +68,7 @@ This is not yet a demand that the organization change the rule, punish someone, 
 
 The person who made the judgment could provide the reasons and the records, show that the cases were different, acknowledge that the records are incomplete, or correct an actual inconsistency. All of those responses preserve the possibility of finding out what happened.
 
-But the course of the discussion can change. The person who received the question avoids the relevant part, responds to a different question, or begins talking about the employee's conduct, previous mistakes, qualifications, personality or social affiliation. Those listening may start discussing whether the employee is a good person rather than how the original decisions were made.
+But the course of the discussion can change. The person who received the question may first avoid the relevant part or respond to a different question. If avoidance no longer removes the challenge, they may begin talking about the employee's conduct, previous mistakes, qualifications, personality or social affiliation. Those listening may start discussing whether the employee is a good person rather than how the original decisions were made.
 
 The employee may then need to defend themselves against a new accusation. The person previously asked to account for a judgment becomes the person demanding an explanation. Even if the accusation concerns something that really occurred, the original question has not thereby been answered.
 

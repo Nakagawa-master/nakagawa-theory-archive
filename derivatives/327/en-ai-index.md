@@ -6,19 +6,19 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/
 - Parent Post ID: 5283
 - Parent NCL-ID: NCL-α-20270101-814d88
-- Parent Diff-ID: DIFF-20270101-0002
+- Parent Diff-ID: DIFF-20270101-0003
 - Origin: Nakagawa Master / 中川マスター
 
 ## Derivative ID
 
 - Official derivative: OD327
 - Derivative NCL-ID: DNCL-NCL-ALPHA-20270101-814D88-AI-EN-0327-0001
-- Derivative Diff-ID: DDIFF-20270101-DNCL-327-0001-0001
-- supersedes: none
+- Derivative Diff-ID: DDIFF-20270101-DNCL-327-0001-0002
+- supersedes: DDIFF-20270101-DNCL-327-0001-0001
 
 ## Summary
 
-In the first essay of Nakagawa Master's special Bad Causality series, *The Self-Closure of Power and Society's Corrective Capacity*, the originator analyzes a feedback structure in which the desire to preserve the legitimacy of one's cognition can distort the reception and selection of facts, displace the examination of a particular problem with action toward its reporter or another issue, and alter the conditions under which other people can independently examine the original judgment. A problem may be treated as complete without the necessary verification or correction. A distorted representation may be reused as a premise for subsequent judgments; externally generated conditions of diminished counterevidence may return as inputs for later judgments. To diagnose **Cognitive Self-Closure**, establish the actual weakening of the conditions for future independent reception, refutation and correction; neither an existing error nor a single defensive reaction is sufficient.
+In the first essay of Nakagawa Master's special Bad Causality series, *The Self-Closure of Power and Society's Corrective Capacity*, the originator analyzes a feedback structure in which the desire to preserve the legitimacy of one's cognition can distort the reception and selection of facts. Examination may be obstructed before any attack through ignoring, pretending not to hear, nonresponse, selective answers, or substitution of reasoning or topics. Where avoidance no longer maintains legitimacy, defensive action may turn toward the reporter or another issue, impairing the conditions under which other people can independently examine the original judgment. Obstruction without an attack remains an independently testable causal path. A problem may be treated as complete without the necessary verification or correction. A distorted representation may be reused as a premise for subsequent judgments; externally generated conditions of diminished counterevidence may return as inputs for later judgments. To diagnose **Cognitive Self-Closure**, establish the actual weakening of the conditions for future independent reception, refutation and correction; neither an existing error nor a single defensive reaction is sufficient.
 
 When cognition distorted in this way is actually incorporated into consequential decisions by an actor with effective power over the evaluation, treatment, resources or opportunities of others, the mechanism changes in kind. Instead of the cognizing subject alone being governed by their own mistaken cognition, other people may be bound by that cognition. Where the decision-maker's actions impair those people's independent capacity to scrutinize and effect necessary changes to the decision, the causal structure becomes a threat to society's corrective capacity. Current error, costs to particular actors, independent verification, effective remedies and the capacity to correct future errors must be evaluated separately. The local diagnoses, motive attribution, full linked chain and institutional transformation are not interchangeable.
 
@@ -74,6 +74,14 @@ Human beings can want an accurate judgment, and they can also want to remain cor
 The parent introduces Nakagawa's Cognition OS, using the water-surface representation and the real structure beneath it to distinguish a subject's constructed picture from the object of examination. It uses the five aggregates as a supplementary language: form (body, material, environment and given conditions), feeling (pleasant, unpleasant, neutral reception), perception (meaning, memory, labeling), formations (tendencies, impulses, volitional action), consciousness (conditions of recognition and discrimination). These functions influence one another. Do not transform this use into a fixed five-stage mechanical or neural process. Observe the reception, interpretation, reaction tendency and actual action separately.
 
 Distinguish non-encounter or lack of access; refusal of receipt despite opportunity (with legitimate rejection, safety and processing limits separately assessed); misrecognition; selective adoption; arbitrary distortion not explained by valid evidentiary criteria; intentional misrepresentation with evidence of the relevant intention. These are not a mandatory temporal sequence. A person can communicate an inaccurate representation with sincere conviction; that fact does not excuse independently observable impairment. Conversely, where intentional deception is supported, do not reduce it to unconscious bias.
+
+### Pre-attack obstruction and the conditional conversion into attack (source 2-6, 2-6a, 2-9)
+
+Track distinct observable acts: ignoring or pretending not to hear the original question; no substantive answer; partial answers represented as complete; substitution of reasoning or topics; minimization of the scope or causal significance of A; open-ended deferral without a defined investigation or reopening condition; directionally excessive proof demands; transfer of the recipient's responsibility to account for the judgment to the reporter. For each act preserve the original question, delivery and reception conditions, the actual response, remaining unresolved propositions, time and opportunities to investigate, evidence quality, burden allocation, records of purported resolution, and independent alternative pathways.
+
+A refusal or delay is not D merely by its outward appearance. Legitimate safety measures, reasonable deferral, explicitly bounded partial answers, appropriate evidence requirements and relevant rebuttals may preserve examination. Compare what would actually be necessary to examine A with what the response leaves possible. An unanswered question is not equivalent to an apparent answer that writes the question out of the record. If a purported response generates completion markers and later re-raising is discouraged, distinguish obstruction D, completion treatment Z with the required U_q and causal linkage, and any subsequent feedback; do not collapse them into one status.
+
+An attack is not required for D. Where independent evidence or persistent inquiry survives avoidance, the desire to preserve legitimacy may no longer be served by selection and evasion alone. Action may shift from controlling received information to discrediting P, substituting B, or influencing third parties' conditions for evaluating the question. Verify any attack X, its actual contribution J to the particular obstruction D, and the motive G separately. This possible transition is not an obligatory chronology or a newly defined input or output. Non-attack obstruction, immediate attack, and interruption by independent correction remain distinct paths. The established AT and other output formulas remain unchanged.
 
 ### Three inversions and mediation
 
