@@ -2834,4 +2834,4 @@
 
 - **公式原典（Parent）:** [本文を読む](https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/)
 - **公式派生物:** [出典の「15秒説明」を確認](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/derivatives/327/human-entry.md)
-- **出典ファイルのGit blob SHA:** `181eb9695035bb9626032592476b531a6ac464f1`
+- **出典ファイルのGit blob SHA:** `422cf90189914b123f6c0569c69a068718f01e36`

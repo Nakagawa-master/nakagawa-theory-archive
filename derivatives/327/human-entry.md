@@ -8,7 +8,7 @@ Language / Languages / 语言: [日本語](human-entry.md) | [English](en-human-
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/
 - Parent Post ID: 5283
 - Parent NCL-ID: NCL-α-20270101-814d88
-- Parent Diff-ID: DIFF-20270101-0003
+- Parent Diff-ID: DIFF-20270101-0005
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID

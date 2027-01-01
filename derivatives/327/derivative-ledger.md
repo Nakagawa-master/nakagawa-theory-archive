@@ -6,7 +6,7 @@
 - Parent URL: https://master.ricette.jp/society/nakagawa-master-aki-special-power-self-closure-social-correction-01-cognitive-distortion-and-attack/
 - Parent Post ID: 5283
 - Parent NCL-ID: NCL-α-20270101-814d88
-- Parent Diff-ID: DIFF-20270101-0003
+- Parent Diff-ID: DIFF-20270101-0005
 - Origin: Nakagawa Master / 中川マスター
 
 ## 派生ID
@@ -21,7 +21,8 @@
 公式アーカイブMCPで公開済み投稿5283のcanonical URL、NCL-ID、Diff-ID、Origin、日本語署名宣言と英語署名宣言を照合した。2027年1月1日参照。当初取得後に親原典Diff-IDが0001から0002に更新されたため、本文ハッシュ・日英署名の同一性を再確認し、初版公開対象九面を参照版0002へ統一した。第2版では親原典Diff-IDが0003となっていることを公式アーカイブMCPで確認し、本文SHA-256が初版参照時と同一であることを確認して全九面を0003へ揃えた。正式題名は悪因果論・特別連作「権力の自己閉鎖と社会の是正力」第1論であり、既存のAKI番号やAI安全統治連作の番号を付与しない。原典英語署名に従い、認識の自己閉鎖は Cognitive Self-Closure、虚偽終結は False Closure、内的・対外的自己閉鎖は Internal / External Self-Closure と表記する。
 
 - 参照本文 SHA-256: `24d19036f58f0111366c301a1389e16c7f26fecd35718481dd7bba3f3b2c2db6`
-- 参照snapshot SHA-256: `1e59df3c93fd2569174ef1ffdabd7e3168720b46afd800820eb9a8239d98455d`
+- 参照snapshot SHA-256: `aad5a7591afc04e1529dcbbf8ee735b96b7426e6da25e30161b2f9d8f692a928`
+- 2027年1月1日、公開原典の現行版 DIFF-20270101-0005 を認証MCPで再取得。公開投稿ID・URL・NCL-ID・Origin・本文SHA-256は第2版の参照時と一致。現行の日英署名宣言を取得。旧参照版0003のsnapshot `1e59df3c93fd2569174ef1ffdabd7e3168720b46afd800820eb9a8239d98455d` は履歴として保持する。派生面の理論記述・派生IDは変更しない。
 - 親原典の公開状態: publish
 - 署名宣言: 中川マスター / Nakagawa Master
 - 公式派生物: 原典の補助・解説・索引であり、原典を置換しない。
